@@ -110,6 +110,94 @@ body {
   box-shadow: var(--shadow-sm);
 }
 
+/* Hide topbar completely during Exam, Practice, and Essay Study so screen is unobstructed */
+body.hide-topbar .topbar {
+  display: none !important;
+}
+
+.inline-focus-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+/* Floating Quick Menu (only active in Practice / Essay mode, hidden on Dashboard & Active Exam) */
+.floating-nav-wrap {
+  display: none;
+  position: fixed;
+  right: 14px;
+  bottom: 16px;
+  z-index: 120;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+body.hide-topbar:not(.in-active-exam) .floating-nav-wrap {
+  display: flex;
+}
+
+.fab-menu-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  background: var(--primary);
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 700;
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  opacity: 0.88;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.fab-menu-btn:hover, .fab-menu-btn:active {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+.quick-nav-popover {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  padding: 6px;
+  min-width: 225px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.qnav-item {
+  border: none;
+  background: transparent;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-align: left;
+  padding: 9px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.qnav-item:hover {
+  background: var(--surface-hover);
+  color: var(--primary);
+}
+
+.qnav-divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 4px 0;
+}
+
 .topbar-inner {
   display: flex;
   align-items: center;
@@ -748,19 +836,26 @@ body {
 /* Active Exam Sticky Bar & Workspace */
 .exam-sticky-bar {
   position: sticky;
-  top: 67px;
+  top: 8px;
   z-index: 90;
   background: var(--surface);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius);
-  padding: 12px 18px;
-  margin-bottom: 18px;
+  padding: 10px 16px;
+  margin-bottom: 16px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
   flex-wrap: wrap;
   box-shadow: var(--shadow-md);
+  transition: transform 0.22s ease, opacity 0.22s ease;
+}
+
+.exam-sticky-bar.exam-bar--autohide {
+  transform: translateY(-140%);
+  opacity: 0;
+  pointer-events: none;
 }
 
 .exam-bar-left, .exam-bar-right {
@@ -812,7 +907,7 @@ body {
 
 .exam-sidebar {
   position: sticky;
-  top: 142px;
+  top: 76px;
 }
 
 .palette-header {
@@ -1359,5 +1454,74 @@ html[data-theme="dark"] .q-src-morong {
   }
   .lesson-checkbox-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  /* On mobile, even on Dashboard/Exam Setup, keep topbar non-sticky & scrollable 1-row so it never hogs screen */
+  .topbar {
+    position: static;
+  }
+  .topbar-inner {
+    gap: 8px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .main-nav {
+    width: 100%;
+    order: 3;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 2px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .nav-btn {
+    white-space: nowrap;
+    padding: 7px 11px;
+    font-size: 0.83rem;
+  }
+  .container {
+    padding: 0 12px;
+  }
+  .main-content {
+    padding-top: 14px;
+    padding-bottom: 36px;
+  }
+  .hero-banner {
+    padding: 18px 16px;
+    gap: 16px;
+  }
+  .hero-content h1 {
+    font-size: 1.35rem;
+  }
+  .card, .q-card {
+    padding: 14px;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  /* Compact single-line Exam Bar on mobile */
+  .exam-sticky-bar {
+    top: 6px;
+    padding: 8px 10px;
+    gap: 6px;
+  }
+  .exam-mode-tag {
+    display: none;
+  }
+  .exam-progress-text {
+    font-size: 0.8rem;
+  }
+  .timer-pill {
+    padding: 4px 10px;
+    font-size: 0.86rem;
+  }
+  #submitExamBtn {
+    padding: 6px 10px;
+    font-size: 0.82rem;
+  }
+  #exitExamBtn {
+    padding: 5px 8px;
+    font-size: 0.78rem;
   }
 }

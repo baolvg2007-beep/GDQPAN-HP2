@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <!-- Top Navigation -->
@@ -293,6 +293,12 @@
 
     <!-- ==================== VIEW 3: INSTANT PRACTICE ==================== -->
     <section id="view-practice" class="view-section">
+      <div class="inline-focus-nav">
+        <button type="button" class="btn btn-ghost btn-sm" data-nav-shortcut="dashboard">← Tổng quan</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-nav-shortcut="exam">📝 Tạo đề thi thử</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-nav-shortcut="essays">📖 Ôn Tự luận (4 câu)</button>
+      </div>
+
       <div class="section-header">
         <div>
           <h2>Ôn tập Trắc nghiệm &amp; Đối chiếu đáp án tức thì</h2>
@@ -351,6 +357,12 @@
 
     <!-- ==================== VIEW 4: ESSAY STUDY (4 EXACT QUESTIONS) ==================== -->
     <section id="view-essays" class="view-section">
+      <div class="inline-focus-nav">
+        <button type="button" class="btn btn-ghost btn-sm" data-nav-shortcut="dashboard">← Tổng quan</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-nav-shortcut="exam">📝 Tạo đề thi thử</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-nav-shortcut="practice">⚡ Ôn Trắc nghiệm</button>
+      </div>
+
       <div class="section-header">
         <div>
           <h2>Ôn tập Tự luận trọng tâm (Giữ nguyên 4 câu gốc)</h2>
@@ -368,6 +380,22 @@
     </section>
   </main>
 
+  <!-- Compact Floating Menu Button (only shown in Practice / Essays when topbar is hidden) -->
+  <div class="floating-nav-wrap" id="floatingNavWrap">
+    <div class="quick-nav-popover hidden" id="quickNavPopover">
+      <button type="button" class="qnav-item" data-nav-shortcut="dashboard">📊 Về Tổng quan</button>
+      <button type="button" class="qnav-item" data-nav-shortcut="exam">📝 Tạo đề thi thử</button>
+      <button type="button" class="qnav-item" data-nav-shortcut="practice">⚡ Ôn tập Trắc nghiệm</button>
+      <button type="button" class="qnav-item" data-nav-shortcut="essays">📖 Ôn tập Tự luận (4 câu)</button>
+      <hr class="qnav-divider" />
+      <button type="button" class="qnav-item" id="quickThemeBtn">🌓 Đổi giao diện Sáng / Tối</button>
+      <button type="button" class="qnav-item" id="quickScrollTopBtn">↑ Cuộn lên đầu trang</button>
+    </div>
+    <button type="button" class="fab-menu-btn" id="fabMenuBtn" title="Mở menu điều hướng nhanh" aria-label="Menu nhanh">
+      ☰
+    </button>
+  </div>
+
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>Học phần 2: Công tác Quốc phòng và An ninh • 210 câu Trắc nghiệm (7 bài) &amp; 4 câu Tự luận</span>
@@ -375,7 +403,7 @@
     </div>
   </footer>
 
-  <script src="data.js?v=3"></script>
-  <script src="app.js?v=3"></script>
+  <script src="data.js?v=4"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>

@@ -89,7 +89,23 @@
     saveState();
   }
 
+  let currentViewName = "dashboard";
+
+  function syncHeaderFocusMode(viewName) {
+    if (viewName) currentViewName = viewName;
+    const inExam = Boolean(activeExam);
+    const inStudy = currentViewName === "practice" || currentViewName === "essays";
+    const hideTopbar = inExam || inStudy;
+
+    document.body.classList.toggle("hide-topbar", hideTopbar);
+    document.body.classList.toggle("in-active-exam", inExam);
+
+    const pop = document.getElementById("quickNavPopover");
+    if (pop) pop.classList.add("hidden");
+  }
+
   function switchView(viewName) {
+    currentViewName = viewName;
     document.querySelectorAll(".nav-btn").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.view === viewName);
     });
@@ -100,6 +116,7 @@
     if (viewName === "exam" && !activeExam) renderExamSetup();
     if (viewName === "practice") renderPracticeView();
     if (viewName === "essays") renderEssaysStudy();
+    syncHeaderFocusMode(viewName);
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -235,6 +252,7 @@
     document.getElementById("examSetupPanel").classList.remove("hidden");
     document.getElementById("examActivePanel").classList.add("hidden");
 
+    syncHeaderFocusMode("exam");
     ensureCustomLessonCheckboxes();
     updateCustomAvailableCount();
     renderExamHistory();
@@ -431,10 +449,13 @@
     };
 
     switchView("exam");
+    syncHeaderFocusMode("exam");
     document.getElementById("examSetupPanel").classList.add("hidden");
     document.getElementById("examActivePanel").classList.remove("hidden");
     document.getElementById("examResultSummary").classList.add("hidden");
     document.getElementById("submitExamBtn").classList.remove("hidden");
+    const stickyBar = document.querySelector(".exam-sticky-bar");
+    if (stickyBar) stickyBar.classList.remove("exam-bar--autohide");
 
     renderActiveExam();
 
@@ -1294,6 +1315,60 @@
         if (el) el.classList.add("hidden");
       });
     });
+
+    // Inline shortcuts & Floating Quick Menu (when topbar is hidden in Practice / Essays)
+    document.addEventListener("click", (e) => {
+      const scBtn = e.target.closest("[data-nav-shortcut]");
+      if (scBtn) {
+        switchView(scBtn.dataset.navShortcut);
+        return;
+      }
+      const fab = e.target.closest("#fabMenuBtn");
+      const pop = document.getElementById("quickNavPopover");
+      if (fab && pop) {
+        e.stopPropagation();
+        pop.classList.toggle("hidden");
+        return;
+      }
+      if (pop && !pop.classList.contains("hidden") && !e.target.closest("#quickNavPopover")) {
+        pop.classList.add("hidden");
+      }
+    });
+
+    const quickThemeBtn = document.getElementById("quickThemeBtn");
+    if (quickThemeBtn) {
+      quickThemeBtn.addEventListener("click", () => {
+        applyTheme(appState.theme === "dark" ? "light" : "dark");
+        document.getElementById("quickNavPopover").classList.add("hidden");
+      });
+    }
+
+    const quickScrollTopBtn = document.getElementById("quickScrollTopBtn");
+    if (quickScrollTopBtn) {
+      quickScrollTopBtn.addEventListener("click", () => {
+        document.getElementById("quickNavPopover").classList.add("hidden");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
+
+    // Smart auto-hide for active exam sticky bar when scrolling down on phone/desktop
+    let lastScrollY = window.scrollY;
+    window.addEventListener(
+      "scroll",
+      () => {
+        const curY = window.scrollY;
+        const stickyBar = document.querySelector(".exam-sticky-bar");
+        if (activeExam && stickyBar) {
+          if (curY < 80 || curY < lastScrollY - 10) {
+            stickyBar.classList.remove("exam-bar--autohide");
+          } else if (curY > lastScrollY + 12 && curY > 110) {
+            stickyBar.classList.add("exam-bar--autohide");
+          }
+        }
+        lastScrollY = curY;
+      },
+      { passive: true }
+    );
   }
 
   // Boot
