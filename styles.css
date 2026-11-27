@@ -584,6 +584,58 @@ body.hide-topbar:not(.in-active-exam) .floating-nav-wrap {
 .lesson-card-actions {
   display: flex;
   gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn-reset-lesson {
+  background: transparent;
+  color: var(--danger);
+  border-color: var(--danger-border);
+}
+
+.btn-reset-lesson:hover:not(:disabled) {
+  background: var(--danger-bg);
+}
+
+.btn-reset-lesson:disabled {
+  opacity: 0.42;
+  color: var(--text-muted);
+  border-color: var(--border);
+  cursor: not-allowed;
+}
+
+/* Practice Lesson Group / Header Banner */
+.prac-lesson-banner {
+  background: var(--surface);
+  border: 1px solid var(--primary-border);
+  border-left: 5px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 13px 18px;
+  margin-bottom: 14px;
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  box-shadow: var(--shadow-sm);
+}
+
+.prac-lesson-info {
+  flex: 1;
+  min-width: 220px;
+}
+
+.prac-lesson-title {
+  margin: 0 0 4px 0;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.prac-lesson-stats {
+  font-size: 0.83rem;
+  color: var(--text-secondary);
 }
 
 /* Exam Setup Modes */

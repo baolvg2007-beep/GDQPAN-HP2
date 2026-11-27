@@ -121,6 +121,36 @@
   }
 
   // ==================== DASHBOARD ====================
+  function resetLessonProgress(lessonIdx) {
+    const lIdx = Number(lessonIdx);
+    const les = DATA.lessons.find((l) => l.lesson_index === lIdx);
+    const lesQs = DATA.mcqs.filter((q) => q.lesson_index === lIdx);
+    const doneQs = lesQs.filter((q) => appState.practiceAnswers[q.id]);
+    if (doneQs.length === 0) {
+      alert(`Bài ${lIdx} hiện chưa có câu nào đã làm.`);
+      return;
+    }
+    const lesLabel = les ? `Bài ${lIdx} (${les.title})` : `Bài ${lIdx}`;
+    if (
+      !confirm(
+        `Bạn có chắc muốn reset quá trình làm bài của ${lesLabel}?\n(${doneQs.length}/${lesQs.length} câu đã chọn sẽ được xóa để làm lại từ đầu)`
+      )
+    ) {
+      return;
+    }
+    lesQs.forEach((q) => {
+      delete appState.practiceAnswers[q.id];
+      delete appState.wrongBank[q.id];
+    });
+    if (Number(practiceState.lesson) === lIdx) {
+      practiceState.cardIndex = 0;
+    }
+    saveState();
+    if (currentViewName === "dashboard") renderDashboard();
+    if (currentViewName === "practice") renderPracticeView();
+    updateCustomAvailableCount();
+  }
+
   function renderDashboard() {
     const totalMcqs = DATA.mcqs.length;
     const answeredIds = Object.keys(appState.practiceAnswers);
@@ -182,10 +212,18 @@
             </div>
             <div class="lesson-card-actions" style="margin-top: 12px;">
               <button class="btn btn-outline btn-sm" style="flex:1" data-jump-lesson="${les.lesson_index}">
-                ⚡ Ôn tập bài ${les.lesson_index}
+                ⚡ Ôn bài ${les.lesson_index}
               </button>
               <button class="btn btn-ghost btn-sm" data-quick-quiz-lesson="${les.lesson_index}" title="Thi nhanh 20 câu bài này">
                 📝 Đề 20 câu
+              </button>
+              <button
+                class="btn btn-reset-lesson btn-sm"
+                data-reset-lesson="${les.lesson_index}"
+                ${doneCount === 0 ? "disabled" : ""}
+                title="${doneCount > 0 ? `Reset ${doneCount} câu đã làm ở Bài ${les.lesson_index}` : `Bài ${les.lesson_index} chưa có câu nào đã làm`}"
+              >
+                ↺ Reset
               </button>
             </div>
           </div>
@@ -821,19 +859,49 @@
 
   function renderPracticeLessonPills() {
     const wrap = document.getElementById("practiceLessonPills");
+    const totalDone = Object.keys(appState.practiceAnswers).length;
     const pills = [
       `<button type="button" class="lesson-pill-btn ${
         practiceState.lesson === "all" ? "active" : ""
-      }" data-plesson="all">Tất cả 7 bài (${DATA.mcqs.length})</button>`,
+      }" data-plesson="all">Tất cả 7 bài (${totalDone}/${DATA.mcqs.length})</button>`,
     ];
     DATA.lessons.forEach((l) => {
+      const doneInLes = DATA.mcqs.filter(
+        (q) => q.lesson_index === l.lesson_index && appState.practiceAnswers[q.id]
+      ).length;
       pills.push(
         `<button type="button" class="lesson-pill-btn ${
           Number(practiceState.lesson) === l.lesson_index ? "active" : ""
-        }" data-plesson="${l.lesson_index}">Bài ${l.lesson_index} (${l.total_count})</button>`
+        }" data-plesson="${l.lesson_index}">Bài ${l.lesson_index} (${doneInLes}/${l.total_count})</button>`
       );
     });
     wrap.innerHTML = pills.join("");
+  }
+
+  function renderPracticeLessonBannerHtml(lessonIdx) {
+    const les = DATA.lessons.find((l) => l.lesson_index === Number(lessonIdx));
+    if (!les) return "";
+    const lesQs = DATA.mcqs.filter((q) => q.lesson_index === les.lesson_index);
+    const doneCount = lesQs.filter((q) => appState.practiceAnswers[q.id]).length;
+    const rightCount = lesQs.filter((q) => appState.practiceAnswers[q.id] === q.answer).length;
+    return `
+      <div class="prac-lesson-banner" id="prac-lesson-banner-${les.lesson_index}">
+        <div class="prac-lesson-info">
+          <h4 class="prac-lesson-title">Bài ${les.lesson_index}: ${escapeHtml(les.title)}</h4>
+          <div class="prac-lesson-stats">
+            Tiến độ bài ${les.lesson_index}: <strong>${doneCount}/${lesQs.length}</strong> câu đã làm • Đúng: <strong style="color:var(--success)">${rightCount}</strong> câu
+          </div>
+        </div>
+        <button
+          type="button"
+          class="btn btn-reset-lesson btn-sm"
+          data-reset-lesson="${les.lesson_index}"
+          ${doneCount === 0 ? "disabled" : ""}
+        >
+          ↺ Reset Bài ${les.lesson_index}
+        </button>
+      </div>
+    `;
   }
 
   function renderSinglePracticeCardHtml(q, displayIdx, totalLen) {
@@ -931,12 +999,22 @@
     }
 
     if (practiceState.mode === "list") {
-      area.innerHTML = list.map((q, i) => renderSinglePracticeCardHtml(q, i, list.length)).join("");
+      let prevLesson = null;
+      const chunks = [];
+      list.forEach((q, i) => {
+        if (q.lesson_index !== prevLesson) {
+          chunks.push(renderPracticeLessonBannerHtml(q.lesson_index));
+          prevLesson = q.lesson_index;
+        }
+        chunks.push(renderSinglePracticeCardHtml(q, i, list.length));
+      });
+      area.innerHTML = chunks.join("");
     } else {
       if (practiceState.cardIndex >= list.length) practiceState.cardIndex = 0;
       if (practiceState.cardIndex < 0) practiceState.cardIndex = list.length - 1;
       const currentQ = list[practiceState.cardIndex];
       area.innerHTML = `
+        ${renderPracticeLessonBannerHtml(currentQ.lesson_index)}
         ${renderSinglePracticeCardHtml(currentQ, practiceState.cardIndex, list.length)}
         <div class="card flashcard-nav">
           <button type="button" class="btn btn-ghost" id="prevCardBtn" ${
@@ -1255,6 +1333,11 @@
           const cardEl = document.getElementById(`prac-card-${qId}`);
           if (cardEl && idx !== -1) {
             cardEl.outerHTML = renderSinglePracticeCardHtml(q, idx, list.length);
+            const bannerEl = document.getElementById(`prac-lesson-banner-${q.lesson_index}`);
+            if (bannerEl) {
+              bannerEl.outerHTML = renderPracticeLessonBannerHtml(q.lesson_index);
+            }
+            renderPracticeLessonPills();
             const doneInFilter = list.filter((m) => appState.practiceAnswers[m.id]).length;
             const rightInFilter = list.filter((m) => appState.practiceAnswers[m.id] === m.answer).length;
             document.getElementById(
@@ -1353,8 +1436,13 @@
       });
     });
 
-    // Inline shortcuts & Floating Quick Menu (when topbar is hidden in Practice / Essays)
+    // Inline shortcuts, per-lesson reset & Floating Quick Menu
     document.addEventListener("click", (e) => {
+      const resetLesBtn = e.target.closest("[data-reset-lesson]");
+      if (resetLesBtn && !resetLesBtn.disabled) {
+        resetLessonProgress(resetLesBtn.dataset.resetLesson);
+        return;
+      }
       const scBtn = e.target.closest("[data-nav-shortcut]");
       if (scBtn) {
         switchView(scBtn.dataset.navShortcut);
