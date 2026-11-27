@@ -1,4 +1,4 @@
-// Tự động sinh từ kho câu hỏi GDQP & AN - Học phần 2
+// Tự động sinh từ kho câu hỏi GDQP & AN - Học phần 2 (đầy đủ giải thích chi tiết cho 210/210 câu)
 window.STUDY_DATA = {
   "course_title": "Giáo dục Quốc phòng và An ninh – Học phần 2",
   "lessons": [
@@ -81,7 +81,8 @@ window.STUDY_DATA = {
         "D": "Là quá trình thống nhất, không phân chia giai đoạn."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 24)."
+      "explanation": "Lịch sử hình thành và phát triển của chiến lược “Diễn biến hòa bình” trải qua 2 giai đoạn lớn: Giai đoạn 1 (1945 – 1980: hình thành, manh nha và từng bước hoàn thiện để kiềm chế CNXH) và Giai đoạn 2 (từ 1980 đến nay: nâng lên thành chiến lược chủ yếu để tiến công xóa bỏ các nước XHCN).",
+      "ref": "Sách HDTH • Bài 1, tr. 24"
     },
     {
       "id": "b1-q2",
@@ -97,7 +98,8 @@ window.STUDY_DATA = {
         "D": "Lĩnh vực dân tộc, tôn giáo."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 25)."
+      "explanation": "Thủ đoạn trên lĩnh vực chính trị là nguy hiểm nhất vì nhắm trực tiếp vào việc xóa bỏ vai trò lãnh đạo của Đảng Cộng sản, đòi “đa nguyên chính trị, đa đảng đối lập”, làm tan rã niềm tin và phá vỡ nền tảng tư tưởng từ gốc rễ.",
+      "ref": "Sách HDTH • Bài 1, tr. 25"
     },
     {
       "id": "b1-q3",
@@ -113,7 +115,8 @@ window.STUDY_DATA = {
         "D": "Dễ bị địch lợi dụng để tập dượt hoặc mở màn cho bạo loạn lật đổ."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 25)."
+      "explanation": "Đây là câu hỏi tìm phương án sai: Hoạt động gây rối thường khởi phát từ những mâu thuẫn, bức xúc nhất thời của một bộ phận quần chúng (sau đó mới bị các phần tử chống đối lợi dụng, kích động làm phức tạp tình hình), chứ không phải mọi cuộc gây rối đều mặc nhiên do phần tử chống đối trực tiếp tạo ra ngay từ đầu.",
+      "ref": "Sách HDTH • Bài 1, tr. 25"
     },
     {
       "id": "b1-q4",
@@ -129,7 +132,8 @@ window.STUDY_DATA = {
         "D": "Tạo sự xâm lăng văn hóa."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 25)."
+      "explanation": "Mục tiêu cốt lõi của chiến lược “Diễn biến hòa bình” là làm suy yếu, chuyển hóa và tạo ra sự sụp đổ từ bên trong của chế độ xã hội chủ nghĩa bằng các biện pháp phi quân sự.",
+      "ref": "Sách HDTH • Bài 1, tr. 25"
     },
     {
       "id": "b1-q5",
@@ -145,7 +149,8 @@ window.STUDY_DATA = {
         "D": "Xóa bỏ vai trò lãnh đạo của Đảng với lực lượng vũ trang."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 25)."
+      "explanation": "Các thế lực thù địch rêu rao luận điệu “phi chính trị hóa”, “trung lập hóa” Quân đội và Công an nhằm tách lực lượng vũ trang ra khỏi sự lãnh đạo tuyệt đối, trực tiếp về mọi mặt của Đảng Cộng sản Việt Nam, làm mất bản chất giai cấp cách mạng của LLVT.",
+      "ref": "Sách HDTH • Bài 1, tr. 25"
     },
     {
       "id": "b1-q6",
@@ -161,7 +166,8 @@ window.STUDY_DATA = {
         "D": "Phá vỡ hệ thống nguyên tắc tổ chức trong hệ thống chính trị, nhất là nguyên tắc tập trung dân chủ."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 26)."
+      "explanation": "Đây là câu tìm ý sai: “Phá vỡ hệ thống kinh tế nhà nước” là nội dung chống phá trên lĩnh vực kinh tế, không phải nội dung chống phá trên lĩnh vực chính trị - tư tưởng.",
+      "ref": "Sách HDTH • Bài 1, tr. 26"
     },
     {
       "id": "b1-q7",
@@ -177,7 +183,8 @@ window.STUDY_DATA = {
         "D": "Phá hoại kinh tế bằng các rào cản kĩ thuật."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 26)."
+      "explanation": "Đây là câu tìm ý sai: “Phá vỡ phong tục tập quán, thuần phong mỹ tục” thuộc thủ đoạn chống phá về văn hóa - tư tưởng, không thuộc nhóm thủ đoạn chống phá về kinh tế.",
+      "ref": "Sách HDTH • Bài 1, tr. 26"
     },
     {
       "id": "b1-q8",
@@ -193,7 +200,8 @@ window.STUDY_DATA = {
         "D": "Xây dựng khối đại đoàn kết toàn dân."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 26)."
+      "explanation": "Đây là câu tìm ý sai: “Xây dựng khối đại đoàn kết toàn dân” là chủ trương, giải pháp đúng đắn của Đảng và Nhà nước ta; còn âm mưu của địch là chia rẽ, phá hoại khối đại đoàn kết dân tộc, tôn giáo.",
+      "ref": "Sách HDTH • Bài 1, tr. 26"
     },
     {
       "id": "b1-q9",
@@ -209,7 +217,8 @@ window.STUDY_DATA = {
         "D": "Áp đặt các giá trị văn hóa bên ngoài."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 26–27)."
+      "explanation": "Đây là câu tìm ý sai: Thế lực thù địch tìm cách truyền bá văn hóa ngoại lai đồi trụy, lối sống thực dụng để xóa bỏ bản sắc dân tộc chứ tuyệt đối không “tuyên truyền tư tưởng tiến bộ”.",
+      "ref": "Sách HDTH • Bài 1, tr. 26–27"
     },
     {
       "id": "b1-q10",
@@ -225,7 +234,8 @@ window.STUDY_DATA = {
         "D": "Gây chia rẽ mất đoàn kết giữa hai lực lượng."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 27)."
+      "explanation": "Đây là câu tìm ý sai: “Xây dựng quân đội và công an chính quy, tinh nhuệ, từng bước hiện đại” là chủ trương xây dựng LLVT vững mạnh của Đảng, Nhà nước ta, không phải thủ đoạn chống phá của địch.",
+      "ref": "Sách HDTH • Bài 1, tr. 27"
     },
     {
       "id": "b1-q11",
@@ -241,7 +251,8 @@ window.STUDY_DATA = {
         "D": "Giữ vững định hướng xã hội chủ nghĩa."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 27)."
+      "explanation": "Đây là câu tìm ý sai: Mục tiêu nhất quán của chủ nghĩa đế quốc và các thế lực thù địch là xóa bỏ vai trò lãnh đạo của Đảng và xóa bỏ chế độ XHCN ở Việt Nam; còn “Giữ vững định hướng xã hội chủ nghĩa” là mục tiêu bảo vệ của cách mạng nước ta.",
+      "ref": "Sách HDTH • Bài 1, tr. 27"
     },
     {
       "id": "b1-q12",
@@ -257,7 +268,8 @@ window.STUDY_DATA = {
         "D": "Cả 3 vấn đề trên."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 27)."
+      "explanation": "Các thế lực thù địch triệt để lợi dụng cả 3 vấn đề nhạy cảm là Dân tộc, Tôn giáo và Dân chủ - Nhân quyền làm ngòi nổ để vu khống, kích động chia rẽ và can thiệp vào công việc nội bộ của Việt Nam.",
+      "ref": "Sách HDTH • Bài 1, tr. 27"
     },
     {
       "id": "b1-q13",
@@ -273,7 +285,8 @@ window.STUDY_DATA = {
         "D": "Từ năm 1848."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 28)."
+      "explanation": "Chiến lược “Diễn biến hòa bình” bắt đầu được chủ nghĩa đế quốc (đứng đầu là Mỹ) đề ra và hình thành cơ bản từ sau Chiến tranh thế giới thứ hai (cuối những năm 1940) trong bối cảnh Chiến tranh lạnh chống Liên Xô và các nước XHCN.",
+      "ref": "Sách HDTH • Bài 1, tr. 28"
     },
     {
       "id": "b1-q14",
@@ -289,7 +302,8 @@ window.STUDY_DATA = {
         "D": "Thủ đoạn hợp tác, liên doanh, liên kết kinh tế."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 28)."
+      "explanation": "Đây là câu tìm ý sai: “Hợp tác, liên doanh, liên kết kinh tế” là hoạt động kinh tế đối ngoại hợp pháp, bình thường trong hội nhập quốc tế (kẻ địch chỉ lợi dụng sơ hở trong hợp tác để lồng ghép điều kiện chính trị chứ bản thân hợp tác kinh tế không phải thủ đoạn chống phá).",
+      "ref": "Sách HDTH • Bài 1, tr. 28"
     },
     {
       "id": "b1-q15",
@@ -305,7 +319,8 @@ window.STUDY_DATA = {
         "D": "Phát huy sức mạnh tổng hợp của khối đại đoàn kết toàn dân, của cả hệ thống chính trị, dưới sự lãnh đạo của Đảng Cộng sản Việt Nam trong đấu tranh chống “Diễn biến hòa bình”."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 28)."
+      "explanation": "Đây là quan điểm không đúng: Vì “Diễn biến hòa bình” tiến hành bằng biện pháp phi quân sự ngầm trên mọi lĩnh vực (kinh tế, chính trị, văn hóa, xã hội...), nên ta phải đấu tranh tổng hợp bằng nhiều biện pháp chứ không chỉ đơn thuần dùng sức mạnh bạo lực.",
+      "ref": "Sách HDTH • Bài 1, tr. 28"
     },
     {
       "id": "b1-q16",
@@ -321,7 +336,8 @@ window.STUDY_DATA = {
         "D": "Chính trị."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 28)."
+      "explanation": "Bạo loạn lật đổ là hành động chống phá bằng bạo lực có tổ chức nhằm lật đổ chính quyền địa phương hoặc trung ương, do đó mục đích và phạm vi diễn ra chủ yếu mang bản chất chính trị.",
+      "ref": "Sách HDTH • Bài 1, tr. 28"
     },
     {
       "id": "b1-q17",
@@ -337,7 +353,8 @@ window.STUDY_DATA = {
         "D": "Đánh chậm - tiến chắc."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 29)."
+      "explanation": "Chiến lược “Diễn biến hòa bình” được kẻ địch tiến hành theo phương châm “Mềm - ngầm - sâu” (dùng biện pháp phi vũ trang mềm dẻo, thẩm thấu ngầm lặng lẽ nhưng tác động sâu vào nhận thức, tư tưởng và thể chế bên trong).",
+      "ref": "Sách HDTH • Bài 1, tr. 29"
     },
     {
       "id": "b1-q18",
@@ -353,7 +370,8 @@ window.STUDY_DATA = {
         "D": "Hậu thuẫn."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 29)."
+      "explanation": "Trong hệ thống các thủ đoạn của “Diễn biến hòa bình”, thủ đoạn về kinh tế được địch xác định là “mũi nhọn” (đi trước mở đường, thông qua viện trợ, đầu tư, chuyển hóa kinh tế để gây sức ép chuyển hóa chính trị).",
+      "ref": "Sách HDTH • Bài 1, tr. 29"
     },
     {
       "id": "b1-q19",
@@ -369,7 +387,8 @@ window.STUDY_DATA = {
         "D": "Trung tâm văn hóa - chính trị."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 29)."
+      "explanation": "Kẻ địch thường nhắm vào những địa bàn nhạy cảm, nơi có biểu hiện yếu kém về quản lý kinh tế - xã hội, cơ sở chính trị lỏng lẻo, đời sống nhân dân còn khó khăn hoặc có bức xúc kéo dài để kích động gây rối và bạo loạn lật đổ.",
+      "ref": "Sách HDTH • Bài 1, tr. 29"
     },
     {
       "id": "b1-q20",
@@ -385,7 +404,8 @@ window.STUDY_DATA = {
         "D": "Bản chất, biện pháp, hình thức."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 1, trang 29)."
+      "explanation": "Giữa “Diễn biến hòa bình” và bạo loạn lật đổ giống nhau ở 3 điểm cốt lõi: cùng bản chất phản cách mạng, cùng mục tiêu xóa bỏ Đảng Cộng sản và chế độ XHCN, và cùng chủ thể tiến hành là chủ nghĩa đế quốc cùng các thế lực thù địch, phản động (chỉ khác nhau về biện pháp, hình thức tiến hành).",
+      "ref": "Sách HDTH • Bài 1, tr. 29"
     },
     {
       "id": "b1-ext1",
@@ -401,7 +421,8 @@ window.STUDY_DATA = {
         "D": "Biện pháp can thiệp ngoại giao đơn thuần."
       },
       "answer": "B",
-      "explanation": "“Diễn biến hòa bình” là chiến lược cơ bản nhằm lật đổ chế độ chính trị của các nước tiến bộ từ bên trong bằng các biện pháp phi quân sự."
+      "explanation": "“Diễn biến hòa bình” là chiến lược cơ bản nhằm lật đổ chế độ chính trị của các nước tiến bộ từ bên trong bằng các biện pháp phi quân sự.",
+      "ref": "Câu hỏi mở rộng • Bài 1"
     },
     {
       "id": "b1-ext2",
@@ -417,7 +438,8 @@ window.STUDY_DATA = {
         "D": "Tấn công mạng kết hợp chiến tranh tâm lý."
       },
       "answer": "A",
-      "explanation": "Bạo loạn lật đổ gồm 3 hình thức cơ bản: bạo loạn chính trị, bạo loạn vũ trang, hoặc bạo loạn chính trị kết hợp với vũ trang."
+      "explanation": "Bạo loạn lật đổ gồm 3 hình thức cơ bản: bạo loạn chính trị, bạo loạn vũ trang, hoặc bạo loạn chính trị kết hợp với vũ trang.",
+      "ref": "Câu hỏi mở rộng • Bài 1"
     },
     {
       "id": "b1-ext3",
@@ -433,7 +455,8 @@ window.STUDY_DATA = {
         "D": "Chỉ áp dụng một trong hai biện pháp đối với mỗi quốc gia."
       },
       "answer": "C",
-      "explanation": "“Diễn biến hòa bình” làm suy yếu từ bên trong, tạo tiền đề và thời cơ cho bạo loạn lật đổ; ngược lại bạo loạn lật đổ là đòn quyết định thúc đẩy sụp đổ nhanh hơn."
+      "explanation": "“Diễn biến hòa bình” làm suy yếu từ bên trong, tạo tiền đề và thời cơ cho bạo loạn lật đổ; ngược lại bạo loạn lật đổ là đòn quyết định thúc đẩy sụp đổ nhanh hơn.",
+      "ref": "Câu hỏi mở rộng • Bài 1"
     },
     {
       "id": "b1-ext4",
@@ -449,7 +472,8 @@ window.STUDY_DATA = {
         "D": "Chỉ sử dụng biện pháp thương lượng ngoại giao."
       },
       "answer": "A",
-      "explanation": "Nguyên tắc xử lý bạo loạn lật đổ là: nhanh gọn, kiên quyết, linh hoạt, đúng đối tượng, sử dụng lực lượng và phương thức phù hợp, không để lan rộng, kéo dài."
+      "explanation": "Nguyên tắc xử lý bạo loạn lật đổ là: nhanh gọn, kiên quyết, linh hoạt, đúng đối tượng, sử dụng lực lượng và phương thức phù hợp, không để lan rộng, kéo dài.",
+      "ref": "Câu hỏi mở rộng • Bài 1"
     },
     {
       "id": "b1-ext5",
@@ -465,7 +489,8 @@ window.STUDY_DATA = {
         "D": "Tinh giản biên chế bộ máy công quyền."
       },
       "answer": "B",
-      "explanation": "Đòi “đa nguyên chính trị, đa đảng đối lập” và xóa bỏ Điều 4 Hiến pháp là thủ đoạn chính trị trọng tâm nhằm xóa bỏ vai trò lãnh đạo của Đảng Cộng sản Việt Nam."
+      "explanation": "Đòi “đa nguyên chính trị, đa đảng đối lập” và xóa bỏ Điều 4 Hiến pháp là thủ đoạn chính trị trọng tâm nhằm xóa bỏ vai trò lãnh đạo của Đảng Cộng sản Việt Nam.",
+      "ref": "Câu hỏi mở rộng • Bài 1"
     },
     {
       "id": "b1-ext6",
@@ -481,7 +506,8 @@ window.STUDY_DATA = {
         "D": "Hạn chế xuất khẩu nông sản của Việt Nam."
       },
       "answer": "C",
-      "explanation": "Thủ đoạn kinh tế nhằm khích lệ kinh tế tư nhân lấn át kinh tế nhà nước, làm chệch hướng XHCN và dùng viện trợ, đầu tư để gây sức ép chính trị."
+      "explanation": "Thủ đoạn kinh tế nhằm khích lệ kinh tế tư nhân lấn át kinh tế nhà nước, làm chệch hướng XHCN và dùng viện trợ, đầu tư để gây sức ép chính trị.",
+      "ref": "Câu hỏi mở rộng • Bài 1"
     },
     {
       "id": "b1-ext7",
@@ -497,7 +523,8 @@ window.STUDY_DATA = {
         "D": "Chăm lo xây dựng lực lượng vũ trang ở địa phương vững mạnh."
       },
       "answer": "C",
-      "explanation": "Đảng ta chủ trương chủ động hội nhập quốc tế sâu rộng gắn với giữ vững độc lập, tự chủ chứ không đóng cửa, biệt lập."
+      "explanation": "Đảng ta chủ trương chủ động hội nhập quốc tế sâu rộng gắn với giữ vững độc lập, tự chủ chứ không đóng cửa, biệt lập.",
+      "ref": "Câu hỏi mở rộng • Bài 1"
     },
     {
       "id": "b1-ext8",
@@ -513,7 +540,8 @@ window.STUDY_DATA = {
         "D": "Quan hệ hợp tác hàng hải tại Bắc Âu."
       },
       "answer": "B",
-      "explanation": "Các thế lực thù địch đặc biệt chú trọng chia rẽ mối quan hệ đoàn kết truyền thống giữa Việt Nam với Lào và Campuchia nhằm cô lập nước ta."
+      "explanation": "Các thế lực thù địch đặc biệt chú trọng chia rẽ mối quan hệ đoàn kết truyền thống giữa Việt Nam với Lào và Campuchia nhằm cô lập nước ta.",
+      "ref": "Câu hỏi mở rộng • Bài 1"
     },
     {
       "id": "b1-ext9",
@@ -529,7 +557,8 @@ window.STUDY_DATA = {
         "D": "Các doanh nghiệp sản xuất vật liệu xây dựng."
       },
       "answer": "A",
-      "explanation": "Thế lực thù địch nhắm mạnh vào thế hệ trẻ, sinh viên, trí thức, văn nghệ sĩ để truyền bá lối sống thực dụng phương Tây, làm phai nhạt lý tưởng cách mạng."
+      "explanation": "Thế lực thù địch nhắm mạnh vào thế hệ trẻ, sinh viên, trí thức, văn nghệ sĩ để truyền bá lối sống thực dụng phương Tây, làm phai nhạt lý tưởng cách mạng.",
+      "ref": "Câu hỏi mở rộng • Bài 1"
     },
     {
       "id": "b1-ext10",
@@ -545,7 +574,8 @@ window.STUDY_DATA = {
         "D": "Thay thế hoàn toàn các hình thức ngoại giao nhân dân."
       },
       "answer": "B",
-      "explanation": "Mục tiêu nhất quán là làm thất bại mọi âm mưu, thủ đoạn DBHB, BLLĐ; giữ vững ổn định chính trị - xã hội, bảo vệ Đảng, Nhà nước, Nhân dân và chế độ XHCN."
+      "explanation": "Mục tiêu nhất quán là làm thất bại mọi âm mưu, thủ đoạn DBHB, BLLĐ; giữ vững ổn định chính trị - xã hội, bảo vệ Đảng, Nhà nước, Nhân dân và chế độ XHCN.",
+      "ref": "Câu hỏi mở rộng • Bài 1"
     },
     {
       "id": "b2-q1",
@@ -561,7 +591,8 @@ window.STUDY_DATA = {
         "D": "Các quốc gia, khu vực và trên quốc tế."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 51–52)."
+      "explanation": "Trong bối cảnh thế giới hiện nay, xung đột dân tộc, sắc tộc và tôn giáo vẫn diễn biến hết sức gay gắt, phức tạp không chỉ ở một châu lục riêng lẻ mà ở nhiều quốc gia, khu vực và trên phạm vi quốc tế.",
+      "ref": "Sách HDTH • Bài 2, tr. 51–52"
     },
     {
       "id": "b2-q2",
@@ -577,7 +608,8 @@ window.STUDY_DATA = {
         "D": "Vừa là quan điểm, vừa là mục tiêu của Nhà nước xã hội chủ nghĩa."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 52)."
+      "explanation": "Chủ nghĩa Mác - Lênin khẳng định giải quyết đúng đắn vấn đề dân tộc vừa là mục tiêu hướng tới (bình đẳng, tự quyết, đoàn kết giữa các dân tộc), vừa là động lực to lớn tạo nên sức mạnh của cách mạng xã hội chủ nghĩa.",
+      "ref": "Sách HDTH • Bài 2, tr. 52"
     },
     {
       "id": "b2-q3",
@@ -593,7 +625,8 @@ window.STUDY_DATA = {
         "D": "Các dân tộc phải có nền văn hóa chung."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 52)."
+      "explanation": "Theo Cương lĩnh dân tộc của V.I. Lênin, ba nguyên tắc cơ bản gồm: Các dân tộc hoàn toàn bình đẳng; Các dân tộc được quyền tự quyết; Liên hiệp công nhân tất cả các dân tộc. Trong đó “Các dân tộc hoàn toàn bình đẳng” là quyền thiêng liêng của các dân tộc.",
+      "ref": "Sách HDTH • Bài 2, tr. 52"
     },
     {
       "id": "b2-q4",
@@ -609,7 +642,8 @@ window.STUDY_DATA = {
         "D": "Phải bình đẳng, đoàn kết, tôn trọng và giúp đỡ cùng phát triển."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 52)."
+      "explanation": "Tư tưởng Hồ Chí Minh vận dụng sáng tạo chủ nghĩa Mác - Lênin vào thực tiễn Việt Nam với nội dung giải quyết vấn đề dân tộc hết sức toàn diện, phong phú, sâu sắc, khoa học và cách mạng.",
+      "ref": "Sách HDTH • Bài 2, tr. 52"
     },
     {
       "id": "b2-q5",
@@ -625,7 +659,8 @@ window.STUDY_DATA = {
         "D": "Các dân tộc thiểu số ở Việt Nam cư trú phân tán và xen kẽ."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 53)."
+      "explanation": "Một đặc trưng tiêu biểu của các dân tộc ở Việt Nam là cư trú phân tán và xen kẽ nhau (không một dân tộc nào có lãnh thổ cư trú biệt lập hoàn toàn), vừa thuận lợi cho giao lưu đoàn kết vừa đòi hỏi cảnh giác trước âm mưu chia rẽ của địch.",
+      "ref": "Sách HDTH • Bài 2, tr. 53"
     },
     {
       "id": "b2-q6",
@@ -641,7 +676,8 @@ window.STUDY_DATA = {
         "D": "Các dân tộc ở nước ta có quy mô dân số và trình độ phát triển đồng đều."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 53)."
+      "explanation": "54 dân tộc ở Việt Nam có quy mô dân số rất chênh lệch (dân tộc Kinh chiếm đa số khoảng trên 85%, có những dân tộc chỉ vài trăm người) và trình độ phát triển kinh tế - xã hội giữa các vùng, các dân tộc còn không đồng đều.",
+      "ref": "Sách HDTH • Bài 2, tr. 53"
     },
     {
       "id": "b2-q7",
@@ -657,7 +693,8 @@ window.STUDY_DATA = {
         "D": "Chuẩn mực đạo đức, truyền thống được con người tiếp nhận, tin theo."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 53)."
+      "explanation": "Theo Từ điển Bách khoa Quân sự Việt Nam và quan điểm Mác - Lênin: Tôn giáo là một hình thái ý thức xã hội, phản ánh hiện thực khách quan một cách hoang đường, ảo tưởng, phù hợp với tâm lý và hành vi của một bộ phận con người.",
+      "ref": "Sách HDTH • Bài 2, tr. 53"
     },
     {
       "id": "b2-q8",
@@ -673,7 +710,8 @@ window.STUDY_DATA = {
         "D": "Chính trị - xã hội, kinh tế và tinh thần."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 53–54)."
+      "explanation": "Sự ra đời và tồn tại của tôn giáo bắt nguồn từ 3 nguồn gốc cơ bản: nguồn gốc kinh tế - xã hội (sự bất lực trước tự nhiên và áp bức xã hội), nguồn gốc nhận thức (giới hạn của nhận thức trước thế giới) và nguồn gốc tâm lý (sợ hãi, mong cầu bình an, tình cảm...).",
+      "ref": "Sách HDTH • Bài 2, tr. 53–54"
     },
     {
       "id": "b2-q9",
@@ -689,7 +727,8 @@ window.STUDY_DATA = {
         "D": "Tính kế thừa, tính xây dựng, tính phục vụ."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 54)."
+      "explanation": "Tôn giáo có 3 tính chất cơ bản: Tính lịch sử (ra đời, biến đổi theo điều kiện lịch sử), Tính quần chúng (số lượng tín đồ đông đảo, là nơi sinh hoạt tinh thần của nhiều người) và Tính chính trị (xuất hiện khi xã hội phân chia giai cấp và các thế lực lợi dụng tôn giáo cho mục đích chính trị).",
+      "ref": "Sách HDTH • Bài 2, tr. 54"
     },
     {
       "id": "b2-q10",
@@ -705,7 +744,8 @@ window.STUDY_DATA = {
         "D": "Quán triệt quan điểm tôn trọng giáo lý."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 54)."
+      "explanation": "Vì ở mỗi thời kỳ lịch sử, mỗi quốc gia, vai trò và tác động của từng tôn giáo khác nhau nên chủ nghĩa Mác - Lênin yêu cầu phải luôn quán triệt quan điểm lịch sử, cụ thể khi xem xét và giải quyết vấn đề tôn giáo, tránh giáo điều, máy móc.",
+      "ref": "Sách HDTH • Bài 2, tr. 54"
     },
     {
       "id": "b2-q11",
@@ -721,7 +761,8 @@ window.STUDY_DATA = {
         "D": "Vận động quần chúng sống “từ bi, bác ái”."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 54)."
+      "explanation": "Đảng ta xác định nội dung cốt lõi của công tác tôn giáo là công tác vận động quần chúng, nhằm động viên đồng bào có đạo nêu cao tinh thần yêu nước, sống “tốt đời, đẹp đạo”, đóng góp xây dựng và bảo vệ Tổ quốc.",
+      "ref": "Sách HDTH • Bài 2, tr. 54"
     },
     {
       "id": "b2-q12",
@@ -737,7 +778,8 @@ window.STUDY_DATA = {
         "D": "Thực hiện tốt chính sách đền ơn đáp nghĩa."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 54)."
+      "explanation": "Kẻ địch thường lợi dụng sự nghèo nàn, lạc hậu và khoảng cách chênh lệch vùng miền để kích động đồng bào; do đó thực hiện tốt chính sách phát triển kinh tế - xã hội vùng dân tộc, miền núi là giải pháp nền tảng, căn cơ nhất để vô hiệu hóa âm mưu lợi dụng của địch.",
+      "ref": "Sách HDTH • Bài 2, tr. 54"
     },
     {
       "id": "b2-q13",
@@ -753,7 +795,8 @@ window.STUDY_DATA = {
         "D": "Kịp thời phát hiện, ngăn chặn, đối phó có hiệu quả đối với những lực lượng phản động."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 55)."
+      "explanation": "Chăm lo nâng cao đời sống vật chất, tinh thần cho đồng bào các dân tộc, các tôn giáo giúp củng cố niềm tin của nhân dân với Đảng, Nhà nước và xóa bỏ mảnh đất nảy sinh sự bất mãn mà kẻ thù thường lợi dụng.",
+      "ref": "Sách HDTH • Bài 2, tr. 55"
     },
     {
       "id": "b2-q14",
@@ -769,7 +812,8 @@ window.STUDY_DATA = {
         "D": "Cả ba ý trên đều đúng."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 55)."
+      "explanation": "Quá trình hình thành từ thế kỷ VII (tính lịch sử), số lượng tín đồ hàng đầu thế giới (tính quần chúng) và tầm ảnh hưởng sâu rộng tới đời sống chính trị - quốc tế (tính chính trị) của Đạo Hồi phản ánh đầy đủ cả 3 tính chất của tôn giáo.",
+      "ref": "Sách HDTH • Bài 2, tr. 55"
     },
     {
       "id": "b2-q15",
@@ -785,7 +829,8 @@ window.STUDY_DATA = {
         "D": "Tuyệt đối không được sử dụng mệnh lệnh hành chính cưỡng chế, tuyên chiến, xóa bỏ tôn giáo."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 55)."
+      "explanation": "Tôn giáo gắn với nhận thức và tình cảm tâm linh sâu sắc của quần chúng, vì vậy chủ nghĩa Mác - Lênin nhấn mạnh tuyệt đối không được dùng mệnh lệnh hành chính áp đặt, cưỡng chế hay “tuyên chiến” xóa bỏ tôn giáo.",
+      "ref": "Sách HDTH • Bài 2, tr. 55"
     },
     {
       "id": "b2-q16",
@@ -801,7 +846,8 @@ window.STUDY_DATA = {
         "D": "9 chương, 86 điều."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 55)."
+      "explanation": "Luật Tín ngưỡng, tôn giáo số 02/2016/QH14 của nước ta gồm 9 chương và 68 điều, quy định toàn diện về quyền tự do tín ngưỡng, tôn giáo và trách nhiệm quản lý nhà nước.",
+      "ref": "Sách HDTH • Bài 2, tr. 55"
     },
     {
       "id": "b2-q17",
@@ -817,7 +863,8 @@ window.STUDY_DATA = {
         "D": "19/12/2016."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 56)."
+      "explanation": "Luật Tín ngưỡng, tôn giáo được Quốc hội nước CHXHCN Việt Nam khóa XIV, kỳ họp thứ 2 thông qua vào ngày 18/11/2016 (có hiệu lực từ ngày 01/01/2018).",
+      "ref": "Sách HDTH • Bài 2, tr. 56"
     },
     {
       "id": "b2-q18",
@@ -833,7 +880,8 @@ window.STUDY_DATA = {
         "D": "văn hóa / động lực"
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 56)."
+      "explanation": "Theo văn kiện và giáo trình chuẩn: “Đoàn kết thống nhất đã trở thành giá trị tinh thần truyền thống quý báu của dân tộc, là sức mạnh để dân tộc ta tiếp tục xây dựng và phát triển đất nước”.",
+      "ref": "Sách HDTH • Bài 2, tr. 56"
     },
     {
       "id": "b2-q19",
@@ -849,7 +897,8 @@ window.STUDY_DATA = {
         "D": "Cả 3 đáp án trên đều sai."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 56)."
+      "explanation": "Theo Điều 37 Luật Tín ngưỡng, tôn giáo năm 2016, chương trình đào tạo tại các cơ sở đào tạo tôn giáo bắt buộc phải có hai môn học là Lịch sử Việt Nam và Pháp luật Việt Nam.",
+      "ref": "Sách HDTH • Bài 2, tr. 56"
     },
     {
       "id": "b2-q20",
@@ -865,7 +914,8 @@ window.STUDY_DATA = {
         "D": "Ủy ban Dân tộc"
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 2, trang 56)."
+      "explanation": "Ủy ban Dân tộc là cơ quan ngang Bộ của Chính phủ, thực hiện chức năng quản lý nhà nước về công tác dân tộc trong phạm vi cả nước (còn Hội đồng Dân tộc là cơ quan của Quốc hội).",
+      "ref": "Sách HDTH • Bài 2, tr. 56"
     },
     {
       "id": "b2-ext1",
@@ -881,7 +931,8 @@ window.STUDY_DATA = {
         "D": "63 dân tộc."
       },
       "answer": "B",
-      "explanation": "Việt Nam là quốc gia đa dân tộc gồm 54 dân tộc anh em cùng chung sống đoàn kết, gắn bó lâu đời."
+      "explanation": "Việt Nam là quốc gia đa dân tộc gồm 54 dân tộc anh em cùng chung sống đoàn kết, gắn bó lâu đời.",
+      "ref": "Câu hỏi mở rộng • Bài 2"
     },
     {
       "id": "b2-ext2",
@@ -897,7 +948,8 @@ window.STUDY_DATA = {
         "D": "Các dân tộc bình đẳng thương mại; hợp tác biên giới; tôn trọng tôn giáo."
       },
       "answer": "A",
-      "explanation": "Ba nguyên tắc trong Cương lĩnh dân tộc của Lênin: (1) Các dân tộc hoàn toàn bình đẳng; (2) Các dân tộc được quyền tự quyết; (3) Liên hiệp công nhân tất cả các dân tộc."
+      "explanation": "Ba nguyên tắc trong Cương lĩnh dân tộc của Lênin: (1) Các dân tộc hoàn toàn bình đẳng; (2) Các dân tộc được quyền tự quyết; (3) Liên hiệp công nhân tất cả các dân tộc.",
+      "ref": "Câu hỏi mở rộng • Bài 2"
     },
     {
       "id": "b2-ext3",
@@ -913,7 +965,8 @@ window.STUDY_DATA = {
         "D": "Tách biệt khu vực cư trú của từng dân tộc thiểu số."
       },
       "answer": "B",
-      "explanation": "Hiến pháp và văn kiện Đảng khẳng định nguyên tắc: Các dân tộc bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển."
+      "explanation": "Hiến pháp và văn kiện Đảng khẳng định nguyên tắc: Các dân tộc bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển.",
+      "ref": "Câu hỏi mở rộng • Bài 2"
     },
     {
       "id": "b2-ext4",
@@ -929,7 +982,8 @@ window.STUDY_DATA = {
         "D": "Hoạt động từ thiện nhân đạo của các cơ sở tôn giáo."
       },
       "answer": "C",
-      "explanation": "Đảng và Nhà nước bảo đảm quyền tự do tín ngưỡng, tôn giáo và không tín ngưỡng, tôn giáo của công dân, đồng thời kiên quyết bài trừ mê tín dị đoan và hành vi lợi dụng tôn giáo trái pháp luật."
+      "explanation": "Đảng và Nhà nước bảo đảm quyền tự do tín ngưỡng, tôn giáo và không tín ngưỡng, tôn giáo của công dân, đồng thời kiên quyết bài trừ mê tín dị đoan và hành vi lợi dụng tôn giáo trái pháp luật.",
+      "ref": "Câu hỏi mở rộng • Bài 2"
     },
     {
       "id": "b2-ext5",
@@ -945,7 +999,8 @@ window.STUDY_DATA = {
         "D": "Chỉ gồm các nghi thức lễ hội dân gian theo mùa."
       },
       "answer": "A",
-      "explanation": "Với tư cách một cộng đồng xã hội, tôn giáo gồm: hệ thống giáo lý, nghi lễ/giáo luật, tổ chức tôn giáo, đội ngũ chức sắc/tín đồ và cơ sở vật chất phục vụ hoạt động tôn giáo."
+      "explanation": "Với tư cách một cộng đồng xã hội, tôn giáo gồm: hệ thống giáo lý, nghi lễ/giáo luật, tổ chức tôn giáo, đội ngũ chức sắc/tín đồ và cơ sở vật chất phục vụ hoạt động tôn giáo.",
+      "ref": "Câu hỏi mở rộng • Bài 2"
     },
     {
       "id": "b2-ext6",
@@ -961,7 +1016,8 @@ window.STUDY_DATA = {
         "D": "Tổ chức giao lưu thể thao quần chúng liên vùng."
       },
       "answer": "B",
-      "explanation": "Kẻ thù thường kích động mâu thuẫn sắc tộc, lợi dụng tà đạo/đội lốt tôn giáo để lôi kéo đòi ly khai, tự trị (như âm mưu “Nhà nước Đề Ga”, “Vương quốc Mông”...)."
+      "explanation": "Kẻ thù thường kích động mâu thuẫn sắc tộc, lợi dụng tà đạo/đội lốt tôn giáo để lôi kéo đòi ly khai, tự trị (như âm mưu “Nhà nước Đề Ga”, “Vương quốc Mông”...).",
+      "ref": "Câu hỏi mở rộng • Bài 2"
     },
     {
       "id": "b2-ext7",
@@ -977,7 +1033,8 @@ window.STUDY_DATA = {
         "D": "Dùng biện pháp hành chính áp đặt để xóa bỏ nhanh chóng các tôn giáo trong thời kỳ quá độ."
       },
       "answer": "D",
-      "explanation": "Chủ nghĩa Mác - Lênin và Đảng ta khẳng định tôn giáo còn tồn tại lâu dài, tuyệt đối không dùng mệnh lệnh hành chính để cưỡng chế, xóa bỏ tôn giáo."
+      "explanation": "Chủ nghĩa Mác - Lênin và Đảng ta khẳng định tôn giáo còn tồn tại lâu dài, tuyệt đối không dùng mệnh lệnh hành chính để cưỡng chế, xóa bỏ tôn giáo.",
+      "ref": "Câu hỏi mở rộng • Bài 2"
     },
     {
       "id": "b2-ext8",
@@ -993,7 +1050,8 @@ window.STUDY_DATA = {
         "D": "Chỉ riêng chính quyền cấp xã nơi có cơ sở thờ tự."
       },
       "answer": "C",
-      "explanation": "Nghị quyết Trung ương khẳng định: Công tác tôn giáo là trách nhiệm của cả hệ thống chính trị dưới sự lãnh đạo của Đảng."
+      "explanation": "Nghị quyết Trung ương khẳng định: Công tác tôn giáo là trách nhiệm của cả hệ thống chính trị dưới sự lãnh đạo của Đảng.",
+      "ref": "Câu hỏi mở rộng • Bài 2"
     },
     {
       "id": "b2-ext9",
@@ -1009,7 +1067,8 @@ window.STUDY_DATA = {
         "D": "Có trình độ phát triển kinh tế - xã hội hoàn toàn ngang bằng nhau ở mọi vùng."
       },
       "answer": "B",
-      "explanation": "Đoàn kết gắn bó lâu đời trong cộng đồng dân tộc Việt Nam thống nhất là đặc trưng nổi bật và truyền thống quý báu nhất của 54 dân tộc Việt Nam."
+      "explanation": "Đoàn kết gắn bó lâu đời trong cộng đồng dân tộc Việt Nam thống nhất là đặc trưng nổi bật và truyền thống quý báu nhất của 54 dân tộc Việt Nam.",
+      "ref": "Câu hỏi mở rộng • Bài 2"
     },
     {
       "id": "b2-ext10",
@@ -1025,7 +1084,8 @@ window.STUDY_DATA = {
         "D": "Được miễn trừ mọi quy định của pháp luật hành chính."
       },
       "answer": "A",
-      "explanation": "Điều 24 Hiến pháp 2013 khẳng định: Các tôn giáo bình đẳng trước pháp luật; không ai được xâm phạm tự do tín ngưỡng, tôn giáo hoặc lợi dụng tín ngưỡng, tôn giáo để vi phạm pháp luật."
+      "explanation": "Điều 24 Hiến pháp 2013 khẳng định: Các tôn giáo bình đẳng trước pháp luật; không ai được xâm phạm tự do tín ngưỡng, tôn giáo hoặc lợi dụng tín ngưỡng, tôn giáo để vi phạm pháp luật.",
+      "ref": "Câu hỏi mở rộng • Bài 2"
     },
     {
       "id": "b3-q1",
@@ -1041,7 +1101,8 @@ window.STUDY_DATA = {
         "D": "Phòng ngừa và ngăn chặn."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 77)."
+      "explanation": "Do hậu quả ô nhiễm môi trường rất khó khắc phục và tốn kém lâu dài, pháp luật bảo vệ môi trường Việt Nam xác định phương châm lấy “phòng ngừa và ngăn chặn” là nguyên tắc chủ đạo, kết hợp khắc phục ô nhiễm và cải thiện môi trường.",
+      "ref": "Sách HDTH • Bài 3, tr. 77"
     },
     {
       "id": "b3-q2",
@@ -1057,7 +1118,8 @@ window.STUDY_DATA = {
         "D": "Giải quyết những tranh chấp giữa các chủ thể trong bảo vệ môi trường."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 77)."
+      "explanation": "Pháp luật bảo vệ môi trường vừa quy định quy chuẩn hành vi, chế tài xử lý, vừa là căn cứ pháp lý chuẩn mực để giải quyết các tranh chấp phát sinh liên quan đến bảo vệ môi trường (bồi thường thiệt hại, khiếu nại, tố tụng môi trường).",
+      "ref": "Sách HDTH • Bài 3, tr. 77"
     },
     {
       "id": "b3-q3",
@@ -1073,7 +1135,8 @@ window.STUDY_DATA = {
         "D": "Các văn bản hướng dẫn của Bộ, cơ quan ngang Bộ."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 78)."
+      "explanation": "Các biện pháp xử lý vi phạm pháp luật về bảo vệ môi trường gồm 3 nhóm chế tài chính: xử lý hình sự, xử lý vi phạm hành chính và xử lý trách nhiệm dân sự (buộc khắc phục hậu quả, bồi thường thiệt hại). Các phương án A, B, D là tên văn bản pháp luật chứ không phải biện pháp xử lý.",
+      "ref": "Sách HDTH • Bài 3, tr. 78"
     },
     {
       "id": "b3-q4",
@@ -1089,7 +1152,8 @@ window.STUDY_DATA = {
         "D": "Xử lý trách nhiệm dân sự trong bảo vệ môi trường."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 78)."
+      "explanation": "Các quy định cụ thể về tổ chức bộ máy, phân công quản lý và điều hành hoạt động bảo vệ môi trường được quy định chi tiết trong hệ thống Nghị định, Nghị quyết của Chính phủ và Quyết định, Chỉ thị của Thủ tướng Chính phủ.",
+      "ref": "Sách HDTH • Bài 3, tr. 78"
     },
     {
       "id": "b3-q5",
@@ -1105,7 +1169,8 @@ window.STUDY_DATA = {
         "D": "Pháp lệnh quy định về môi trường."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 78)."
+      "explanation": "Chỉ có Bộ luật Hình sự mới là văn bản pháp quy quy định về tội phạm và hình phạt; các tội phạm về môi trường hiện hành được quy định tại Chương XIX Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung năm 2017).",
+      "ref": "Sách HDTH • Bài 3, tr. 78"
     },
     {
       "id": "b3-q6",
@@ -1121,7 +1186,8 @@ window.STUDY_DATA = {
         "D": "Mặt khách quan của chủ thể."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 78)."
+      "explanation": "Trong các dấu hiệu pháp lý cấu thành tội phạm về môi trường (khách thể, mặt khách quan, chủ thể, mặt chủ quan), “mặt chủ quan của tội phạm” (lỗi cố ý hoặc vô ý, động cơ vụ lợi...) là một trong bốn yếu tố cấu thành pháp lý chuẩn xác; các phương án còn lại diễn đạt sai thuật ngữ luật hình sự.",
+      "ref": "Sách HDTH • Bài 3, tr. 78"
     },
     {
       "id": "b3-q7",
@@ -1137,7 +1203,8 @@ window.STUDY_DATA = {
         "D": "Các cá nhân, tổ chức thực hiện một cách cố ý hoặc vô ý."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 79)."
+      "explanation": "Bên cạnh chủ thể thường (cá nhân đủ tuổi, năng lực TNHS và pháp nhân thương mại), một số tội phạm liên quan đến quản lý môi trường đòi hỏi “chủ thể đặc biệt” là người có chức vụ, quyền hạn trong quản lý, cấp phép, kiểm soát môi trường.",
+      "ref": "Sách HDTH • Bài 3, tr. 79"
     },
     {
       "id": "b3-q8",
@@ -1153,7 +1220,8 @@ window.STUDY_DATA = {
         "D": "sự tồn tại và phát triển bền vững"
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 79)."
+      "explanation": "Theo Khoản 1 Điều 3 Luật Bảo vệ môi trường: “Môi trường bao gồm các yếu tố vật chất tự nhiên và nhân tạo quan hệ mật thiết với nhau, bao quanh con người, có ảnh hưởng đến đời sống, kinh tế, xã hội, sự tồn tại, phát triển của con người, sinh vật và tự nhiên”.",
+      "ref": "Sách HDTH • Bài 3, tr. 79"
     },
     {
       "id": "b3-q9",
@@ -1169,7 +1237,8 @@ window.STUDY_DATA = {
         "D": "Nhận thức chưa cao về bảo vệ môi trường của một số bộ phận cơ quan quản lý nhà nước."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 79)."
+      "explanation": "Đây là câu tìm yếu tố KHÔNG phải khách quan: “Nhận thức chưa cao về bảo vệ môi trường của một số bộ phận cơ quan quản lý nhà nước” thuộc nhóm nguyên nhân, điều kiện chủ quan (thuộc về nhận thức, ý thức con người/bộ máy thực thi), không phải nguyên nhân khách quan.",
+      "ref": "Sách HDTH • Bài 3, tr. 79"
     },
     {
       "id": "b3-q10",
@@ -1185,7 +1254,8 @@ window.STUDY_DATA = {
         "D": "Nhiều chính sách ưu đãi được ban hành tập trung cho lợi ích kinh tế, không quan tâm đến bảo vệ môi trường."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 79)."
+      "explanation": "Đây là câu tìm yếu tố KHÔNG phải chủ quan: Việc cơ chế, chính sách phát triển kinh tế chưa đồng bộ, còn kẽ hở ưu tiên kinh tế hơn BVMT được giáo trình xếp vào nhóm nguyên nhân, điều kiện khách quan từ cơ chế chính sách; còn A, B, C là hạn chế chủ quan trong nhận thức và tổ chức thực thi.",
+      "ref": "Sách HDTH • Bài 3, tr. 79"
     },
     {
       "id": "b3-q11",
@@ -1201,7 +1271,8 @@ window.STUDY_DATA = {
         "D": "Cảnh cáo và tịch thu tang vật, phương tiện vi phạm."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 80)."
+      "explanation": "Theo Luật Xử lý vi phạm hành chính và Nghị định xử phạt VPHC về bảo vệ môi trường, các hình thức xử phạt chính và bổ sung tiêu biểu gồm: cảnh cáo, phạt tiền, tịch thu tang vật, phương tiện vi phạm hành chính (kèm tước giấy phép, đình chỉ hoạt động).",
+      "ref": "Sách HDTH • Bài 3, tr. 80"
     },
     {
       "id": "b3-q12",
@@ -1217,7 +1288,8 @@ window.STUDY_DATA = {
         "D": "Ý thức coi thường pháp luật, sống thiếu kỷ cương."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 80)."
+      "explanation": "Xét từ phía trực tiếp người/tổ chức thực hiện hành vi vi phạm, nguyên nhân cốt lõi là ý thức coi thường pháp luật, sống thiếu kỷ cương, chạy theo lợi ích cục bộ bất chấp hậu quả đối với môi trường.",
+      "ref": "Sách HDTH • Bài 3, tr. 80"
     },
     {
       "id": "b3-q13",
@@ -1233,7 +1305,8 @@ window.STUDY_DATA = {
         "D": "Giáo dục các đối tượng vi phạm pháp luật về môi trường."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 80)."
+      "explanation": "Nội dung đầu tiên và quan trọng của công tác phòng, chống VPPL về BVMT là phải nắm tình hình, nghiên cứu và xác định rõ các nguyên nhân, điều kiện làm phát sinh vi phạm để đề ra giải pháp phòng ngừa trúng đích.",
+      "ref": "Sách HDTH • Bài 3, tr. 80"
     },
     {
       "id": "b3-q14",
@@ -1249,7 +1322,8 @@ window.STUDY_DATA = {
         "D": "Tổ chức lực lượng thực hiện các hoạt động khắc phục nguyên nhân của tội phạm về môi trường."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 80–81)."
+      "explanation": "Hệ thống các biện pháp phòng, chống VPPL về BVMT gồm: biện pháp tổ chức - hành chính, biện pháp kinh tế, biện pháp khoa học - công nghệ, biện pháp tuyên truyền - giáo dục và biện pháp pháp luật. (Các phương án A, C, D là nội dung công tác, không phải tên nhóm biện pháp).",
+      "ref": "Sách HDTH • Bài 3, tr. 80–81"
     },
     {
       "id": "b3-q15",
@@ -1265,7 +1339,8 @@ window.STUDY_DATA = {
         "D": "Biện pháp pháp luật."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 81)."
+      "explanation": "Các biện pháp phòng, chống chung (phòng ngừa xã hội) gồm kinh tế, khoa học - công nghệ, pháp luật, tuyên truyền giáo dục...; còn “biện pháp điều tra, xử lý” là hoạt động nghiệp vụ chuyên trách của các cơ quan bảo vệ pháp luật khi hành vi vi phạm đã xảy ra.",
+      "ref": "Sách HDTH • Bài 3, tr. 81"
     },
     {
       "id": "b3-q16",
@@ -1281,7 +1356,8 @@ window.STUDY_DATA = {
         "D": "Bộ Tài nguyên và Môi trường."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 81)."
+      "explanation": "Các tổ chức chính trị - xã hội, đoàn thể quần chúng (Mặt trận Tổ quốc, Đoàn Thanh niên, Hội Phụ nữ, Hội Nông dân...) và đông đảo công dân chính là cơ sở chính trị - xã hội rộng lớn, vững chắc của Nhà nước trong công tác bảo vệ môi trường.",
+      "ref": "Sách HDTH • Bài 3, tr. 81"
     },
     {
       "id": "b3-q17",
@@ -1297,7 +1373,8 @@ window.STUDY_DATA = {
         "D": "Đội ngũ cán bộ, chiến sĩ chưa đủ biên chế ở các cấp Công an."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 81)."
+      "explanation": "Một đặc điểm nổi bật của công tác phòng, chống VPPL về bảo vệ môi trường là chủ thể tham gia rất đa dạng (từ các cơ quan nhà nước, lực lượng chuyên trách đến doanh nghiệp, tổ chức xã hội và mọi công dân). Các ý A, C, D là hạn chế/khó khăn chứ không phải đặc điểm bản chất.",
+      "ref": "Sách HDTH • Bài 3, tr. 81"
     },
     {
       "id": "b3-q18",
@@ -1313,7 +1390,8 @@ window.STUDY_DATA = {
         "D": "Hành vi vi phạm các quy định về khắc phục sự cố môi trường."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 81–82)."
+      "explanation": "“Hành vi hủy hoại rừng” với quy mô, mức độ nghiêm trọng là tội danh hình sự đặc trưng được quy định tại Điều 243 Bộ luật Hình sự (Tội hủy hoại rừng), phân biệt với các nhóm hành vi vi phạm quy chế quản lý hành chính về môi trường thông thường.",
+      "ref": "Sách HDTH • Bài 3, tr. 81–82"
     },
     {
       "id": "b3-q19",
@@ -1329,7 +1407,8 @@ window.STUDY_DATA = {
         "D": "Quản lý nhà nước đối với lực lượng trực tiếp tham gia phòng, chống vi phạm pháp luật về bảo vệ môi trường."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 82)."
+      "explanation": "Theo đánh giá thực trạng trong giáo trình, công tác quản lý nhà nước đối với nước thải (khu công nghiệp, làng nghề, nước thải sinh hoạt đô thị) vẫn còn nhiều bất cập, hạ tầng thu gom xử lý chưa theo kịp tốc độ đô thị hóa và sản xuất.",
+      "ref": "Sách HDTH • Bài 3, tr. 82"
     },
     {
       "id": "b3-q20",
@@ -1345,7 +1424,8 @@ window.STUDY_DATA = {
         "D": "Hướng dẫn, thanh tra công tác bảo vệ môi trường."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 3, trang 82)."
+      "explanation": "Đối với sinh viên (công dân đang học tập, không phải cơ quan điều tra hay thanh tra chuyên ngành), trách nhiệm thiết thực nhất là hình thành ý thức, thái độ đúng đắn và trách nhiệm tự giác trong các hoạt động bảo vệ môi trường, tuyên truyền và tố giác vi phạm.",
+      "ref": "Sách HDTH • Bài 3, tr. 82"
     },
     {
       "id": "b3-ext1",
@@ -1361,7 +1441,8 @@ window.STUDY_DATA = {
         "D": "Thông qua năm 2022, có hiệu lực từ ngày 01/01/2023."
       },
       "answer": "B",
-      "explanation": "Luật Bảo vệ môi trường số 72/2020/QH14 được thông qua ngày 17/11/2020 và chính thức có hiệu lực thi hành từ ngày 01/01/2022."
+      "explanation": "Luật Bảo vệ môi trường số 72/2020/QH14 được thông qua ngày 17/11/2020 và chính thức có hiệu lực thi hành từ ngày 01/01/2022.",
+      "ref": "Câu hỏi mở rộng • Bài 3"
     },
     {
       "id": "b3-ext2",
@@ -1377,7 +1458,8 @@ window.STUDY_DATA = {
         "D": "Hộ gia đình cá thể không đăng ký kinh doanh."
       },
       "answer": "B",
-      "explanation": "Bộ luật Hình sự 2015 (sửa đổi 2017) bổ sung trách nhiệm hình sự của Pháp nhân thương mại đối với nhiều tội danh xâm phạm môi trường (Chương XIX)."
+      "explanation": "Bộ luật Hình sự 2015 (sửa đổi 2017) bổ sung trách nhiệm hình sự của Pháp nhân thương mại đối với nhiều tội danh xâm phạm môi trường (Chương XIX).",
+      "ref": "Câu hỏi mở rộng • Bài 3"
     },
     {
       "id": "b3-ext3",
@@ -1393,7 +1475,8 @@ window.STUDY_DATA = {
         "D": "Cảnh sát quản lý hành chính về trật tự xã hội."
       },
       "answer": "B",
-      "explanation": "Cảnh sát phòng, chống tội phạm về môi trường là lực lượng chuyên trách nòng cốt trong phát hiện, điều tra, xử lý tội phạm và VPPL về bảo vệ môi trường."
+      "explanation": "Cảnh sát phòng, chống tội phạm về môi trường là lực lượng chuyên trách nòng cốt trong phát hiện, điều tra, xử lý tội phạm và VPPL về bảo vệ môi trường.",
+      "ref": "Câu hỏi mở rộng • Bài 3"
     },
     {
       "id": "b3-ext4",
@@ -1409,7 +1492,8 @@ window.STUDY_DATA = {
         "D": "Chỉ bao gồm các hành vi gây ô nhiễm nguồn nước."
       },
       "answer": "A",
-      "explanation": "Dưới góc độ pháp lý và phòng ngừa, VPPL về BVMT bao gồm tội phạm về môi trường (xử lý hình sự) và vi phạm hành chính về BVMT."
+      "explanation": "Dưới góc độ pháp lý và phòng ngừa, VPPL về BVMT bao gồm tội phạm về môi trường (xử lý hình sự) và vi phạm hành chính về BVMT.",
+      "ref": "Câu hỏi mở rộng • Bài 3"
     },
     {
       "id": "b3-ext5",
@@ -1425,7 +1509,8 @@ window.STUDY_DATA = {
         "D": "Hoạt động lưu thông tiền tệ và tín dụng ngân hàng."
       },
       "answer": "B",
-      "explanation": "Tội phạm về môi trường xâm phạm các quy định quản lý nhà nước về BVMT, làm biến đổi trạng thái, tính chất môi trường, đe dọa sự bền vững sinh thái và sức khỏe con người."
+      "explanation": "Tội phạm về môi trường xâm phạm các quy định quản lý nhà nước về BVMT, làm biến đổi trạng thái, tính chất môi trường, đe dọa sự bền vững sinh thái và sức khỏe con người.",
+      "ref": "Câu hỏi mở rộng • Bài 3"
     },
     {
       "id": "b3-ext6",
@@ -1441,7 +1526,8 @@ window.STUDY_DATA = {
         "D": "Do yêu cầu bắt buộc của đối tác thương mại."
       },
       "answer": "B",
-      "explanation": "Phần lớn các đối tượng vi phạm vì động cơ vụ lợi kinh tế, muốn giảm chi phí vận hành hệ thống xử lý chất thải để thu lợi bất chính."
+      "explanation": "Phần lớn các đối tượng vi phạm vì động cơ vụ lợi kinh tế, muốn giảm chi phí vận hành hệ thống xử lý chất thải để thu lợi bất chính.",
+      "ref": "Câu hỏi mở rộng • Bài 3"
     },
     {
       "id": "b3-ext7",
@@ -1457,7 +1543,8 @@ window.STUDY_DATA = {
         "D": "Chương XXII."
       },
       "answer": "C",
-      "explanation": "Chương XIX Bộ luật Hình sự 2015 (sửa đổi, bổ sung 2017) quy định “Các tội phạm về môi trường” (từ Điều 235 đến Điều 246)."
+      "explanation": "Chương XIX Bộ luật Hình sự 2015 (sửa đổi, bổ sung 2017) quy định “Các tội phạm về môi trường” (từ Điều 235 đến Điều 246).",
+      "ref": "Câu hỏi mở rộng • Bài 3"
     },
     {
       "id": "b3-ext8",
@@ -1473,7 +1560,8 @@ window.STUDY_DATA = {
         "D": "Biện pháp cưỡng chế hình sự."
       },
       "answer": "B",
-      "explanation": "Thuế, phí BVMT, ký quỹ phục hồi môi trường, tín dụng xanh là các công cụ thuộc nhóm biện pháp kinh tế trong phòng, chống VPPL về môi trường."
+      "explanation": "Thuế, phí BVMT, ký quỹ phục hồi môi trường, tín dụng xanh là các công cụ thuộc nhóm biện pháp kinh tế trong phòng, chống VPPL về môi trường.",
+      "ref": "Câu hỏi mở rộng • Bài 3"
     },
     {
       "id": "b3-ext9",
@@ -1489,7 +1577,8 @@ window.STUDY_DATA = {
         "D": "Biện pháp dân sự."
       },
       "answer": "A",
-      "explanation": "Ứng dụng công nghệ xử lý chất thải hiện đại, năng lượng sạch và quan trắc tự động thuộc biện pháp khoa học - công nghệ."
+      "explanation": "Ứng dụng công nghệ xử lý chất thải hiện đại, năng lượng sạch và quan trắc tự động thuộc biện pháp khoa học - công nghệ.",
+      "ref": "Câu hỏi mở rộng • Bài 3"
     },
     {
       "id": "b3-ext10",
@@ -1505,7 +1594,8 @@ window.STUDY_DATA = {
         "D": "Tung tin đồn chưa kiểm chứng lên mạng xã hội để câu tương tác."
       },
       "answer": "C",
-      "explanation": "Trách nhiệm của công dân, sinh viên là phát hiện, cung cấp thông tin xác thực và tố giác hành vi VPPL về BVMT cho cơ quan chức năng có thẩm quyền xử lý."
+      "explanation": "Trách nhiệm của công dân, sinh viên là phát hiện, cung cấp thông tin xác thực và tố giác hành vi VPPL về BVMT cho cơ quan chức năng có thẩm quyền xử lý.",
+      "ref": "Câu hỏi mở rộng • Bài 3"
     },
     {
       "id": "b4-q1",
@@ -1521,7 +1611,8 @@ window.STUDY_DATA = {
         "D": "Cả a và c."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 92)."
+      "explanation": "Vượt đèn đỏ khi tham gia giao thông (chưa gây hậu quả nghiêm trọng đến mức truy cứu hình sự) là hành vi xâm phạm quy tắc quản lý nhà nước về trật tự ATGT và bị xử phạt vi phạm hành chính.",
+      "ref": "Sách HDTH • Bài 4, tr. 92"
     },
     {
       "id": "b4-q2",
@@ -1537,7 +1628,8 @@ window.STUDY_DATA = {
         "D": "Đường hàng không."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 92)."
+      "explanation": "Nghị định số 100/2019/NĐ-CP của Chính phủ quy định xử phạt vi phạm hành chính trong hai lĩnh vực giao thông là: giao thông đường bộ và đường sắt.",
+      "ref": "Sách HDTH • Bài 4, tr. 92"
     },
     {
       "id": "b4-q3",
@@ -1553,7 +1645,8 @@ window.STUDY_DATA = {
         "D": "30/12/2020."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 92)."
+      "explanation": "Nghị định 100/2019/NĐ-CP được Chính phủ ký ban hành vào ngày 30/12/2019 và bắt đầu có hiệu lực thi hành từ ngày 01/01/2020.",
+      "ref": "Sách HDTH • Bài 4, tr. 92"
     },
     {
       "id": "b4-q4",
@@ -1569,7 +1662,8 @@ window.STUDY_DATA = {
         "D": "Mặt trận Tổ quốc để chỉ đạo và tổ chức thực hiện bảo đảm trật tự, an toàn giao thông."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 92–93)."
+      "explanation": "Bản chất của pháp luật là thể hiện ý chí của Nhà nước (dưới sự lãnh đạo của Đảng); pháp luật về bảo đảm TTATGT là ý chí của Nhà nước được thể chế hóa thành quy phạm bắt buộc để chỉ đạo và tổ chức thực hiện bảo đảm TTATGT.",
+      "ref": "Sách HDTH • Bài 4, tr. 92–93"
     },
     {
       "id": "b4-q5",
@@ -1585,7 +1679,8 @@ window.STUDY_DATA = {
         "D": "Cả 3 đáp án trên."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 93)."
+      "explanation": "Hành vi điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn (khi chưa gây tai nạn hậu quả nghiêm trọng cấu thành tội phạm) là hành vi vi phạm hành chính và bị xử phạt nghiêm theo Nghị định 100/2019/NĐ-CP.",
+      "ref": "Sách HDTH • Bài 4, tr. 93"
     },
     {
       "id": "b4-q6",
@@ -1601,7 +1696,8 @@ window.STUDY_DATA = {
         "D": "Cả 2 đáp án trên đều sai."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 93)."
+      "explanation": "Theo Nghị định 100/2019/NĐ-CP trong lĩnh vực đường sắt, hành vi bán hàng rong trên tàu, dưới ga bị phạt tiền từ 100.000đ đến 200.000đ (còn hành vi ném đất, đá hoặc vật khác lên tàu/từ trên tàu xuống có mức phạt cao hơn nhiều do nguy hiểm trực tiếp đến an toàn chạy tàu).",
+      "ref": "Sách HDTH • Bài 4, tr. 93"
     },
     {
       "id": "b4-q7",
@@ -1617,7 +1713,8 @@ window.STUDY_DATA = {
         "D": "Cả 3 đáp án trên."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 93)."
+      "explanation": "Trong phạm vi chức năng, nhiệm vụ được pháp luật giao, cả Cảnh sát giao thông, Cảnh sát trật tự và Cảnh sát cơ động đều có thẩm quyền xử phạt đối với các hành vi vi phạm hành chính về trật tự, an toàn giao thông tương ứng.",
+      "ref": "Sách HDTH • Bài 4, tr. 93"
     },
     {
       "id": "b4-q8",
@@ -1633,7 +1730,8 @@ window.STUDY_DATA = {
         "D": "Chủ tịch nước."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 93)."
+      "explanation": "Nghị định là văn bản quy phạm pháp luật thuộc thẩm quyền ban hành của Chính phủ và do người đứng đầu Chính phủ là Thủ tướng Chính phủ ký ban hành.",
+      "ref": "Sách HDTH • Bài 4, tr. 93"
     },
     {
       "id": "b4-q9",
@@ -1649,7 +1747,8 @@ window.STUDY_DATA = {
         "D": "Năm 2019."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 93)."
+      "explanation": "Trong chương trình giáo trình chuẩn (trước thời điểm Luật Trật tự, an toàn giao thông đường bộ mới), Luật Giao thông đường bộ số 23/2008/QH12 được Quốc hội khóa XII thông qua và ký ban hành năm 2008.",
+      "ref": "Sách HDTH • Bài 4, tr. 93"
     },
     {
       "id": "b4-q10",
@@ -1665,7 +1764,8 @@ window.STUDY_DATA = {
         "D": "Cả đáp án a và b đúng."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 94)."
+      "explanation": "Một hành vi vi phạm pháp luật về TTATGT phải mang đầy đủ các dấu hiệu: tính trái pháp luật, tính có lỗi (cố ý hoặc vô ý) và tính nguy hiểm/gây thiệt hại cho xã hội; phương án C (“tính không có lỗi”) là sai nên cả A và B đúng.",
+      "ref": "Sách HDTH • Bài 4, tr. 94"
     },
     {
       "id": "b4-q11",
@@ -1681,7 +1781,8 @@ window.STUDY_DATA = {
         "D": "Chủ tịch nước."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 94)."
+      "explanation": "Đạo luật (Luật Giao thông đường bộ) do Quốc hội thông qua và do Chủ tịch Quốc hội ký chứng thực văn bản luật (sau đó Chủ tịch nước ký Lệnh công bố).",
+      "ref": "Sách HDTH • Bài 4, tr. 94"
     },
     {
       "id": "b4-q12",
@@ -1697,7 +1798,8 @@ window.STUDY_DATA = {
         "D": "Cá nhân, tập thể có hành vi vi phạm hành chính trong lĩnh vực giao thông đường bộ, đường sắt trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 94)."
+      "explanation": "Theo Điều 2 Nghị định 100/2019/NĐ-CP, đối tượng áp dụng bao gồm đầy đủ cả “Cá nhân, tổ chức” có hành vi vi phạm hành chính trong lĩnh vực giao thông đường bộ, đường sắt trên lãnh thổ nước CHXHCN Việt Nam.",
+      "ref": "Sách HDTH • Bài 4, tr. 94"
     },
     {
       "id": "b4-q13",
@@ -1713,7 +1815,8 @@ window.STUDY_DATA = {
         "D": "ý thức"
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 94)."
+      "explanation": "Khái niệm văn hóa giao thông gắn liền với bảo đảm TTATGT: các hành vi “văn hóa” khi tham gia giao thông trước hết thể hiện ở việc tự giác chấp hành nghiêm chỉnh pháp luật giao thông và ứng xử văn minh.",
+      "ref": "Sách HDTH • Bài 4, tr. 94"
     },
     {
       "id": "b4-q14",
@@ -1729,7 +1832,8 @@ window.STUDY_DATA = {
         "D": "đóng góp quan trọng"
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 95)."
+      "explanation": "Theo giáo trình: “Thực hiện pháp luật trong lĩnh vực đảm bảo trật tự, an toàn giao thông có vai trò quyết định trong công tác đảm bảo trật tự, an toàn giao thông” (đưa các quy định trên văn bản đi vào thực tiễn đời sống).",
+      "ref": "Sách HDTH • Bài 4, tr. 95"
     },
     {
       "id": "b4-q15",
@@ -1745,7 +1849,8 @@ window.STUDY_DATA = {
         "D": "Bí thư Tỉnh ủy."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 95)."
+      "explanation": "Ở địa phương cấp tỉnh, Ban An toàn giao thông tỉnh do Chủ tịch Ủy ban nhân dân cấp tỉnh trực tiếp làm Trưởng ban để chỉ đạo thống nhất các sở, ban, ngành.",
+      "ref": "Sách HDTH • Bài 4, tr. 95"
     },
     {
       "id": "b4-q16",
@@ -1761,7 +1866,8 @@ window.STUDY_DATA = {
         "D": "Chủ tịch Ủy ban nhân dân cấp huyện."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 95)."
+      "explanation": "Tương tự cấp tỉnh, ở cấp huyện (quận, huyện, thị xã, thành phố thuộc tỉnh), Trưởng ban Ban An toàn giao thông cấp huyện do Chủ tịch Ủy ban nhân dân cấp huyện đảm nhiệm.",
+      "ref": "Sách HDTH • Bài 4, tr. 95"
     },
     {
       "id": "b4-q17",
@@ -1777,7 +1883,8 @@ window.STUDY_DATA = {
         "D": "Toàn dân."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 95)."
+      "explanation": "Bảo đảm trật tự, an toàn giao thông (kể cả trong môi trường học đường và xã hội) là trách nhiệm chung của cả hệ thống chính trị và của Toàn dân, không chỉ bó hẹp ở một cá nhân hay bộ phận riêng lẻ.",
+      "ref": "Sách HDTH • Bài 4, tr. 95"
     },
     {
       "id": "b4-q18",
@@ -1793,7 +1900,8 @@ window.STUDY_DATA = {
         "D": "hoạt động / phân tích"
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 95)."
+      "explanation": "Theo khái niệm chuẩn trong tài liệu: Đấu tranh chống VPPL về TTATGT là “hoạt động” của các cơ quan quản lý nhà nước có thẩm quyền căn cứ vào pháp luật, tiến hành “tổng hợp” các biện pháp theo quy định để chủ động nắm tình hình, phát hiện và xử lý vi phạm.",
+      "ref": "Sách HDTH • Bài 4, tr. 95"
     },
     {
       "id": "b4-q19",
@@ -1809,7 +1917,8 @@ window.STUDY_DATA = {
         "D": "Cả 3 đáp án trên."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 96)."
+      "explanation": "Công tác phòng, chống VPPL về bảo đảm TTATGT đòi hỏi sức mạnh phối hợp đồng bộ của cả 3 nhóm chủ thể: Chính phủ và UBND các cấp; các cơ quan quản lý ngành (kinh tế, giao thông, văn hóa, giáo dục...); các tổ chức xã hội và tổ chức quần chúng tự quản.",
+      "ref": "Sách HDTH • Bài 4, tr. 96"
     },
     {
       "id": "b4-q20",
@@ -1825,7 +1934,8 @@ window.STUDY_DATA = {
         "D": "trách nhiệm"
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 4, trang 96)."
+      "explanation": "Theo định nghĩa trong giáo trình: Pháp luật về bảo đảm TTATGT là cơ sở, công cụ pháp lý quan trọng để thực hiện “chức năng” quản lý nhà nước về bảo đảm trật tự, an toàn giao thông.",
+      "ref": "Sách HDTH • Bài 4, tr. 96"
     },
     {
       "id": "b4-ext1",
@@ -1841,7 +1951,8 @@ window.STUDY_DATA = {
         "D": "Khi di chuyển với tốc độ dưới 30 km/h."
       },
       "answer": "A",
-      "explanation": "Theo quy định Luật GTĐB, xe mô tô, gắn máy được chở tối đa 2 người trong 3 trường hợp: chở người bệnh đi cấp cứu; áp giải người có hành vi VPPL; trẻ em dưới 14 tuổi."
+      "explanation": "Theo quy định Luật GTĐB, xe mô tô, gắn máy được chở tối đa 2 người trong 3 trường hợp: chở người bệnh đi cấp cứu; áp giải người có hành vi VPPL; trẻ em dưới 14 tuổi.",
+      "ref": "Câu hỏi mở rộng • Bài 4"
     },
     {
       "id": "b4-ext2",
@@ -1857,7 +1968,8 @@ window.STUDY_DATA = {
         "D": "Chỉ xử phạt vào khung giờ ban đêm từ 22 giờ đến 6 giờ sáng."
       },
       "answer": "B",
-      "explanation": "Pháp luật hiện hành nghiêm cấm tuyệt đối hành vi điều khiển phương tiện giao thông đường bộ mà trong máu hoặc hơi thở có nồng độ cồn (mức > 0 đã bị xử phạt)."
+      "explanation": "Pháp luật hiện hành nghiêm cấm tuyệt đối hành vi điều khiển phương tiện giao thông đường bộ mà trong máu hoặc hơi thở có nồng độ cồn (mức > 0 đã bị xử phạt).",
+      "ref": "Câu hỏi mở rộng • Bài 4"
     },
     {
       "id": "b4-ext3",
@@ -1873,7 +1985,8 @@ window.STUDY_DATA = {
         "D": "Do màu sơn của phương tiện giao thông."
       },
       "answer": "B",
-      "explanation": "Thống kê thực tiễn cho thấy nguyên nhân chủ yếu và trực tiếp nhất gây tai nạn giao thông là do lỗi chủ quan, ý thức kém của người tham gia giao thông (vượt ẩu, quá tốc độ, nồng độ cồn...)."
+      "explanation": "Thống kê thực tiễn cho thấy nguyên nhân chủ yếu và trực tiếp nhất gây tai nạn giao thông là do lỗi chủ quan, ý thức kém của người tham gia giao thông (vượt ẩu, quá tốc độ, nồng độ cồn...).",
+      "ref": "Câu hỏi mở rộng • Bài 4"
     },
     {
       "id": "b4-ext4",
@@ -1889,7 +2002,8 @@ window.STUDY_DATA = {
         "D": "Khi bấm còi xe trong khu vực đông dân cư ban ngày."
       },
       "answer": "B",
-      "explanation": "Theo Điều 260 Bộ luật Hình sự 2015 (sửa đổi 2017), hành vi vi phạm quy định về tham gia GTĐB gây chết người, thương tích nặng (từ 61% trở lên) hoặc thiệt hại tài sản từ 100 triệu đồng trở lên sẽ bị xử lý hình sự."
+      "explanation": "Theo Điều 260 Bộ luật Hình sự 2015 (sửa đổi 2017), hành vi vi phạm quy định về tham gia GTĐB gây chết người, thương tích nặng (từ 61% trở lên) hoặc thiệt hại tài sản từ 100 triệu đồng trở lên sẽ bị xử lý hình sự.",
+      "ref": "Câu hỏi mở rộng • Bài 4"
     },
     {
       "id": "b4-ext5",
@@ -1905,7 +2019,8 @@ window.STUDY_DATA = {
         "D": "Chỉ tính riêng giao thông đường bộ."
       },
       "answer": "C",
-      "explanation": "Hệ thống pháp luật về bảo đảm TTATGT điều chỉnh đồng bộ trên cả 4 lĩnh vực: đường bộ, đường sắt, đường thủy (đường thủy nội địa, hàng hải) và hàng không dân dụng."
+      "explanation": "Hệ thống pháp luật về bảo đảm TTATGT điều chỉnh đồng bộ trên cả 4 lĩnh vực: đường bộ, đường sắt, đường thủy (đường thủy nội địa, hàng hải) và hàng không dân dụng.",
+      "ref": "Câu hỏi mở rộng • Bài 4"
     },
     {
       "id": "b4-ext6",
@@ -1921,7 +2036,8 @@ window.STUDY_DATA = {
         "D": "Cục Đăng kiểm Việt Nam."
       },
       "answer": "A",
-      "explanation": "Ủy ban An toàn giao thông Quốc gia là tổ chức phối hợp liên ngành giúp Thủ tướng Chính phủ chỉ đạo công tác bảo đảm TTATGT trong cả nước."
+      "explanation": "Ủy ban An toàn giao thông Quốc gia là tổ chức phối hợp liên ngành giúp Thủ tướng Chính phủ chỉ đạo công tác bảo đảm TTATGT trong cả nước.",
+      "ref": "Câu hỏi mở rộng • Bài 4"
     },
     {
       "id": "b4-ext7",
@@ -1937,7 +2053,8 @@ window.STUDY_DATA = {
         "D": "Hạ tầng kỹ thuật, biển báo hiệu, đèn tín hiệu và vạch kẻ đường."
       },
       "answer": "A",
-      "explanation": "Cấu thành pháp lý của mọi vi phạm pháp luật về TTATGT đều gồm 4 yếu tố: Mặt khách quan, Khách thể, Mặt chủ quan và Chủ thể."
+      "explanation": "Cấu thành pháp lý của mọi vi phạm pháp luật về TTATGT đều gồm 4 yếu tố: Mặt khách quan, Khách thể, Mặt chủ quan và Chủ thể.",
+      "ref": "Câu hỏi mở rộng • Bài 4"
     },
     {
       "id": "b4-ext8",
@@ -1953,7 +2070,8 @@ window.STUDY_DATA = {
         "D": "Chỉ nhường đường khi có hiệu lệnh trực tiếp của người điều khiển giao thông tại ngã tư."
       },
       "answer": "C",
-      "explanation": "Pháp luật quy định người tham gia giao thông phải nhanh chóng giảm tốc độ, tránh hoặc dừng lại sát lề đường bên phải để nhường đường cho xe ưu tiên đang làm nhiệm vụ."
+      "explanation": "Pháp luật quy định người tham gia giao thông phải nhanh chóng giảm tốc độ, tránh hoặc dừng lại sát lề đường bên phải để nhường đường cho xe ưu tiên đang làm nhiệm vụ.",
+      "ref": "Câu hỏi mở rộng • Bài 4"
     },
     {
       "id": "b4-ext9",
@@ -1969,7 +2087,8 @@ window.STUDY_DATA = {
         "D": "Tụ tập dừng đỗ xe hàng ba trước cổng trường giờ cao điểm."
       },
       "answer": "B",
-      "explanation": "Văn hóa giao thông gồm nhận thức đúng, tự giác chấp hành pháp luật (kể cả khi không có lực lượng tuần tra) và thái độ ứng xử văn minh, nhân ái trên đường."
+      "explanation": "Văn hóa giao thông gồm nhận thức đúng, tự giác chấp hành pháp luật (kể cả khi không có lực lượng tuần tra) và thái độ ứng xử văn minh, nhân ái trên đường.",
+      "ref": "Câu hỏi mở rộng • Bài 4"
     },
     {
       "id": "b4-ext10",
@@ -1985,7 +2104,8 @@ window.STUDY_DATA = {
         "D": "Đủ 21 tuổi trở lên."
       },
       "answer": "C",
-      "explanation": "Người đủ 16 tuổi trở lên được lái xe gắn máy có dung tích xi-lanh dưới 50 cm³; người đủ 18 tuổi trở lên mới được lái xe mô tô hai bánh từ 50 cm³ trở lên."
+      "explanation": "Người đủ 16 tuổi trở lên được lái xe gắn máy có dung tích xi-lanh dưới 50 cm³; người đủ 18 tuổi trở lên mới được lái xe mô tô hai bánh từ 50 cm³ trở lên.",
+      "ref": "Câu hỏi mở rộng • Bài 4"
     },
     {
       "id": "b5-q1",
@@ -2001,7 +2121,8 @@ window.STUDY_DATA = {
         "D": "bảo vệ danh dự, nhân phẩm"
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 122)."
+      "explanation": "Tính mạng và sức khỏe là tiền đề tồn tại tự nhiên của con người rồi mới đến danh dự, nhân phẩm; vì vậy câu chuẩn xác là: “Bảo vệ con người trước hết là bảo vệ tính mạng, sức khỏe, danh dự, nhân phẩm và tự do của họ”.",
+      "ref": "Sách HDTH • Bài 5, tr. 122"
     },
     {
       "id": "b5-q2",
@@ -2017,7 +2138,8 @@ window.STUDY_DATA = {
         "D": "Phát triển kinh tế."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 122)."
+      "explanation": "Trong các công cụ điều chỉnh quan hệ xã hội (đạo đức, tập quán, tôn giáo, pháp luật...), Hệ thống pháp luật với tính cưỡng chế nhà nước và tính quy phạm phổ biến là công cụ hữu hiệu nhất để bảo vệ quyền con người.",
+      "ref": "Sách HDTH • Bài 5, tr. 122"
     },
     {
       "id": "b5-q3",
@@ -2033,7 +2155,8 @@ window.STUDY_DATA = {
         "D": "Từ khi đi học."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 122)."
+      "explanation": "Theo quan điểm pháp lý nhân văn về quyền con người, tư cách làm người cùng quyền được bảo hộ về tính mạng, sức khỏe, danh dự, nhân phẩm gắn liền với mỗi con người ngay “từ khi ra đời” (không phụ thuộc tuổi tác hay địa vị).",
+      "ref": "Sách HDTH • Bài 5, tr. 122"
     },
     {
       "id": "b5-q4",
@@ -2049,7 +2172,8 @@ window.STUDY_DATA = {
         "D": "sai trái."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 122)."
+      "explanation": "Theo Bộ luật Hình sự, một hành vi chỉ bị coi là tội phạm xâm phạm danh dự, nhân phẩm khi thỏa mãn dấu hiệu cốt lõi là hành vi “có lỗi, gây nguy hiểm cho xã hội” và được quy định trong Bộ luật Hình sự.",
+      "ref": "Sách HDTH • Bài 5, tr. 122"
     },
     {
       "id": "b5-q5",
@@ -2065,7 +2189,8 @@ window.STUDY_DATA = {
         "D": "quyền được công nhận"
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 122–123)."
+      "explanation": "Khách thể trực tiếp của nhóm tội phạm này được định nghĩa chuẩn là những hành vi có lỗi xâm phạm “quyền được tôn trọng” và bảo vệ về danh dự, nhân phẩm của người khác được Hiến pháp và pháp luật ghi nhận.",
+      "ref": "Sách HDTH • Bài 5, tr. 122–123"
     },
     {
       "id": "b5-q6",
@@ -2081,7 +2206,8 @@ window.STUDY_DATA = {
         "D": "Điều 19 Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1999."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 123)."
+      "explanation": "Khoản 1 Điều 20 Hiến pháp nước CHXHCN Việt Nam năm 2013 quy định nguyên văn: “Mọi người có quyền bất khả xâm phạm về thân thể, được pháp luật bảo hộ về sức khỏe, danh dự và nhân phẩm; không bị tra tấn, bạo lực, truy bức, nhục hình...”.",
+      "ref": "Sách HDTH • Bài 5, tr. 123"
     },
     {
       "id": "b5-q7",
@@ -2097,7 +2223,8 @@ window.STUDY_DATA = {
         "D": "Pháp lệnh Hình sự."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 123)."
+      "explanation": "Mọi tội danh hình sự (bao gồm các tội xâm phạm nhân phẩm, danh dự của con người như hiếp dâm, mua bán người, làm nhục người khác, vu khống...) đều chỉ được quy định duy nhất trong Bộ luật Hình sự.",
+      "ref": "Sách HDTH • Bài 5, tr. 123"
     },
     {
       "id": "b5-q8",
@@ -2113,7 +2240,8 @@ window.STUDY_DATA = {
         "D": "Cả b và c đều đúng."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 123)."
+      "explanation": "Về mặt chủ quan của nhóm các tội xâm phạm tính mạng, sức khỏe, nhân phẩm, danh dự nói chung trong lý luận tội phạm học, lỗi của chủ thể thực hiện hành vi nguy hiểm có thể là lỗi “cố ý hoặc vô ý” (tùy cấu thành từng tội danh cụ thể).",
+      "ref": "Sách HDTH • Bài 5, tr. 123"
     },
     {
       "id": "b5-q9",
@@ -2129,7 +2257,8 @@ window.STUDY_DATA = {
         "D": "Giá trị, năng lực của con người."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 123)."
+      "explanation": "Theo khái niệm chuẩn trong giáo trình: Nhân phẩm là toàn bộ những “phẩm chất, giá trị của con người” cụ thể, tạo nên giá trị làm người của cá nhân đó trong xã hội.",
+      "ref": "Sách HDTH • Bài 5, tr. 123"
     },
     {
       "id": "b5-q10",
@@ -2145,7 +2274,8 @@ window.STUDY_DATA = {
         "D": "Tinh thần thượng tôn pháp luật."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 124)."
+      "explanation": "Danh dự là sự coi trọng, đánh giá tốt đẹp của dư luận xã hội đối với một con người dựa trên các “giá trị tinh thần, đạo đức tốt đẹp của con người” đó (chứ không dựa trên sự giàu nghèo về vật chất).",
+      "ref": "Sách HDTH • Bài 5, tr. 124"
     },
     {
       "id": "b5-q11",
@@ -2161,7 +2291,8 @@ window.STUDY_DATA = {
         "D": "Làm cho người đó bị xúc phạm, coi thường, khinh rẻ trong cơ quan và ngoài xã hội."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 124)."
+      "explanation": "Bản chất của hành vi xâm phạm nhân phẩm, danh dự là hạ thấp giá trị con người, làm cho nạn nhân “bị xúc phạm, coi thường, khinh rẻ trong gia đình và ngoài xã hội”, gây tổn thương nặng nề về tinh thần.",
+      "ref": "Sách HDTH • Bài 5, tr. 124"
     },
     {
       "id": "b5-q12",
@@ -2177,7 +2308,8 @@ window.STUDY_DATA = {
         "D": "Yếu tố chủ quan nhằm phát sinh tình trạng tội phạm."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 124)."
+      "explanation": "Muốn phòng ngừa tội phạm tận gốc và có hiệu quả, các cơ quan chức năng phải điều tra, khảo sát và xác định chính xác “nguyên nhân, điều kiện của tình trạng tội phạm” để kịp thời triệt tiêu chúng.",
+      "ref": "Sách HDTH • Bài 5, tr. 124"
     },
     {
       "id": "b5-q13",
@@ -2193,7 +2325,8 @@ window.STUDY_DATA = {
         "D": "Cơ quan nhà nước, các tổ chức tôn giáo, tín ngưỡng."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 124)."
+      "explanation": "Phòng ngừa tội phạm nói chung và tội phạm xâm phạm nhân phẩm, danh dự nói riêng mang tính xã hội sâu sắc, là trách nhiệm chung của các cơ quan nhà nước, các tổ chức xã hội và mọi công dân.",
+      "ref": "Sách HDTH • Bài 5, tr. 124"
     },
     {
       "id": "b5-q14",
@@ -2209,7 +2342,8 @@ window.STUDY_DATA = {
         "D": "Năm hướng."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 125)."
+      "explanation": "Công tác phòng, chống tội phạm xâm phạm nhân phẩm, danh dự được tiến hành theo 2 hướng cơ bản: (1) Phát hiện, khắc phục, hạn chế đi đến thủ tiêu các nguyên nhân, điều kiện làm phát sinh tội phạm; (2) Khi tội phạm xảy ra thì kịp thời phát hiện, điều tra, xử lý nghiêm để hạn chế hậu quả.",
+      "ref": "Sách HDTH • Bài 5, tr. 125"
     },
     {
       "id": "b5-q15",
@@ -2225,7 +2359,8 @@ window.STUDY_DATA = {
         "D": "Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 125)."
+      "explanation": "Quốc hội là cơ quan lập pháp ban hành các đạo luật, Nghị quyết ở trung ương và Hội đồng nhân dân các cấp ban hành các Nghị quyết ở địa phương về công tác phòng, chống tội phạm.",
+      "ref": "Sách HDTH • Bài 5, tr. 125"
     },
     {
       "id": "b5-q16",
@@ -2241,7 +2376,8 @@ window.STUDY_DATA = {
         "D": "Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 125)."
+      "explanation": "Chính phủ và Ủy ban nhân dân các cấp (hệ thống cơ quan hành pháp, hành chính nhà nước) chịu trách nhiệm cụ thể hóa Chỉ thị, Nghị quyết của Đảng và luật của Quốc hội thành văn bản hướng dẫn và trực tiếp tổ chức lực lượng thực hiện.",
+      "ref": "Sách HDTH • Bài 5, tr. 125"
     },
     {
       "id": "b5-q17",
@@ -2257,7 +2393,8 @@ window.STUDY_DATA = {
         "D": "Lực lượng Hải quân."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 125)."
+      "explanation": "Lực lượng Công an nhân dân giữ vai trò nòng cốt, trực tiếp tổ chức và triển khai các biện pháp nghiệp vụ và phong trào toàn dân trong phòng ngừa, phát hiện, điều tra tội phạm xâm phạm nhân phẩm, danh dự.",
+      "ref": "Sách HDTH • Bài 5, tr. 125"
     },
     {
       "id": "b5-q18",
@@ -2273,7 +2410,8 @@ window.STUDY_DATA = {
         "D": "Bộ đội biên phòng."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 125–126)."
+      "explanation": "Theo Hiến pháp và Luật Tổ chức Viện kiểm sát nhân dân, chức năng thực hành quyền công tố và kiểm sát (giám sát việc tuân theo pháp luật trong điều tra, xét xử, thi hành án, giam giữ) thuộc về Viện kiểm sát nhân dân.",
+      "ref": "Sách HDTH • Bài 5, tr. 125–126"
     },
     {
       "id": "b5-q19",
@@ -2289,7 +2427,8 @@ window.STUDY_DATA = {
         "D": "Viện kiểm sát nhân dân."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 126)."
+      "explanation": "Theo Hiến pháp, Tòa án nhân dân là cơ quan xét xử của nước CHXHCN Việt Nam, thực hiện quyền tư pháp; thông qua xét xử công minh để răn đe, giáo dục và kiến nghị khắc phục sơ hở, nguyên nhân phát sinh tội phạm.",
+      "ref": "Sách HDTH • Bài 5, tr. 126"
     },
     {
       "id": "b5-q20",
@@ -2305,7 +2444,8 @@ window.STUDY_DATA = {
         "D": "Đối với nhân dân, phải kính trọng, bảo vệ."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 5, trang 126)."
+      "explanation": "Sáu điều Bác Hồ dạy Công an nhân dân gồm: “Đối với tự mình, phải cần, kiệm, liêm, chính / Đối với đồng sự, phải thân ái giúp đỡ / Đối với Chính phủ, phải tuyệt đối trung thành / Đối với nhân dân, phải kính trọng, lễ phép / Đối với công việc, phải tận tụy / Đối với địch, phải cương quyết, khôn khéo”.",
+      "ref": "Sách HDTH • Bài 5, tr. 126"
     },
     {
       "id": "b5-ext1",
@@ -2321,7 +2461,8 @@ window.STUDY_DATA = {
         "D": "Chương XXI."
       },
       "answer": "B",
-      "explanation": "Chương XIV Bộ luật Hình sự 2015 (sửa đổi, bổ sung 2017) quy định về “Các tội xâm phạm tính mạng, sức khỏe, nhân phẩm, danh dự của con người”."
+      "explanation": "Chương XIV Bộ luật Hình sự 2015 (sửa đổi, bổ sung 2017) quy định về “Các tội xâm phạm tính mạng, sức khỏe, nhân phẩm, danh dự của con người”.",
+      "ref": "Câu hỏi mở rộng • Bài 5"
     },
     {
       "id": "b5-ext2",
@@ -2337,7 +2478,8 @@ window.STUDY_DATA = {
         "D": "Tội gây rối trật tự công cộng (Điều 318 BLHS)."
       },
       "answer": "B",
-      "explanation": "Theo Điều 156 Bộ luật Hình sự, hành vi bịa đặt hoặc loan truyền những điều biết rõ là sai sự thật nhằm xúc phạm nghiêm trọng nhân phẩm, danh dự người khác cấu thành Tội vu khống."
+      "explanation": "Theo Điều 156 Bộ luật Hình sự, hành vi bịa đặt hoặc loan truyền những điều biết rõ là sai sự thật nhằm xúc phạm nghiêm trọng nhân phẩm, danh dự người khác cấu thành Tội vu khống.",
+      "ref": "Câu hỏi mở rộng • Bài 5"
     },
     {
       "id": "b5-ext3",
@@ -2353,7 +2495,8 @@ window.STUDY_DATA = {
         "D": "Tội xâm phạm quyền tự do ngôn luận."
       },
       "answer": "A",
-      "explanation": "Điều 155 Bộ luật Hình sự quy định Tội làm nhục người khác đối với hành vi xúc phạm nghiêm trọng nhân phẩm, danh dự của con người (có tình tiết định khung tăng nặng nếu sử dụng mạng máy tính, mạng viễn thông)."
+      "explanation": "Điều 155 Bộ luật Hình sự quy định Tội làm nhục người khác đối với hành vi xúc phạm nghiêm trọng nhân phẩm, danh dự của con người (có tình tiết định khung tăng nặng nếu sử dụng mạng máy tính, mạng viễn thông).",
+      "ref": "Câu hỏi mở rộng • Bài 5"
     },
     {
       "id": "b5-ext4",
@@ -2369,7 +2512,8 @@ window.STUDY_DATA = {
         "D": "Tách riêng công tác tuyên truyền với công tác điều tra xét xử."
       },
       "answer": "B",
-      "explanation": "Phòng, chống tội phạm tiến hành theo hai hướng gắn bó chặt chẽ: phòng ngừa (triệt tiêu nguyên nhân, điều kiện làm phát sinh tội phạm) và phát hiện, ngăn chặn, điều tra, xử lý nghiêm minh để hạn chế hậu quả."
+      "explanation": "Phòng, chống tội phạm tiến hành theo hai hướng gắn bó chặt chẽ: phòng ngừa (triệt tiêu nguyên nhân, điều kiện làm phát sinh tội phạm) và phát hiện, ngăn chặn, điều tra, xử lý nghiêm minh để hạn chế hậu quả.",
+      "ref": "Câu hỏi mở rộng • Bài 5"
     },
     {
       "id": "b5-ext5",
@@ -2385,7 +2529,8 @@ window.STUDY_DATA = {
         "D": "Các tội vi phạm quy định về an toàn lao động."
       },
       "answer": "A",
-      "explanation": "Nhóm tội xâm phạm nhân phẩm, danh dự gồm: các tội xâm phạm tình dục (hiếp dâm, cưỡng dâm...), các tội mua bán người, tội làm nhục người khác, tội vu khống, tội hành hạ người khác..."
+      "explanation": "Nhóm tội xâm phạm nhân phẩm, danh dự gồm: các tội xâm phạm tình dục (hiếp dâm, cưỡng dâm...), các tội mua bán người, tội làm nhục người khác, tội vu khống, tội hành hạ người khác...",
+      "ref": "Câu hỏi mở rộng • Bài 5"
     },
     {
       "id": "b5-ext6",
@@ -2401,7 +2546,8 @@ window.STUDY_DATA = {
         "D": "Chỉ xảy ra thông qua tranh chấp đất đai ở nông thôn."
       },
       "answer": "B",
-      "explanation": "Lợi dụng không gian mạng để bạo lực ngôn từ, cắt ghép hình ảnh nhạy cảm, tung tin sai sự thật bôi nhọ danh dự là phương thức phổ biến và gây hậu quả tâm lý nặng nề hiện nay."
+      "explanation": "Lợi dụng không gian mạng để bạo lực ngôn từ, cắt ghép hình ảnh nhạy cảm, tung tin sai sự thật bôi nhọ danh dự là phương thức phổ biến và gây hậu quả tâm lý nặng nề hiện nay.",
+      "ref": "Câu hỏi mở rộng • Bài 5"
     },
     {
       "id": "b5-ext7",
@@ -2417,7 +2563,8 @@ window.STUDY_DATA = {
         "D": "Xóa toàn bộ tài khoản và thiết bị để hủy hết dấu vết trước khi báo tin."
       },
       "answer": "C",
-      "explanation": "Lưu giữ chứng cứ điện tử và kịp thời tố giác với cơ quan chức năng, gia đình, nhà trường là biện pháp đúng pháp luật để bảo vệ nạn nhân và xử lý triệt để kẻ phạm tội."
+      "explanation": "Lưu giữ chứng cứ điện tử và kịp thời tố giác với cơ quan chức năng, gia đình, nhà trường là biện pháp đúng pháp luật để bảo vệ nạn nhân và xử lý triệt để kẻ phạm tội.",
+      "ref": "Câu hỏi mở rộng • Bài 5"
     },
     {
       "id": "b5-ext8",
@@ -2433,7 +2580,8 @@ window.STUDY_DATA = {
         "D": "Hai khái niệm hoàn toàn đối lập nhau."
       },
       "answer": "B",
-      "explanation": "Nhân phẩm là phẩm chất, giá trị nội tại của mỗi con người; danh dự là sự ghi nhận, coi trọng của xã hội dựa trên giá trị tinh thần, đạo đức tốt đẹp ấy."
+      "explanation": "Nhân phẩm là phẩm chất, giá trị nội tại của mỗi con người; danh dự là sự ghi nhận, coi trọng của xã hội dựa trên giá trị tinh thần, đạo đức tốt đẹp ấy.",
+      "ref": "Câu hỏi mở rộng • Bài 5"
     },
     {
       "id": "b5-ext9",
@@ -2449,7 +2597,8 @@ window.STUDY_DATA = {
         "D": "Xử lý nội bộ trong cơ quan mà không qua cơ quan tư pháp."
       },
       "answer": "A",
-      "explanation": "Chính sách hình sự Việt Nam luôn kết hợp giữa nghiêm trị với khoan hồng, lấy phòng ngừa và giáo dục hướng thiện làm mục đích nhân văn lâu dài."
+      "explanation": "Chính sách hình sự Việt Nam luôn kết hợp giữa nghiêm trị với khoan hồng, lấy phòng ngừa và giáo dục hướng thiện làm mục đích nhân văn lâu dài.",
+      "ref": "Câu hỏi mở rộng • Bài 5"
     },
     {
       "id": "b5-ext10",
@@ -2465,7 +2614,8 @@ window.STUDY_DATA = {
         "D": "Tự ý công khai thông tin cá nhân của người mình nghi ngờ lên hội nhóm."
       },
       "answer": "B",
-      "explanation": "Mỗi sinh viên cần thượng tôn pháp luật, ứng xử có văn hóa (nhất là trên mạng xã hội), rèn kỹ năng tự vệ và tích cực tham gia tố giác tội phạm."
+      "explanation": "Mỗi sinh viên cần thượng tôn pháp luật, ứng xử có văn hóa (nhất là trên mạng xã hội), rèn kỹ năng tự vệ và tích cực tham gia tố giác tội phạm.",
+      "ref": "Câu hỏi mở rộng • Bài 5"
     },
     {
       "id": "b6-q1",
@@ -2481,7 +2631,8 @@ window.STUDY_DATA = {
         "D": "An ninh quốc gia."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 140)."
+      "explanation": "Khoản 1 Điều 2 Luật An ninh mạng năm 2018 định nghĩa nguyên văn: “An ninh mạng là sự bảo đảm hoạt động trên không gian mạng không gây phương hại đến an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân”.",
+      "ref": "Sách HDTH • Bài 6, tr. 140"
     },
     {
       "id": "b6-q2",
@@ -2497,7 +2648,8 @@ window.STUDY_DATA = {
         "D": "Ngày 16/02/2019."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 140)."
+      "explanation": "Luật An ninh mạng số 24/2018/QH14 được Quốc hội khóa XIV, kỳ họp thứ 5 thông qua vào ngày 12/06/2018 (có hiệu lực từ ngày 01/01/2019).",
+      "ref": "Sách HDTH • Bài 6, tr. 140"
     },
     {
       "id": "b6-q3",
@@ -2513,7 +2665,8 @@ window.STUDY_DATA = {
         "D": "Tất cả đều đúng."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 140–141)."
+      "explanation": "Theo định nghĩa chuẩn trong giáo trình: Tội phạm công nghệ cao là loại tội phạm được thực hiện bằng việc cố ý sử dụng tri thức, kỹ năng, công cụ, phương tiện công nghệ thông tin ở trình độ cao tác động trái pháp luật đến thông tin số.",
+      "ref": "Sách HDTH • Bài 6, tr. 140–141"
     },
     {
       "id": "b6-q4",
@@ -2529,7 +2682,8 @@ window.STUDY_DATA = {
         "D": "Số cuộc tấn công mạng vào các hệ thống thông tin Việt Nam có chiều hướng giảm."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 141)."
+      "explanation": "Theo số liệu thống kê an toàn thông tin tại Việt Nam năm 2019 được nêu trong giáo trình, nhờ triển khai đồng bộ Luật An ninh mạng và các biện pháp kỹ thuật, tổng số cuộc tấn công mạng vào các hệ thống thông tin Việt Nam năm 2019 có chiều hướng giảm so với năm 2018.",
+      "ref": "Sách HDTH • Bài 6, tr. 141"
     },
     {
       "id": "b6-q5",
@@ -2545,7 +2699,8 @@ window.STUDY_DATA = {
         "D": "Đăng tin sai lệch về tình hình dịch bệnh Covid-19."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 141)."
+      "explanation": "Việc gửi tin nhắn cùng lúc cho nhiều người (ví dụ thông báo nhóm lớp, công việc hợp pháp) bản thân nó không phải là hành vi vi phạm pháp luật; trong khi đăng tin sai sự thật, chiếm đoạt/sử dụng lén tài khoản hoặc tung tin giả về dịch bệnh đều vi phạm pháp luật nghiêm trọng.",
+      "ref": "Sách HDTH • Bài 6, tr. 141"
     },
     {
       "id": "b6-q6",
@@ -2561,7 +2716,8 @@ window.STUDY_DATA = {
         "D": "Gửi tin nhắn tự động trên nhiều kênh khác nhau."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 141)."
+      "explanation": "Spam (thư rác/tin nhắn rác) được hiểu là những thông điệp vô nghĩa hoặc quảng cáo không mong muốn gây phiền toái cho người nhận, được phát tán hàng loạt đến nhiều người dùng với cùng một nội dung.",
+      "ref": "Sách HDTH • Bài 6, tr. 141"
     },
     {
       "id": "b6-q7",
@@ -2577,7 +2733,8 @@ window.STUDY_DATA = {
         "D": "Lừa đảo, chiếm đoạt tài sản, giải quyết thù hằn cá nhân."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 142)."
+      "explanation": "Trong thực tế đời sống xã hội, phần lớn các đối tượng chiếm đoạt tài khoản mạng xã hội (Facebook, Zalo...) của cá nhân nhằm mục đích mạo danh nhắn tin vay tiền để lừa đảo chiếm đoạt tài sản hoặc bôi nhọ, giải quyết thù hằn cá nhân.",
+      "ref": "Sách HDTH • Bài 6, tr. 142"
     },
     {
       "id": "b6-q8",
@@ -2593,7 +2750,8 @@ window.STUDY_DATA = {
         "D": "Dark web và Deep web."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 142)."
+      "explanation": "Deep Web (Web chìm) là phần mạng gồm các trang dữ liệu nội bộ, tài khoản email, ngân hàng, cơ sở dữ liệu... không được đánh chỉ mục (index) và không thể tìm kiếm bằng các công cụ tìm kiếm thông thường như Google hay Bing.",
+      "ref": "Sách HDTH • Bài 6, tr. 142"
     },
     {
       "id": "b6-q9",
@@ -2609,7 +2767,8 @@ window.STUDY_DATA = {
         "D": "Phạt 01 - 03 năm tù và phạt tiền."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 142)."
+      "explanation": "Theo Khoản 1 Điều 101 Nghị định 15/2020/NĐ-CP của Chính phủ, hành vi lợi dụng mạng xã hội để cung cấp, chia sẻ thông tin giả mạo, sai sự thật, xuyên tạc, vu khống, xúc phạm uy tín cơ quan, tổ chức, danh dự, nhân phẩm cá nhân bị phạt tiền từ 10 đến 20 triệu đồng (đối với tổ chức; cá nhân bằng 1/2 hoặc áp dụng khung quy định trong giáo trình là 10 - 20 triệu đồng).",
+      "ref": "Sách HDTH • Bài 6, tr. 142"
     },
     {
       "id": "b6-q10",
@@ -2625,7 +2784,8 @@ window.STUDY_DATA = {
         "D": "Hình thức kinh doanh hàng cấm."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 142)."
+      "explanation": "Phishing (tấn công giả mạo/lừa đảo trực tuyến) là hình thức kẻ xấu tạo các trang đăng nhập, đường link, email giả mạo các dịch vụ uy tín để dụ người dùng nhập mật khẩu, mã OTP nhằm chiếm đoạt tài khoản mạng xã hội, ngân hàng.",
+      "ref": "Sách HDTH • Bài 6, tr. 142"
     },
     {
       "id": "b6-q11",
@@ -2641,7 +2801,8 @@ window.STUDY_DATA = {
         "D": "Một bộ phận tách rời với chủ quyền quốc gia."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 142–143)."
+      "explanation": "Trong quan niệm bảo vệ Tổ quốc hiện đại, không gian mạng quốc gia là vùng chủ quyền đặc biệt, được xác định là “một bộ phận hợp thành lãnh thổ quốc gia” cần được bảo vệ vững chắc như vùng đất, vùng trời, vùng biển.",
+      "ref": "Sách HDTH • Bài 6, tr. 142–143"
     },
     {
       "id": "b6-q12",
@@ -2657,7 +2818,8 @@ window.STUDY_DATA = {
         "D": "Giáo dục nâng cao nhận thức"
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 143)."
+      "explanation": "Giải pháp đầu tiên và nền tảng trong phòng, chống VPPL trên không gian mạng theo giáo trình là: “Giáo dục nâng cao nhận thức về bảo vệ chủ quyền quốc gia, các lợi ích và sự nguy hại đến từ không gian mạng”.",
+      "ref": "Sách HDTH • Bài 6, tr. 143"
     },
     {
       "id": "b6-q13",
@@ -2673,7 +2835,8 @@ window.STUDY_DATA = {
         "D": "Nhịp cầu tri thức."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 143)."
+      "explanation": "Trong các phương án nêu ra, Thông tấn xã Việt Nam, báo Đại Đoàn Kết, Nhịp cầu tri thức là các cơ quan báo chí/trang thông tin hợp pháp; riêng “Dân Luận” là trang mạng phản động ở nước ngoài thường xuyên đăng tải thông tin xuyên tạc, chống phá Đảng và Nhà nước.",
+      "ref": "Sách HDTH • Bài 6, tr. 143"
     },
     {
       "id": "b6-q14",
@@ -2689,7 +2852,8 @@ window.STUDY_DATA = {
         "D": "Tăng nặng các hình phạt khi có hành vi vi phạm pháp luật trên không gian mạng."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 143)."
+      "explanation": "Tuyên truyền, phổ biến, giáo dục các quy định của pháp luật về quản lý không gian mạng (Luật An toàn thông tin mạng, Luật An ninh mạng...) là biện pháp phòng ngừa đúng đắn, căn cơ nhất; Việt Nam không cấm đoán cực đoan việc sử dụng mạng xã hội hợp pháp.",
+      "ref": "Sách HDTH • Bài 6, tr. 143"
     },
     {
       "id": "b6-q15",
@@ -2705,7 +2869,8 @@ window.STUDY_DATA = {
         "D": "Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 143–144)."
+      "explanation": "Trong Quân đội Nhân dân Việt Nam, đơn vị chuyên trách tác chiến và bảo vệ chủ quyền quốc gia trên không gian mạng là Bộ Tư lệnh Tác chiến không gian mạng (Bộ Tư lệnh 86); còn Cục A05 thuộc Bộ Công an.",
+      "ref": "Sách HDTH • Bài 6, tr. 143–144"
     },
     {
       "id": "b6-q16",
@@ -2721,7 +2886,8 @@ window.STUDY_DATA = {
         "D": "Cả hai đáp án b và c đều đúng."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 144)."
+      "explanation": "Chính sách hợp tác quốc tế về an toàn thông tin mạng, an ninh mạng của Việt Nam luôn tuân thủ nguyên tắc: Tôn trọng độc lập, chủ quyền và toàn vẹn lãnh thổ quốc gia, không can thiệp vào công việc nội bộ của nhau, bình đẳng và các bên cùng có lợi.",
+      "ref": "Sách HDTH • Bài 6, tr. 144"
     },
     {
       "id": "b6-q17",
@@ -2737,7 +2903,8 @@ window.STUDY_DATA = {
         "D": "Luật An ninh mạng năm 2018."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 144)."
+      "explanation": "Về lĩnh vực “đảm bảo an toàn thông tin mạng” (bảo vệ tính nguyên vẹn, bảo mật, khả dụng kỹ thuật của thông tin và hệ thống thông tin), văn bản quy định trực tiếp và cụ thể nhất là Luật An toàn thông tin mạng năm 2015.",
+      "ref": "Sách HDTH • Bài 6, tr. 144"
     },
     {
       "id": "b6-q18",
@@ -2753,7 +2920,8 @@ window.STUDY_DATA = {
         "D": "Cả ba đáp án trên đều đúng."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 144)."
+      "explanation": "Chiếm đoạt tài khoản mạng xã hội của người khác là hành vi truy cập bất hợp pháp vào phương tiện điện tử/tài khoản cá nhân, vi phạm Luật An ninh mạng và có thể bị xử phạt hành chính hoặc truy cứu hình sự (Điều 289 BLHS).",
+      "ref": "Sách HDTH • Bài 6, tr. 144"
     },
     {
       "id": "b6-q19",
@@ -2769,7 +2937,8 @@ window.STUDY_DATA = {
         "D": "Không sử dụng mạng xã hội."
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 144–145)."
+      "explanation": "Trách nhiệm trực tiếp và cốt lõi của mỗi sinh viên khi tham gia không gian mạng là có nhận thức đúng đắn về an toàn thông tin, tự bảo vệ dữ liệu cá nhân và tuyệt đối không thực hiện, tiếp tay cho các hành vi vi phạm pháp luật trên mạng.",
+      "ref": "Sách HDTH • Bài 6, tr. 144–145"
     },
     {
       "id": "b6-q20",
@@ -2785,7 +2954,8 @@ window.STUDY_DATA = {
         "D": "Chợ đen, khủng bố, khiêu dâm, lừa đảo."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 6, trang 145)."
+      "explanation": "Dark Web (Web tối) sử dụng cơ chế ẩn danh cao độ nên thường bị tội phạm lợi dụng cho các hoạt động ngầm bất hợp pháp như chợ đen mua bán ma túy, vũ khí, dữ liệu đánh cắp, khủng bố, văn hóa phẩm đồi trụy/khiêu dâm và lừa đảo.",
+      "ref": "Sách HDTH • Bài 6, tr. 145"
     },
     {
       "id": "b6-ext1",
@@ -2801,7 +2971,8 @@ window.STUDY_DATA = {
         "D": "Ngày 01/01/2020."
       },
       "answer": "B",
-      "explanation": "Luật An ninh mạng số 24/2018/QH14 được thông qua ngày 12/06/2018 và có hiệu lực thi hành từ ngày 01/01/2019."
+      "explanation": "Luật An ninh mạng số 24/2018/QH14 được thông qua ngày 12/06/2018 và có hiệu lực thi hành từ ngày 01/01/2019.",
+      "ref": "Câu hỏi mở rộng • Bài 6"
     },
     {
       "id": "b6-ext2",
@@ -2817,7 +2988,8 @@ window.STUDY_DATA = {
         "D": "Tính ẩn danh, tính tự do tuyệt đối và tính toàn cầu."
       },
       "answer": "A",
-      "explanation": "Điều 3 Luật An toàn thông tin mạng xác định an toàn thông tin mạng là sự bảo vệ thông tin, hệ thống thông tin tránh bị truy nhập, sử dụng, tiết lộ, gián đoạn, sửa đổi hoặc phá hoại trái phép nhằm bảo đảm tính nguyên vẹn, tính bảo mật và tính khả dụng."
+      "explanation": "Điều 3 Luật An toàn thông tin mạng xác định an toàn thông tin mạng là sự bảo vệ thông tin, hệ thống thông tin tránh bị truy nhập, sử dụng, tiết lộ, gián đoạn, sửa đổi hoặc phá hoại trái phép nhằm bảo đảm tính nguyên vẹn, tính bảo mật và tính khả dụng.",
+      "ref": "Câu hỏi mở rộng • Bài 6"
     },
     {
       "id": "b6-ext3",
@@ -2833,7 +3005,8 @@ window.STUDY_DATA = {
         "D": "Trung tâm Ứng cứu khẩn cấp không gian mạng Việt Nam (VNCERT)."
       },
       "answer": "B",
-      "explanation": "Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao (A05) thuộc Bộ Công an; còn Bộ Tư lệnh Tác chiến không gian mạng (Bộ Tư lệnh 86) thuộc Bộ Quốc phòng."
+      "explanation": "Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao (A05) thuộc Bộ Công an; còn Bộ Tư lệnh Tác chiến không gian mạng (Bộ Tư lệnh 86) thuộc Bộ Quốc phòng.",
+      "ref": "Câu hỏi mở rộng • Bài 6"
     },
     {
       "id": "b6-ext4",
@@ -2849,7 +3022,8 @@ window.STUDY_DATA = {
         "D": "Firewall (Tường lửa)."
       },
       "answer": "B",
-      "explanation": "Ransomware là loại mã độc tống tiền nguy hiểm, xâm nhập mã hóa tệp tin/hệ thống và yêu cầu nạn nhân trả tiền chuộc để lấy khóa giải mã."
+      "explanation": "Ransomware là loại mã độc tống tiền nguy hiểm, xâm nhập mã hóa tệp tin/hệ thống và yêu cầu nạn nhân trả tiền chuộc để lấy khóa giải mã.",
+      "ref": "Câu hỏi mở rộng • Bài 6"
     },
     {
       "id": "b6-ext5",
@@ -2865,7 +3039,8 @@ window.STUDY_DATA = {
         "D": "Tối ưu hóa công cụ tìm kiếm (SEO)."
       },
       "answer": "A",
-      "explanation": "Tấn công DDoS (Distributed Denial of Service) sử dụng mạng máy tính ma (Botnet) gửi lượng yêu cầu đột biến làm quá tải, gián đoạn tính khả dụng của hệ thống."
+      "explanation": "Tấn công DDoS (Distributed Denial of Service) sử dụng mạng máy tính ma (Botnet) gửi lượng yêu cầu đột biến làm quá tải, gián đoạn tính khả dụng của hệ thống.",
+      "ref": "Câu hỏi mở rộng • Bài 6"
     },
     {
       "id": "b6-ext6",
@@ -2881,7 +3056,8 @@ window.STUDY_DATA = {
         "D": "Cổng dịch vụ công trực tuyến."
       },
       "answer": "B",
-      "explanation": "Dark Web là một tập con được mã hóa ẩn danh của Deep Web, không thể truy cập bằng trình duyệt thông thường, thường bị lợi dụng cho chợ đen, buôn bán dữ liệu, ma túy, mã độc."
+      "explanation": "Dark Web là một tập con được mã hóa ẩn danh của Deep Web, không thể truy cập bằng trình duyệt thông thường, thường bị lợi dụng cho chợ đen, buôn bán dữ liệu, ma túy, mã độc.",
+      "ref": "Câu hỏi mở rộng • Bài 6"
     },
     {
       "id": "b6-ext7",
@@ -2897,7 +3073,8 @@ window.STUDY_DATA = {
         "D": "Sử dụng mật khẩu mạnh kết hợp xác thực hai lớp cho tài khoản cá nhân."
       },
       "answer": "B",
-      "explanation": "Điều 8 Luật An ninh mạng 2018 quy định rõ các hành vi bị nghiêm cấm, hàng đầu là chống Nhà nước CHXHCN Việt Nam, xuyên tạc lịch sử, phủ nhận thành tựu cách mạng, tung tin sai sự thật gây hoang mang."
+      "explanation": "Điều 8 Luật An ninh mạng 2018 quy định rõ các hành vi bị nghiêm cấm, hàng đầu là chống Nhà nước CHXHCN Việt Nam, xuyên tạc lịch sử, phủ nhận thành tựu cách mạng, tung tin sai sự thật gây hoang mang.",
+      "ref": "Câu hỏi mở rộng • Bài 6"
     },
     {
       "id": "b6-ext8",
@@ -2913,7 +3090,8 @@ window.STUDY_DATA = {
         "D": "Quản lý giá và kinh doanh bất động sản."
       },
       "answer": "B",
-      "explanation": "Nghị định 15/2020/NĐ-CP là văn bản pháp lý trọng tâm quy định mức xử phạt hành chính đối với các hành vi tung tin giả, vu khống, phát tán thư rác... trên mạng xã hội và môi trường số."
+      "explanation": "Nghị định 15/2020/NĐ-CP là văn bản pháp lý trọng tâm quy định mức xử phạt hành chính đối với các hành vi tung tin giả, vu khống, phát tán thư rác... trên mạng xã hội và môi trường số.",
+      "ref": "Câu hỏi mở rộng • Bài 6"
     },
     {
       "id": "b6-ext9",
@@ -2929,7 +3107,8 @@ window.STUDY_DATA = {
         "D": "Nhấp vào mọi đường link nhận thưởng miễn phí gửi qua tin nhắn lạ."
       },
       "answer": "C",
-      "explanation": "Dùng mật khẩu mạnh riêng biệt, bật xác thực hai lớp (2FA), tuyệt đối không cung cấp mã OTP và cảnh giác với liên kết giả mạo là nguyên tắc vàng bảo vệ an toàn thông tin cá nhân."
+      "explanation": "Dùng mật khẩu mạnh riêng biệt, bật xác thực hai lớp (2FA), tuyệt đối không cung cấp mã OTP và cảnh giác với liên kết giả mạo là nguyên tắc vàng bảo vệ an toàn thông tin cá nhân.",
+      "ref": "Câu hỏi mở rộng • Bài 6"
     },
     {
       "id": "b6-ext10",
@@ -2945,7 +3124,8 @@ window.STUDY_DATA = {
         "D": "Quy tắc Giới hạn độ tuổi trên 25 mới được dùng mạng xã hội."
       },
       "answer": "A",
-      "explanation": "Quyết định 874/QĐ-BTTTT quy định 4 quy tắc ứng xử chung trên mạng xã hội: Tôn trọng, tuân thủ pháp luật; Lành mạnh; An toàn, bảo mật thông tin; Trách nhiệm."
+      "explanation": "Quyết định 874/QĐ-BTTTT quy định 4 quy tắc ứng xử chung trên mạng xã hội: Tôn trọng, tuân thủ pháp luật; Lành mạnh; An toàn, bảo mật thông tin; Trách nhiệm.",
+      "ref": "Câu hỏi mở rộng • Bài 6"
     },
     {
       "id": "b7-q1",
@@ -2961,7 +3141,8 @@ window.STUDY_DATA = {
         "D": "Chiến tranh xâm lược."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 160)."
+      "explanation": "“Chiến tranh xâm lược” bằng lực lượng quân sự vũ trang là mối đe dọa thuộc về an ninh truyền thống (an ninh chính trị - quân sự); còn an ninh nguồn nước, tội phạm công nghệ cao, khủng bố xuyên quốc gia đều thuộc an ninh phi truyền thống.",
+      "ref": "Sách HDTH • Bài 7, tr. 160"
     },
     {
       "id": "b7-q2",
@@ -2977,7 +3158,8 @@ window.STUDY_DATA = {
         "D": "An ninh kinh tế."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 161)."
+      "explanation": "Vùng Tây Nam Bộ (Đồng bằng sông Cửu Long) có địa hình thấp trũng ven biển, đang chịu tác động trực tiếp và gay gắt nhất từ biến đổi khí hậu, hạn hán, sạt lở bờ sông bờ biển và nước biển dâng gây xâm nhập mặn.",
+      "ref": "Sách HDTH • Bài 7, tr. 161"
     },
     {
       "id": "b7-q3",
@@ -2993,7 +3175,8 @@ window.STUDY_DATA = {
         "D": "an ninh quốc phòng (1), thế trận quốc phòng (2)"
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 161)."
+      "explanation": "Theo giáo trình: Nội dung cốt lõi của an ninh truyền thống (hay an ninh quốc gia theo nghĩa truyền thống) bao gồm 3 trụ cột gắn kết là: an ninh chính trị (1), an ninh quân sự (2) và an ninh xã hội.",
+      "ref": "Sách HDTH • Bài 7, tr. 161"
     },
     {
       "id": "b7-q4",
@@ -3009,7 +3192,8 @@ window.STUDY_DATA = {
         "D": "Tổ chức lực lượng quần chúng rộng rãi xây dựng nền quốc phòng toàn dân, an ninh nhân dân."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 161)."
+      "explanation": "Các phương án A, B, D chủ yếu đề cập đến các biện pháp bảo vệ an ninh truyền thống; riêng phương án C (“Chủ động, tích cực phòng ngừa, ứng phó với các mối đe dọa an ninh phi truyền thống”) là phương hướng, giải pháp trực tiếp ứng phó ANPTT theo Văn kiện Đảng.",
+      "ref": "Sách HDTH • Bài 7, tr. 161"
     },
     {
       "id": "b7-q5",
@@ -3025,7 +3209,8 @@ window.STUDY_DATA = {
         "D": "Làm suy giảm khả năng sẵn sàng chiến đấu của lực lượng vũ trang."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 161–162)."
+      "explanation": "Các mối đe dọa an ninh phi truyền thống (thiên tai, dịch bệnh, khủng hoảng kinh tế - năng lượng, tấn công mạng...) gây thiệt hại tổng hợp về kinh tế, xã hội, con người, từ đó làm suy giảm nguồn lực và sức mạnh quốc phòng tổng hợp của đất nước.",
+      "ref": "Sách HDTH • Bài 7, tr. 161–162"
     },
     {
       "id": "b7-q6",
@@ -3041,7 +3226,8 @@ window.STUDY_DATA = {
         "D": "Thích ứng với biến đổi khí hậu, bảo vệ hệ sinh thái toàn cầu."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 162)."
+      "explanation": "Văn kiện Đại hội XIII của Đảng sử dụng thuật ngữ chuẩn xác là: chủ động “thích ứng với biến đổi khí hậu, bảo vệ hệ sinh thái toàn cầu” (vì biến đổi khí hậu là xu thế tự nhiên quy mô lớn không thể “chống lại” hoàn toàn mà phải giảm nhẹ và chủ động thích ứng).",
+      "ref": "Sách HDTH • Bài 7, tr. 162"
     },
     {
       "id": "b7-q7",
@@ -3057,7 +3243,8 @@ window.STUDY_DATA = {
         "D": "Tập trung dập tắt đại dịch Covid-19."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 162)."
+      "explanation": "Đứng trước bối cảnh đại dịch bùng phát khi tổ chức Đại hội XIII (đầu năm 2021), nhiệm vụ trọng tâm cấp bách đầu tiên được Đảng đề ra là: “Tập trung kiểm soát đại dịch Covid-19, tiêm chủng đại trà vắc-xin cho cộng đồng; phục hồi, phát triển kinh tế - xã hội”.",
+      "ref": "Sách HDTH • Bài 7, tr. 162"
     },
     {
       "id": "b7-q8",
@@ -3073,7 +3260,8 @@ window.STUDY_DATA = {
         "D": "an ninh quốc gia và an ninh nhân loại"
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 162)."
+      "explanation": "Các mối đe dọa an ninh phi truyền thống tác động theo cấp độ mở rộng dần từ cá nhân đến toàn cầu: đối với an ninh con người, an ninh cộng đồng, “an ninh quốc gia và an ninh nhân loại”.",
+      "ref": "Sách HDTH • Bài 7, tr. 162"
     },
     {
       "id": "b7-q9",
@@ -3089,7 +3277,8 @@ window.STUDY_DATA = {
         "D": "Cục An ninh thông tin và phòng, chống tội phạm sử dụng công nghệ cao"
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 162–163)."
+      "explanation": "Đơn vị trực thuộc Bộ Công an giữ vai trò đầu ngành quản lý, phòng ngừa, phát hiện, điều tra tội phạm mạng là “Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao” (ký hiệu A05).",
+      "ref": "Sách HDTH • Bài 7, tr. 162–163"
     },
     {
       "id": "b7-q10",
@@ -3105,7 +3294,8 @@ window.STUDY_DATA = {
         "D": "Ấn Độ."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 163)."
+      "explanation": "Ủy hội sông Mê Công (MRC) gồm 4 quốc gia thành viên vùng hạ lưu là Việt Nam, Lào, Campuchia và Thái Lan (cùng 2 nước đối tác đối thoại thượng nguồn là Trung Quốc, Myanmar). Ấn Độ không nằm trong lưu vực sông Mê Công và không phải thành viên MRC.",
+      "ref": "Sách HDTH • Bài 7, tr. 163"
     },
     {
       "id": "b7-q11",
@@ -3121,7 +3311,8 @@ window.STUDY_DATA = {
         "D": "Đẩy mạnh"
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 163)."
+      "explanation": "Theo nguyên văn nhóm giải pháp trong giáo trình về hợp tác quốc tế ứng phó an ninh phi truyền thống: “Mở rộng và tăng cường hợp tác quốc tế về phòng ngừa, kiểm soát và ứng phó với các mối đe dọa an ninh phi truyền thống”.",
+      "ref": "Sách HDTH • Bài 7, tr. 163"
     },
     {
       "id": "b7-q12",
@@ -3137,7 +3328,8 @@ window.STUDY_DATA = {
         "D": "tăng cường"
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 163)."
+      "explanation": "Hoàn thiện đúng cụm từ chuẩn trong giải pháp hợp tác quốc tế của giáo trình: “Mở rộng và tăng cường hợp tác quốc tế về phòng ngừa, kiểm soát và ứng phó với các mối đe dọa an ninh phi truyền thống”.",
+      "ref": "Sách HDTH • Bài 7, tr. 163"
     },
     {
       "id": "b7-q13",
@@ -3153,7 +3345,8 @@ window.STUDY_DATA = {
         "D": "đối phó"
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 163)."
+      "explanation": "Ba khâu liên hoàn trong hợp tác quốc tế quản trị rủi ro an ninh phi truyền thống theo giáo trình là: phòng ngừa, kiểm soát và “ứng phó” với các mối đe dọa an ninh phi truyền thống.",
+      "ref": "Sách HDTH • Bài 7, tr. 163"
     },
     {
       "id": "b7-q14",
@@ -3169,7 +3362,8 @@ window.STUDY_DATA = {
         "D": "bên trong"
       },
       "answer": "B",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 164)."
+      "explanation": "Để bảo đảm vật chất cho phòng chống thiên tai, dịch bệnh và ANPTT (ngoài ngân sách nhà nước còn có xã hội hóa, hợp tác quốc tế, doanh nghiệp...), giải pháp xác định: “Huy động nguồn lực tài chính bằng nhiều kênh khác nhau...”.",
+      "ref": "Sách HDTH • Bài 7, tr. 164"
     },
     {
       "id": "b7-q15",
@@ -3185,7 +3379,8 @@ window.STUDY_DATA = {
         "D": "Tổng cục Biển và Hải đảo."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 164)."
+      "explanation": "Trực thuộc Bộ Tài nguyên và Môi trường, đơn vị chuyên trách tham mưu quản lý nhà nước về biến đổi khí hậu và bảo vệ tầng ozon là “Cục Biến đổi Khí hậu”.",
+      "ref": "Sách HDTH • Bài 7, tr. 164"
     },
     {
       "id": "b7-q16",
@@ -3201,7 +3396,8 @@ window.STUDY_DATA = {
         "D": "giải pháp ứng phó"
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 164)."
+      "explanation": "Nghị quyết Đại hội XIII của Đảng khẳng định chủ trương: “Quản lý chặt chẽ, sử dụng hợp lý, hiệu quả đất đai, tài nguyên; bảo vệ, cải thiện môi trường; chủ động, tích cực triển khai các giải pháp thích ứng với biến đổi khí hậu, thiên tai khắc nghiệt”.",
+      "ref": "Sách HDTH • Bài 7, tr. 164"
     },
     {
       "id": "b7-q17",
@@ -3217,7 +3413,8 @@ window.STUDY_DATA = {
         "D": "hệ thống chính trị"
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 164)."
+      "explanation": "Giải pháp quản trị an ninh phi truyền thống nhấn mạnh: “Phát huy sức mạnh tổng hợp của hệ thống chính trị và toàn xã hội trong quản trị và kiểm soát các mối đe dọa an ninh phi truyền thống”.",
+      "ref": "Sách HDTH • Bài 7, tr. 164"
     },
     {
       "id": "b7-q18",
@@ -3233,7 +3430,8 @@ window.STUDY_DATA = {
         "D": "Từ 90% đến 95%."
       },
       "answer": "A",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 165)."
+      "explanation": "Chiến lược và Nghị quyết Đại hội XIII của Đảng đề ra chỉ tiêu cụ thể đến năm 2025: tỷ lệ sử dụng nước sạch, nước hợp vệ sinh của dân cư thành thị đạt từ 95% đến 100% (và nông thôn đạt 93% đến 95%).",
+      "ref": "Sách HDTH • Bài 7, tr. 165"
     },
     {
       "id": "b7-q19",
@@ -3249,7 +3447,8 @@ window.STUDY_DATA = {
         "D": "Đe dọa sử dụng vũ lực trong quan hệ quốc tế."
       },
       "answer": "D",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 165)."
+      "explanation": "“Đe dọa sử dụng vũ lực hoặc sử dụng vũ lực trong quan hệ quốc tế” là vấn đề an ninh chính trị - quân sự truyền thống giữa các quốc gia, không phải vấn đề an ninh phi truyền thống.",
+      "ref": "Sách HDTH • Bài 7, tr. 165"
     },
     {
       "id": "b7-q20",
@@ -3265,7 +3464,8 @@ window.STUDY_DATA = {
         "D": "Cả ba đáp án trên đều sai."
       },
       "answer": "C",
-      "explanation": "Đáp án chuẩn theo tài liệu Hướng dẫn tự học GDQP & AN – Học phần 2 (Bài 7, trang 165)."
+      "explanation": "Đại dịch Covid-19 lây lan xuyên biên giới tới hầu hết các quốc gia và vùng lãnh thổ trên thế giới, do đó là một thách thức an ninh phi truyền thống điển hình ở “quy mô toàn cầu”.",
+      "ref": "Sách HDTH • Bài 7, tr. 165"
     },
     {
       "id": "b7-ext1",
@@ -3281,7 +3481,8 @@ window.STUDY_DATA = {
         "D": "An ninh phi truyền thống không ảnh hưởng đến đời sống con người."
       },
       "answer": "B",
-      "explanation": "An ninh truyền thống lấy an ninh chính trị - quân sự chống xâm lược vũ trang làm trọng tâm; còn an ninh phi truyền thống bắt nguồn từ các yếu tố phi quân sự, lan tỏa xuyên biên giới."
+      "explanation": "An ninh truyền thống lấy an ninh chính trị - quân sự chống xâm lược vũ trang làm trọng tâm; còn an ninh phi truyền thống bắt nguồn từ các yếu tố phi quân sự, lan tỏa xuyên biên giới.",
+      "ref": "Câu hỏi mở rộng • Bài 7"
     },
     {
       "id": "b7-ext2",
@@ -3297,7 +3498,8 @@ window.STUDY_DATA = {
         "D": "Một quốc gia đơn lẻ luôn có thể tự mình giải quyết triệt để mà không cần hợp tác quốc tế."
       },
       "answer": "D",
-      "explanation": "Do mang tính xuyên biên giới và toàn cầu (như dịch bệnh, biến đổi khí hậu, tội phạm mạng), không một quốc gia đơn lẻ nào có thể tự giải quyết triệt để nếu thiếu hợp tác quốc tế."
+      "explanation": "Do mang tính xuyên biên giới và toàn cầu (như dịch bệnh, biến đổi khí hậu, tội phạm mạng), không một quốc gia đơn lẻ nào có thể tự giải quyết triệt để nếu thiếu hợp tác quốc tế.",
+      "ref": "Câu hỏi mở rộng • Bài 7"
     },
     {
       "id": "b7-ext3",
@@ -3313,7 +3515,8 @@ window.STUDY_DATA = {
         "D": "Chỉ các nước đang phát triển mới gặp thách thức an ninh phi truyền thống."
       },
       "answer": "A",
-      "explanation": "An ninh truyền thống và an ninh phi truyền thống tác động qua lại mật thiết; khủng hoảng dịch bệnh, tài chính, nguồn nước, môi trường có thể dẫn tới bất ổn chính trị và xung đột vũ trang."
+      "explanation": "An ninh truyền thống và an ninh phi truyền thống tác động qua lại mật thiết; khủng hoảng dịch bệnh, tài chính, nguồn nước, môi trường có thể dẫn tới bất ổn chính trị và xung đột vũ trang.",
+      "ref": "Câu hỏi mở rộng • Bài 7"
     },
     {
       "id": "b7-ext4",
@@ -3329,7 +3532,8 @@ window.STUDY_DATA = {
         "D": "Việt Nam, Campuchia, Indonesia và Philippines."
       },
       "answer": "A",
-      "explanation": "Bốn quốc gia thành viên chính thức ký Hiệp định Mê Công 1995 của MRC gồm: Việt Nam, Lào, Campuchia và Thái Lan (Trung Quốc và Myanmar là đối tác đối thoại)."
+      "explanation": "Bốn quốc gia thành viên chính thức ký Hiệp định Mê Công 1995 của MRC gồm: Việt Nam, Lào, Campuchia và Thái Lan (Trung Quốc và Myanmar là đối tác đối thoại).",
+      "ref": "Câu hỏi mở rộng • Bài 7"
     },
     {
       "id": "b7-ext5",
@@ -3345,7 +3549,8 @@ window.STUDY_DATA = {
         "D": "Lượng mưa phân bố hoàn toàn đều nhau giữa mùa khô và mùa mưa."
       },
       "answer": "B",
-      "explanation": "Hơn 60% tổng lượng dòng chảy mặt của Việt Nam có nguồn gốc từ nước ngoài (như hệ thống sông Mê Công, sông Hồng), khiến an ninh nguồn nước rất nhạy cảm trước các công trình thượng nguồn và biến đổi khí hậu."
+      "explanation": "Hơn 60% tổng lượng dòng chảy mặt của Việt Nam có nguồn gốc từ nước ngoài (như hệ thống sông Mê Công, sông Hồng), khiến an ninh nguồn nước rất nhạy cảm trước các công trình thượng nguồn và biến đổi khí hậu.",
+      "ref": "Câu hỏi mở rộng • Bài 7"
     },
     {
       "id": "b7-ext6",
@@ -3361,7 +3566,8 @@ window.STUDY_DATA = {
         "D": "Ưu tiên tăng trưởng kinh tế bằng mọi giá trước khi xử lý rủi ro môi trường, dịch bệnh."
       },
       "answer": "B",
-      "explanation": "Đảng ta xác định quan điểm nhất quán: Chủ động chuẩn bị từ sớm, từ xa, lấy phòng ngừa là chính, kết hợp ứng phó kịp thời, hiệu quả với mọi thách thức an ninh phi truyền thống."
+      "explanation": "Đảng ta xác định quan điểm nhất quán: Chủ động chuẩn bị từ sớm, từ xa, lấy phòng ngừa là chính, kết hợp ứng phó kịp thời, hiệu quả với mọi thách thức an ninh phi truyền thống.",
+      "ref": "Câu hỏi mở rộng • Bài 7"
     },
     {
       "id": "b7-ext7",
@@ -3377,7 +3583,8 @@ window.STUDY_DATA = {
         "D": "Năm 2070."
       },
       "answer": "C",
-      "explanation": "Tại COP26, Việt Nam cam kết mạnh mẽ cùng cộng đồng quốc tế phấn đấu đạt mức phát thải ròng bằng “0” (Net Zero) vào năm 2050."
+      "explanation": "Tại COP26, Việt Nam cam kết mạnh mẽ cùng cộng đồng quốc tế phấn đấu đạt mức phát thải ròng bằng “0” (Net Zero) vào năm 2050.",
+      "ref": "Câu hỏi mở rộng • Bài 7"
     },
     {
       "id": "b7-ext8",
@@ -3393,7 +3600,8 @@ window.STUDY_DATA = {
         "D": "Sự mở rộng lãnh thổ bằng biện pháp quân sự."
       },
       "answer": "A",
-      "explanation": "An ninh phi truyền thống gắn chặt với an ninh con người, lấy việc bảo vệ tính mạng, sức khỏe, đời sống bình yên của Nhân dân và lợi ích quốc gia - dân tộc làm trung tâm."
+      "explanation": "An ninh phi truyền thống gắn chặt với an ninh con người, lấy việc bảo vệ tính mạng, sức khỏe, đời sống bình yên của Nhân dân và lợi ích quốc gia - dân tộc làm trung tâm.",
+      "ref": "Câu hỏi mở rộng • Bài 7"
     },
     {
       "id": "b7-ext9",
@@ -3409,7 +3617,8 @@ window.STUDY_DATA = {
         "D": "Dự báo tại chỗ; quan trắc tại chỗ; thống kê tại chỗ; bảo hiểm tại chỗ."
       },
       "answer": "A",
-      "explanation": "Phương châm “4 tại chỗ” trong phòng thủ dân sự, phòng chống thiên tai và dịch bệnh gồm: Chỉ huy tại chỗ; Lực lượng tại chỗ; Phương tiện, vật tư tại chỗ; Hậu cần tại chỗ."
+      "explanation": "Phương châm “4 tại chỗ” trong phòng thủ dân sự, phòng chống thiên tai và dịch bệnh gồm: Chỉ huy tại chỗ; Lực lượng tại chỗ; Phương tiện, vật tư tại chỗ; Hậu cần tại chỗ.",
+      "ref": "Câu hỏi mở rộng • Bài 7"
     },
     {
       "id": "b7-ext10",
@@ -3425,7 +3634,8 @@ window.STUDY_DATA = {
         "D": "Cả B và C đều đúng."
       },
       "answer": "A",
-      "explanation": "Biến đổi khí hậu, dịch bệnh truyền nhiễm, an ninh mạng, khủng bố xuyên quốc gia, an ninh tài chính, năng lượng, lương thực, nguồn nước là những thách thức ANPTT điển hình."
+      "explanation": "Biến đổi khí hậu, dịch bệnh truyền nhiễm, an ninh mạng, khủng bố xuyên quốc gia, an ninh tài chính, năng lượng, lương thực, nguồn nước là những thách thức ANPTT điển hình.",
+      "ref": "Câu hỏi mở rộng • Bài 7"
     }
   ],
   "essays": [

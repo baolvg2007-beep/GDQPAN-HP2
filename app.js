@@ -321,6 +321,7 @@
       options: displayOptions,
       correctLetter: correctDisplayLetter,
       explanation: q.explanation,
+      ref: q.ref || "",
     };
   }
 
@@ -566,9 +567,25 @@
           })
           .join("");
 
-        const explHtml = activeExam.submitted
-          ? `<div class="q-explanation"><strong>Giải thích:</strong> ${escapeHtml(q.explanation)}</div>`
-          : "";
+        let explHtml = "";
+        if (activeExam.submitted) {
+          const verdictText = isCorrect
+            ? `✅ Chính xác! Đáp án đúng: ${q.correctLetter}`
+            : chosen
+            ? `❌ Chưa đúng (Bạn chọn ${chosen}) • Đáp án đúng: ${q.correctLetter}`
+            : `⚠️ Chưa trả lời • Đáp án đúng: ${q.correctLetter}`;
+          const wrongCls = isCorrect ? "" : " expl-wrong";
+          const refHtml = q.ref ? `<span class="q-expl-ref">📖 ${escapeHtml(q.ref)}</span>` : "";
+          explHtml = `
+            <div class="q-explanation${wrongCls}">
+              <div class="q-expl-header">
+                <span class="q-expl-verdict">${verdictText}</span>
+                ${refHtml}
+              </div>
+              <div class="q-expl-body"><strong>💡 Giải thích:</strong> ${escapeHtml(q.explanation)}</div>
+            </div>
+          `;
+        }
 
         return `
           <div class="q-card" id="exam-qcard-${idx}">
@@ -849,9 +866,29 @@
       })
       .join("");
 
-    const explHtml = showEvaluated
-      ? `<div class="q-explanation"><strong>Đối chiếu đáp án (${q.answer}):</strong> ${escapeHtml(q.explanation)}</div>`
-      : "";
+    let explHtml = "";
+    if (showEvaluated) {
+      let verdictText = `💡 Đáp án đúng: ${q.answer} — ${escapeHtml(q.options[q.answer])}`;
+      let wrongCls = "";
+      if (userAns) {
+        if (userAns === q.answer) {
+          verdictText = `✅ Chính xác! Đáp án đúng là ${q.answer}`;
+        } else {
+          verdictText = `❌ Chưa đúng (Bạn chọn ${userAns}) • Đáp án đúng là ${q.answer}`;
+          wrongCls = " expl-wrong";
+        }
+      }
+      const refHtml = q.ref ? `<span class="q-expl-ref">📖 ${escapeHtml(q.ref)}</span>` : "";
+      explHtml = `
+        <div class="q-explanation${wrongCls}">
+          <div class="q-expl-header">
+            <span class="q-expl-verdict">${verdictText}</span>
+            ${refHtml}
+          </div>
+          <div class="q-expl-body"><strong>💡 Giải thích đáp án:</strong> ${escapeHtml(q.explanation)}</div>
+        </div>
+      `;
+    }
 
     return `
       <div class="q-card" id="prac-card-${q.id}">

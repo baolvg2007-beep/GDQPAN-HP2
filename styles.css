@@ -1175,13 +1175,55 @@ html[data-theme="dark"] .q-src-morong {
 }
 
 .q-explanation {
-  margin-top: 12px;
-  padding: 10px 14px;
-  border-radius: 8px;
+  margin-top: 13px;
+  padding: 12px 15px;
+  border-radius: 10px;
   background: var(--surface-alt);
+  border: 1px solid var(--border);
   border-left: 4px solid var(--success);
+  font-size: 0.9rem;
+  line-height: 1.58;
+  color: var(--text);
+  animation: fadeIn 0.18s ease;
+}
+
+.q-explanation.expl-wrong {
+  border-left-color: var(--danger);
+}
+
+.q-expl-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+  padding-bottom: 6px;
+  border-bottom: 1px dashed var(--border);
+}
+
+.q-expl-verdict {
+  font-weight: 800;
   font-size: 0.88rem;
+  color: var(--success-text);
+}
+
+.q-explanation.expl-wrong .q-expl-verdict {
+  color: var(--danger-text);
+}
+
+.q-expl-ref {
+  font-size: 0.77rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.q-expl-body {
   color: var(--text-secondary);
+}
+
+.q-expl-body strong {
+  color: var(--text);
 }
 
 /* Exam Essay Section & Rubric */
