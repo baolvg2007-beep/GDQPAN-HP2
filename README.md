@@ -1,5 +1,7 @@
 # Hệ thống Ôn tập & Luyện đề GDQP & AN – Học phần 2
 
+🌐 **Truy cập Website trực tuyến:** https://baolvg2007-beep.github.io/GDQPAN-HP2/
+
 Website hỗ trợ ôn tập và thi thử môn **Giáo dục Quốc phòng và An ninh – Học phần 2 (Công tác Quốc phòng và An ninh)**.
 
 ## Tính năng chính
