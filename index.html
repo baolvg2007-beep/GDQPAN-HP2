@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn tập GDQP & AN – Học phần 2 | Trắc nghiệm & Tự luận</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand" id="brandHome" role="button" tabindex="0" title="Về trang Tổng quan">
+        <div class="brand-badge">QP2</div>
+        <div class="brand-text">
+          <span class="brand-title">GDQP &amp; AN – Học phần 2</span>
+          <span class="brand-sub">Hệ thống Ôn tập &amp; Luyện đề</span>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <button class="nav-btn active" data-view="dashboard">
+          <span class="nav-icon">📊</span>
+          <span>Tổng quan</span>
+        </button>
+        <button class="nav-btn" data-view="exam">
+          <span class="nav-icon">📝</span>
+          <span>Tạo đề thi thử</span>
+        </button>
+        <button class="nav-btn" data-view="practice">
+          <span class="nav-icon">⚡</span>
+          <span>Ôn tập Trắc nghiệm</span>
+        </button>
+        <button class="nav-btn" data-view="essays">
+          <span class="nav-icon">📖</span>
+          <span>Ôn tập Tự luận (4 câu)</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="icon-btn" id="themeToggle" title="Chuyển chế độ Sáng / Tối" aria-label="Đổi giao diện sáng tối">
+          <span id="themeIcon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- ==================== VIEW 1: DASHBOARD ==================== -->
+    <section id="view-dashboard" class="view-section active">
+      <div class="hero-banner">
+        <div class="hero-content">
+          <span class="pill-badge">Học phần 2 • Công tác Quốc phòng và An ninh</span>
+          <h1>Kho đề Ôn tập &amp; Luyện thi toàn diện</h1>
+          <p>Tổng hợp đầy đủ <strong>140 câu trắc nghiệm sách gốc</strong>, bổ sung <strong>70 câu trắc nghiệm mở rộng</strong> bám sát 7 bài học cùng <strong>4 câu tự luận trọng tâm</strong> kèm dàn ý chi tiết.</p>
+          <div class="hero-cta-group">
+            <button class="btn btn-primary btn-lg" id="quickFullExamBtn">
+              🎯 Thi thử Đề chuẩn (25 TN + 1 Tự luận)
+            </button>
+            <button class="btn btn-secondary btn-lg" id="quickPracticeBtn">
+              ⚡ Ôn tập &amp; Đối chiếu đáp án ngay
+            </button>
+          </div>
+        </div>
+        <div class="hero-stats-grid" id="dashboardStats">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <div class="section-header">
+        <div>
+          <h2>Tiến độ ôn tập theo từng bài (7 bài học)</h2>
+          <p class="text-muted">Nhấp vào từng bài để làm trắc nghiệm và đối chiếu đáp án tức thì.</p>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="resetProgressBtn" title="Xóa lịch sử làm bài ôn tập">
+          ↺ Đặt lại tiến độ ôn tập
+        </button>
+      </div>
+
+      <div class="lessons-grid" id="dashboardLessonsGrid">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: EXAM GENERATOR & RUNNER ==================== -->
+    <section id="view-exam" class="view-section">
+      <!-- Exam Setup Screen -->
+      <div id="examSetupPanel">
+        <div class="section-header">
+          <div>
+            <h2>Tạo đề thi thử</h2>
+            <p class="text-muted">Chọn cấu trúc đề thi hoàn chỉnh (25 câu trắc nghiệm + 1 câu tự luận) hoặc tự tùy chỉnh số lượng câu trắc nghiệm theo ý muốn.</p>
+          </div>
+        </div>
+
+        <div class="exam-modes-grid">
+          <!-- Mode A: Complete Exam (25 MCQ + 1 Essay) -->
+          <div class="card mode-card featured-mode">
+            <div class="mode-ribbon">Chuẩn cấu trúc thi</div>
+            <div class="mode-header">
+              <div class="mode-icon">🏆</div>
+              <div>
+                <h3>Đề thi hoàn chỉnh</h3>
+                <p class="mode-sub">25 câu Trắc nghiệm + 1 câu Tự luận</p>
+              </div>
+            </div>
+            <p class="mode-desc">Hệ thống rút ngẫu nhiên phân bổ đều từ các bài học gồm <strong>25 câu trắc nghiệm</strong> kết hợp <strong>1 câu tự luận</strong> (giữ nguyên từ bộ 4 câu tự luận gốc) để thi thử sát thực tế nhất.</p>
+
+            <div class="form-group">
+              <label for="fullExamPool">Nguồn câu hỏi trắc nghiệm</label>
+              <select id="fullExamPool" class="form-control">
+                <option value="all">Tất cả kho câu hỏi (210 câu: Sách gốc + Mở rộng)</option>
+                <option value="goc">Chỉ câu hỏi trong sách gốc (140 câu)</option>
+                <option value="mo_rong">Chỉ câu hỏi mở rộng luyện thêm (70 câu)</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullExamEssayPick">Câu hỏi tự luận</label>
+                <select id="fullExamEssayPick" class="form-control">
+                  <option value="random">Ngẫu nhiên 1 trong 4 câu tự luận</option>
+                  <option value="tl-1">Câu 1: Chiến lược “Diễn biến hòa bình”</option>
+                  <option value="tl-2">Câu 2: Quan điểm, chính sách tôn giáo</option>
+                  <option value="tl-3">Câu 3: Bảo vệ môi trường</option>
+                  <option value="tl-4">Câu 4: Bảo đảm trật tự ATGT</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="fullExamTimer">Thời gian làm bài</label>
+                <select id="fullExamTimer" class="form-control">
+                  <option value="45">45 phút</option>
+                  <option value="60" selected>60 phút (Khuyên dùng)</option>
+                  <option value="90">90 phút</option>
+                  <option value="0">Không giới hạn thời gian</option>
+                </select>
+              </div>
+            </div>
+
+            <label class="checkbox-inline">
+              <input type="checkbox" id="fullExamShuffleOpts" checked />
+              <span>Đảo ngẫu nhiên vị trí các phương án A, B, C, D</span>
+            </label>
+
+            <button class="btn btn-primary btn-block btn-lg" id="startFullExamBtn">
+              Bắt đầu làm đề hoàn chỉnh (25 TN + 1 TL) →
+            </button>
+          </div>
+
+          <!-- Mode B: Custom MCQ Exam -->
+          <div class="card mode-card">
+            <div class="mode-header">
+              <div class="mode-icon">⚙️</div>
+              <div>
+                <h3>Đề trắc nghiệm tùy chọn</h3>
+                <p class="mode-sub">Tùy chỉnh số câu, phạm vi bài học &amp; thời gian</p>
+              </div>
+            </div>
+            <p class="mode-desc">Tự tạo đề luyện tập nhanh với số câu trắc nghiệm bất kỳ theo đúng những bài học hoặc nhóm câu bạn muốn tập trung rèn luyện.</p>
+
+            <div class="form-group">
+              <div class="label-row">
+                <label for="customExamCount">Số lượng câu trắc nghiệm:</label>
+                <span class="available-hint" id="customAvailableHint"> Tối đa: 210 câu</span>
+              </div>
+              <div class="count-selector-row">
+                <input type="number" id="customExamCount" class="form-control count-input" min="1" max="210" value="25" />
+                <div class="preset-chips" id="countPresetChips">
+                  <button type="button" class="chip" data-count="10">10</button>
+                  <button type="button" class="chip" data-count="20">20</button>
+                  <button type="button" class="chip active" data-count="25">25</button>
+                  <button type="button" class="chip" data-count="40">40</button>
+                  <button type="button" class="chip" data-count="50">50</button>
+                  <button type="button" class="chip" data-count="100">100</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="customExamPool">Nguồn câu hỏi</label>
+                <select id="customExamPool" class="form-control">
+                  <option value="all">Tất cả kho đề (210 câu)</option>
+                  <option value="goc">Chỉ sách gốc (140 câu)</option>
+                  <option value="mo_rong">Chỉ câu mở rộng (70 câu)</option>
+                  <option value="wrong">Chỉ các câu từng làm sai</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="customExamTimer">Thời gian làm bài</label>
+                <select id="customExamTimer" class="form-control">
+                  <option value="0">Không giới hạn</option>
+                  <option value="15">15 phút</option>
+                  <option value="30" selected>30 phút</option>
+                  <option value="45">45 phút</option>
+                  <option value="60">60 phút</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <div class="label-row">
+                <label>Chọn phạm vi bài học:</label>
+                <div class="mini-links">
+                  <button type="button" class="link-btn" id="selectAllLessonsBtn">Chọn tất cả</button>
+                  <span>•</span>
+                  <button type="button" class="link-btn" id="clearAllLessonsBtn">Bỏ chọn</button>
+                </div>
+              </div>
+              <div class="lesson-checkbox-grid" id="customLessonCheckboxes">
+                <label class="lesson-chk-item"><input type="checkbox" class="custom-lesson-chk" value="1" checked /><span>Bài 1 (30)</span></label>
+                <label class="lesson-chk-item"><input type="checkbox" class="custom-lesson-chk" value="2" checked /><span>Bài 2 (30)</span></label>
+                <label class="lesson-chk-item"><input type="checkbox" class="custom-lesson-chk" value="3" checked /><span>Bài 3 (30)</span></label>
+                <label class="lesson-chk-item"><input type="checkbox" class="custom-lesson-chk" value="4" checked /><span>Bài 4 (30)</span></label>
+                <label class="lesson-chk-item"><input type="checkbox" class="custom-lesson-chk" value="5" checked /><span>Bài 5 (30)</span></label>
+                <label class="lesson-chk-item"><input type="checkbox" class="custom-lesson-chk" value="6" checked /><span>Bài 6 (30)</span></label>
+                <label class="lesson-chk-item"><input type="checkbox" class="custom-lesson-chk" value="7" checked /><span>Bài 7 (30)</span></label>
+              </div>
+            </div>
+
+            <label class="checkbox-inline">
+              <input type="checkbox" id="customExamShuffleOpts" checked />
+              <span>Đảo ngẫu nhiên vị trí các phương án A, B, C, D</span>
+            </label>
+
+            <button class="btn btn-accent btn-block btn-lg" id="startCustomExamBtn">
+              Tạo đề trắc nghiệm tùy chọn →
+            </button>
+          </div>
+        </div>
+
+        <!-- Exam History -->
+        <div class="card history-card" id="examHistoryCard">
+          <div class="card-header-row">
+            <h3>Lịch sử làm đề gần đây</h3>
+            <button class="btn btn-ghost btn-sm" id="clearExamHistoryBtn">Xóa lịch sử</button>
+          </div>
+          <div id="examHistoryBody"></div>
+        </div>
+      </div>
+
+      <!-- Active Exam Runner / Result Screen -->
+      <div id="examActivePanel" class="hidden">
+        <div class="exam-sticky-bar">
+          <div class="exam-bar-left">
+            <span class="exam-mode-tag" id="activeExamTitle">Đề thi chuẩn</span>
+            <span class="exam-progress-text" id="activeExamProgress">Đã làm: 0 / 25</span>
+          </div>
+          <div class="exam-bar-center">
+            <div class="timer-pill" id="activeExamTimerWrap">
+              <span>⏱</span>
+              <strong id="activeExamTimerDisplay">60:00</strong>
+            </div>
+          </div>
+          <div class="exam-bar-right">
+            <button class="btn btn-ghost btn-sm" id="exitExamBtn">← Quay lại tạo đề</button>
+            <button class="btn btn-primary" id="submitExamBtn">Nộp bài &amp; Chấm điểm</button>
+          </div>
+        </div>
+
+        <!-- Result Summary Banner (shown after submitting) -->
+        <div id="examResultSummary" class="card result-summary-card hidden"></div>
+
+        <div class="exam-workspace">
+          <div class="exam-main-col">
+            <div id="examQuestionsContainer"></div>
+            <div id="examEssayContainer" class="hidden"></div>
+          </div>
+
+          <aside class="exam-sidebar">
+            <div class="card palette-card">
+              <div class="palette-header">
+                <h4>Bảng câu hỏi</h4>
+                <div class="palette-legend">
+                  <span><i class="dot dot-done"></i>Đã chọn</span>
+                  <span><i class="dot dot-flag"></i>Xem lại</span>
+                </div>
+              </div>
+              <div class="palette-grid" id="examPaletteGrid"></div>
+              <div id="examPaletteEssayBtnWrap" class="hidden">
+                <button type="button" class="btn btn-outline btn-block btn-sm" id="jumpToEssayBtn">
+                  ✍ Chuyển tới phần Tự luận
+                </button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: INSTANT PRACTICE ==================== -->
+    <section id="view-practice" class="view-section">
+      <div class="section-header">
+        <div>
+          <h2>Ôn tập Trắc nghiệm &amp; Đối chiếu đáp án tức thì</h2>
+          <p class="text-muted">Chọn đáp án bất kỳ để kiểm tra đúng/sai và xem giải thích ngay lập tức.</p>
+        </div>
+        <div class="view-mode-switch" role="group" aria-label="Chế độ hiển thị">
+          <button type="button" class="seg-btn active" data-pmode="list">📋 Danh sách</button>
+          <button type="button" class="seg-btn" data-pmode="card">🗂 Từng câu (Phím tắt)</button>
+        </div>
+      </div>
+
+      <!-- Filter Toolbar -->
+      <div class="card filter-toolbar">
+        <div class="lesson-pills-scroll" id="practiceLessonPills">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="filter-controls-row">
+          <div class="search-input-wrap">
+            <span class="search-icon">🔍</span>
+            <input type="search" id="practiceSearchInput" class="form-control" placeholder="Tìm nhanh nội dung câu hỏi hoặc phương án..." />
+          </div>
+
+          <select id="practiceSourceFilter" class="form-control filter-select" aria-label="Nguồn câu hỏi">
+            <option value="all">Tất cả nguồn (210 câu)</option>
+            <option value="goc">Sách gốc (140 câu)</option>
+            <option value="mo_rong">Mở rộng thêm (70 câu)</option>
+          </select>
+
+          <select id="practiceStatusFilter" class="form-control filter-select" aria-label="Trạng thái làm bài">
+            <option value="all">Mọi trạng thái</option>
+            <option value="unanswered">Chưa làm</option>
+            <option value="wrong">Đang làm sai</option>
+            <option value="correct">Đã làm đúng</option>
+            <option value="starred">Đã đánh dấu ⭐</option>
+          </select>
+        </div>
+
+        <div class="practice-status-bar">
+          <div id="practiceFilterSummary" class="filter-summary-text">Đang hiển thị 210 câu hỏi</div>
+          <div class="practice-quick-actions">
+            <label class="toggle-reveal">
+              <input type="checkbox" id="revealAllAnswersToggle" />
+              <span>👁 Hiện đáp án toàn bộ (Chế độ đọc ôn bài)</span>
+            </label>
+            <button type="button" class="btn btn-ghost btn-sm" id="resetFilteredPracticeBtn">
+              ↺ Làm lại danh sách đang lọc
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Practice List / Single-Card Output -->
+      <div id="practiceContentArea"></div>
+    </section>
+
+    <!-- ==================== VIEW 4: ESSAY STUDY (4 EXACT QUESTIONS) ==================== -->
+    <section id="view-essays" class="view-section">
+      <div class="section-header">
+        <div>
+          <h2>Ôn tập Tự luận trọng tâm (Giữ nguyên 4 câu gốc)</h2>
+          <p class="text-muted">Tự viết nháp dàn ý để kiểm tra trí nhớ, sau đó mở phần Gợi ý trả lời chi tiết để đối chiếu từng luận điểm.</p>
+        </div>
+        <div class="essay-top-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="expandAllEssaysBtn">Mở tất cả gợi ý</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="collapseAllEssaysBtn">Thu gọn gợi ý</button>
+        </div>
+      </div>
+
+      <div class="essays-list" id="essaysStudyList">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Học phần 2: Công tác Quốc phòng và An ninh • 210 câu Trắc nghiệm (7 bài) &amp; 4 câu Tự luận</span>
+      <span>Dữ liệu tiến độ được lưu tự động ngay trên trình duyệt</span>
+    </div>
+  </footer>
+
+  <script src="data.js?v=3"></script>
+  <script src="app.js?v=3"></script>
+</body>
+</html>
