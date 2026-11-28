@@ -65,6 +65,36 @@
       .replace(/"/g, "&quot;");
   }
 
+  function formatEssayBulletHtml(text) {
+    // Bold short lead-in label before ':' (e.g., "Kinh tế (mũi nhọn):", "Một là:") for quick visual scanning
+    const colonIdx = text.indexOf(":");
+    if (colonIdx > 0 && colonIdx <= 42) {
+      const head = escapeHtml(text.slice(0, colonIdx + 1));
+      const rest = escapeHtml(text.slice(colonIdx + 1));
+      return `<strong>${head}</strong>${rest}`;
+    }
+    return escapeHtml(text);
+  }
+
+  function renderEssaySectionContentHtml(sec) {
+    if (sec.groups && sec.groups.length) {
+      return sec.groups
+        .map(
+          (g) => `
+          <div class="essay-subgroup">
+            <div class="essay-sub-title">${escapeHtml(g.sub)}</div>
+            <ul>
+              ${g.items.map((it) => `<li>${formatEssayBulletHtml(it)}</li>`).join("")}
+            </ul>
+          </div>
+        `
+        )
+        .join("");
+    }
+    const items = sec.items || [];
+    return `<ul>${items.map((it) => `<li>${formatEssayBulletHtml(it)}</li>`).join("")}</ul>`;
+  }
+
   function shuffleArray(arr) {
     const copy = arr.slice();
     for (let i = copy.length - 1; i > 0; i--) {
@@ -666,10 +696,6 @@
         const secsHtml = es.sections
           .map((sec, sIdx) => {
             const checked = activeExam.rubricChecked[sIdx] ? "checked" : "";
-            const bodyHtml =
-              sec.items.length === 1
-                ? `<p class="essay-sec-para">${escapeHtml(sec.items[0])}</p>`
-                : `<ul>${sec.items.map((it) => `<li>${escapeHtml(it)}</li>`).join("")}</ul>`;
             return `
               <div class="rubric-section">
                 <label class="self-grade-check">
@@ -677,7 +703,7 @@
                   <span>Tôi đã trình bày đủ ý mục này</span>
                 </label>
                 <h5>${escapeHtml(sec.heading)}</h5>
-                ${bodyHtml}
+                ${renderEssaySectionContentHtml(sec)}
               </div>
             `;
           })
@@ -1054,18 +1080,14 @@
         const savedDraft = appState.essayDrafts[es.id] || "";
         const wcBadge = es.word_count ? `~${es.word_count} chữ • Bố cục 4 phần` : "Bố cục 4 phần";
         const sectionsHtml = es.sections
-          .map((sec) => {
-            const bodyHtml =
-              sec.items.length === 1
-                ? `<p class="essay-sec-para">${escapeHtml(sec.items[0])}</p>`
-                : `<ul>${sec.items.map((it) => `<li>${escapeHtml(it)}</li>`).join("")}</ul>`;
-            return `
+          .map(
+            (sec) => `
               <div class="rubric-section">
                 <h5>${escapeHtml(sec.heading)}</h5>
-                ${bodyHtml}
+                ${renderEssaySectionContentHtml(sec)}
               </div>
-            `;
-          })
+            `
+          )
           .join("");
 
         return `

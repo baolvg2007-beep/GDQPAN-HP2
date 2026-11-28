@@ -1323,13 +1323,24 @@ html[data-theme="dark"] .q-src-morong {
 
 .rubric-section ul {
   margin: 0;
-  padding-left: 18px;
-  font-size: 0.92rem;
-  line-height: 1.6;
+  padding-left: 20px;
+  font-size: 0.93rem;
+  line-height: 1.65;
 }
 
 .rubric-section li + li {
-  margin-top: 6px;
+  margin-top: 7px;
+}
+
+.essay-subgroup + .essay-subgroup {
+  margin-top: 12px;
+}
+
+.essay-sub-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 6px 0;
 }
 
 .essay-sec-para {
