@@ -1,4 +1,4 @@
-// Tự động sinh từ kho câu hỏi GDQP & AN - Học phần 2 (đầy đủ giải thích chi tiết cho 210/210 câu)
+// Tự động sinh từ kho câu hỏi GDQP & AN - Học phần 2 (210 câu TN có giải thích + 4 câu TL bố cục 4 phần 250-350 chữ)
 window.STUDY_DATA = {
   "course_title": "Giáo dục Quốc phòng và An ninh – Học phần 2",
   "lessons": [
@@ -3644,151 +3644,144 @@ window.STUDY_DATA = {
       "num": 1,
       "lesson_index": 1,
       "tab_title": "Diễn biến hòa bình",
-      "prompt": "Trên cơ sở nhận thức về thủ đoạn của chiến lược “Diễn biến hòa bình” đối với cách mạng Việt Nam, đề xuất các giải pháp phòng chống chiến lược “Diễn biến hòa bình” và liên hệ bản thân. (Gợi ý: tóm gọn thủ đoạn, đề xuất giải pháp, sau đó liên hệ)",
+      "prompt": "Trên cơ sở nhận thức về thủ đoạn của chiến lược “Diễn biến hòa bình” đối với cách mạng Việt Nam, đề xuất các giải pháp phòng chống chiến lược “Diễn biến hòa bình” và liên hệ bản thân.",
       "sections": [
         {
-          "heading": "1. Khái niệm chiến lược “Diễn biến hòa bình”",
+          "heading": "1. Khái niệm",
           "items": [
-            "Theo Từ điển Bách khoa Quân sự Việt Nam: “Diễn biến hòa bình” là chiến lược cơ bản nhằm lật đổ chế độ chính trị của các nước tiến bộ, trước hết là các nước xã hội chủ nghĩa từ bên trong bằng biện pháp phi quân sự do chủ nghĩa đế quốc và các thế lực phản động tiến hành."
+            "Theo Từ điển Bách khoa Quân sự Việt Nam, “Diễn biến hòa bình” là chiến lược cơ bản nhằm lật đổ chế độ chính trị của các nước tiến bộ, trước hết là các nước XHCN từ bên trong bằng biện pháp phi quân sự do chủ nghĩa đế quốc và thế lực phản động tiến hành."
           ]
         },
         {
-          "heading": "2. Những thủ đoạn trong chiến lược “Diễn biến hòa bình” đối với Việt Nam",
+          "heading": "2. Phân tích",
           "items": [
-            "Một là, thủ đoạn về kinh tế (thủ đoạn quan trọng, mũi nhọn): Làm chuyển hóa nền kinh tế thị trường định hướng XHCN ở Việt Nam sang kinh tế thị trường tư bản chủ nghĩa; khích lệ kinh tế tư nhân lấn át kinh tế nhà nước, phá vỡ quan hệ sản xuất XHCN; lợi dụng đầu tư, viện trợ... để gây sức ép chính trị; thao túng các ngành kinh tế mũi nhọn, tạo áp lực từ bên trong lẫn bên ngoài nhằm ép thay đổi đường lối kinh tế → chính trị.",
-            "Hai là, thủ đoạn về chính trị (thủ đoạn nguy hiểm nhất): Làm tan rã niềm tin, gây rối loạn về lý luận, tư tưởng, phá vỡ hệ tư tưởng Mác - Lênin, tư tưởng Hồ Chí Minh. Đòi “đa nguyên, đa đảng”, tuyên truyền xuyên tạc, hạ thấp uy tín, vô hiệu hóa sự lãnh đạo của Đảng, xuyên tạc nguyên tắc tập trung dân chủ, lợi dụng sai sót của một số cán bộ tha hóa để bôi nhọ Đảng. Tập hợp, nuôi dưỡng các tổ chức, phần tử phản động trong và ngoài nước; lợi dụng vấn đề “dân chủ”, “nhân quyền”, công bằng xã hội để gây căng thẳng, chia rẽ khối đại đoàn kết dân tộc.",
-            "Ba là, thủ đoạn về tư tưởng - văn hóa: Mục đích xóa bỏ hệ tư tưởng Mác - Lênin, tư tưởng Hồ Chí Minh; lợi dụng xu thế hội nhập để tấn công nền văn hóa đậm đà bản sắc dân tộc, làm phai mờ các giá trị tốt đẹp, truyền bá văn hóa, lối sống thực dụng phương Tây; mua chuộc, lôi kéo một số văn nghệ sĩ chống phá.",
-            "Bốn là, thủ đoạn trong lĩnh vực dân tộc, tôn giáo: Làm mất an ninh, trật tự xã hội, chia rẽ đoàn kết dân tộc, tôn giáo. Về dân tộc: kích động mâu thuẫn giữa các dân tộc và tư tưởng dân tộc hẹp hòi; lợi dụng khó khăn ở vùng đồng bào dân tộc thiểu số để kích động bất mãn, đòi ly khai hoặc dụ dỗ vượt biên trái phép. Về tôn giáo: lợi dụng chính sách tự do tín ngưỡng, tôn giáo để truyền bá tư tưởng chống cộng; tài trợ tài chính, phương tiện cho phần tử phản động đội lốt tôn giáo; cài cắm lực lượng trong các tổ chức tôn giáo.",
-            "Năm là, thủ đoạn trong lĩnh vực quốc phòng, an ninh: Mục đích “phi chính trị hóa”, “trung lập hóa” Quân đội và Công an, làm mất vai trò lãnh đạo của Đảng, làm phai nhạt truyền thống, bản chất cách mạng, chức năng chiến đấu và tăng cường cài cắm thu thập tin tức bí mật quốc phòng - an ninh.",
-            "Sáu là, thủ đoạn trên lĩnh vực đối ngoại: Ngăn cản, gây khó khăn, hạ thấp uy tín của Việt Nam trên trường quốc tế; lợi dụng chủ trương mở rộng hội nhập quốc tế để tuyên truyền, lôi kéo Việt Nam vào quỹ đạo tư bản chủ nghĩa; đặc biệt coi trọng việc chia rẽ tình đoàn kết hữu nghị truyền thống giữa 3 nước Đông Dương."
+            "Thủ đoạn chống phá: Kinh tế là mũi nhọn nhằm chuyển hóa nền kinh tế XHCN sang tư bản chủ nghĩa, dùng viện trợ, đầu tư gây sức ép chính trị; Chính trị là nguy hiểm nhất, đòi “đa nguyên, đa đảng”, xóa bỏ chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh và vai trò lãnh đạo của Đảng; Tư tưởng - văn hóa truyền bá lối sống thực dụng phương Tây; Dân tộc - tôn giáo kích động chia rẽ, ly khai, lợi dụng tín ngưỡng; Quốc phòng - an ninh thúc đẩy “phi chính trị hóa” Quân đội, Công an; Đối ngoại hạ thấp uy tín Việt Nam, chia rẽ ba nước Đông Dương.",
+            "Giải pháp phòng, chống: Đẩy lùi quan liêu, tham nhũng, giữ vững định hướng XHCN; nâng cao nhận thức, không để bị động, bất ngờ; củng cố cơ sở chính trị - xã hội và lực lượng vũ trang địa phương vững mạnh; luyện tập phương án chống “Diễn biến hòa bình”, bạo loạn lật đổ gắn với CNH - HĐH, nâng cao đời sống nhân dân."
           ]
         },
         {
-          "heading": "3. Các giải pháp phòng, chống chiến lược “Diễn biến hòa bình”",
+          "heading": "3. Thực tiễn",
           "items": [
-            "Một là, đẩy lùi tệ quan liêu, tham nhũng, tiêu cực trong xã hội, giữ vững định hướng xã hội chủ nghĩa trên các lĩnh vực, chống nguy cơ tụt hậu về kinh tế.",
-            "Hai là, nâng cao nhận thức về âm mưu, thủ đoạn của các thế lực thù địch, nắm chắc mọi diễn biến không để bị động, bất ngờ.",
-            "Ba là, xây dựng ý thức bảo vệ Tổ quốc cho toàn dân.",
-            "Bốn là, xây dựng cơ sở chính trị - xã hội vững mạnh về mọi mặt.",
-            "Năm là, chăm lo xây dựng lực lượng vũ trang ở địa phương vững mạnh.",
-            "Sáu là, xây dựng, luyện tập các phương án, các tình huống chống “Diễn biến hòa bình”, bạo loạn lật đổ của địch.",
-            "Bảy là, đẩy mạnh sự nghiệp công nghiệp hóa, hiện đại hóa đất nước và chăm lo, nâng cao đời sống vật chất, tinh thần cho nhân dân lao động."
+            "Hiện nay, thế lực thù địch triệt để lợi dụng mạng xã hội để tung tin giả, xuyên tạc vấn đề “dân chủ, nhân quyền, dân tộc, tôn giáo”. Đảng và Nhà nước ta kiên quyết thực hiện Nghị quyết 35-NQ/TW bảo vệ nền tảng tư tưởng, giữ vững ổn định chính trị."
           ]
         },
         {
-          "heading": "4. Liên hệ trách nhiệm bản thân (Sinh viên)",
+          "heading": "4. Liên hệ bản thân",
           "items": [
-            "Tích cực học tập, rèn luyện nâng cao nhận thức, trình độ hiểu biết về mọi mặt, giữ vững bản lĩnh chính trị.",
-            "Nắm vững kiến thức quốc phòng, an ninh; nhận thức rõ âm mưu, thủ đoạn hoạt động chống phá cách mạng Việt Nam của chủ nghĩa đế quốc và các thế lực thù địch.",
-            "Tích cực tham gia các hoạt động tuyên truyền, giáo dục về quốc phòng, an ninh tại trường, lớp và địa phương.",
-            "Tự giác, tích cực luyện tập các kỹ năng quân sự, an ninh và chủ động tham gia các hoạt động quốc phòng, an ninh do địa phương (xã, phường, thị trấn) và nhà trường triển khai.",
-            "Tích cực đấu tranh phản bác các biểu hiện mơ hồ, lung lay niềm tin và các luận điệu xuyên tạc của các thế lực thù địch (đặc biệt trên không gian mạng)."
+            "Là sinh viên, em tích cực rèn luyện bản lĩnh chính trị, nắm vững kiến thức quốc phòng - an ninh; tỉnh táo phản bác các luận điệu xuyên tạc trên không gian mạng và tích cực tham gia phong trào bảo vệ an ninh Tổ quốc tại trường, địa phương."
           ]
         }
-      ]
+      ],
+      "word_count": 339
     },
     {
       "id": "tl-2",
       "num": 2,
       "lesson_index": 2,
       "tab_title": "Tôn giáo",
-      "prompt": "Làm rõ quan điểm, chính sách về tôn giáo của Đảng và Nhà nước ta hiện nay, liên hệ thực tiễn. (Hiểu biết thông qua các quan điểm, chính sách thì Nhà nước ta đưa ra văn kiện, chính sách gì, địa phương áp dụng ra sao, liên hệ bản thân)",
+      "prompt": "Làm rõ quan điểm, chính sách về tôn giáo của Đảng và Nhà nước ta hiện nay, liên hệ thực tiễn và trách nhiệm bản thân.",
       "sections": [
         {
-          "heading": "1. Khái niệm và các yếu tố của tôn giáo",
+          "heading": "1. Khái niệm",
           "items": [
-            "Theo Từ điển Bách khoa Quân sự Việt Nam: “Tôn giáo là một hình thái ý thức xã hội, phản ánh hiện thực khách quan, theo quan niệm hoang đường, ảo tưởng phù hợp với tâm lý, hành vi của con người”.",
-            "Trong đời sống xã hội, tôn giáo là một cộng đồng xã hội với các yếu tố: Hệ thống giáo lý tôn giáo, nghi lễ tôn giáo, tổ chức tôn giáo cùng đội ngũ giáo sĩ, tín đồ và cơ sở vật chất phục vụ cho hoạt động tôn giáo."
+            "Theo Từ điển Bách khoa Quân sự Việt Nam, tôn giáo là một hình thái ý thức xã hội, phản ánh hiện thực khách quan theo quan niệm hoang đường, ảo tưởng phù hợp với tâm lý, hành vi con người. Trong đời sống xã hội, tôn giáo gồm giáo lý, nghi lễ, tổ chức tôn giáo, chức sắc, tín đồ và cơ sở vật chất."
           ]
         },
         {
-          "heading": "2. Quan điểm, chính sách của Đảng và Nhà nước ta về tôn giáo hiện nay",
+          "heading": "2. Phân tích",
           "items": [
-            "Một là, giải quyết vấn đề tôn giáo phải gắn liền với quá trình cải tạo xã hội cũ, xây dựng xã hội mới – xã hội xã hội chủ nghĩa: Giải phóng quần chúng khỏi ảnh hưởng tiêu cực của tôn giáo bằng cách từng bước giải quyết nguồn gốc tự nhiên, nguồn gốc xã hội của tôn giáo thông qua phát triển kinh tế - xã hội, nâng cao đời sống và dân trí toàn diện.",
-            "Hai là, tôn trọng và bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng của công dân, kiên quyết bài trừ mê tín dị đoan: Tôn giáo còn là nhu cầu tinh thần của một bộ phận nhân dân và tồn tại lâu dài; phải tôn trọng quyền tự do tín ngưỡng, tôn giáo và không tín ngưỡng, tôn giáo (thể chế hóa trong Hiến pháp 2013, Luật Tín ngưỡng, tôn giáo 2016), bảo đảm cho tín đồ, chức sắc hoạt động đúng pháp luật, đồng thời bài trừ mê tín dị đoan.",
-            "Ba là, quán triệt quan điểm lịch sử - cụ thể khi giải quyết vấn đề tôn giáo: Tránh giáo điều, máy móc, rập khuôn cứng nhắc. Những hoạt động tôn giáo đúng pháp luật được tôn trọng, hoạt động “tốt đời, đẹp đạo”, ích nước lợi dân được khuyến khích; hoạt động trái pháp luật, đi ngược lợi ích dân tộc bị xử lý nghiêm minh theo pháp luật.",
-            "Bốn là, phân biệt rõ mối quan hệ giữa hai mặt chính trị và tư tưởng trong giải quyết vấn đề tôn giáo: Phân biệt nhu cầu tín ngưỡng thuần túy của quần chúng tín đồ (mặt tư tưởng) với âm mưu lợi dụng tôn giáo để chống phá cách mạng của các thế lực thù địch (mặt chính trị)."
+            "Một là, giải quyết vấn đề tôn giáo phải gắn liền với quá trình cải tạo xã hội cũ, xây dựng xã hội mới XHCN, phát triển kinh tế - xã hội và nâng cao dân trí để giải quyết căn cơ nguồn gốc của tôn giáo.",
+            "Hai là, tôn trọng và bảo đảm quyền tự do tín ngưỡng, tôn giáo và không tín ngưỡng, tôn giáo của công dân vì tôn giáo còn tồn tại lâu dài; kiên quyết bài trừ mê tín dị đoan.",
+            "Ba là, quán triệt quan điểm lịch sử - cụ thể, tránh giáo điều, máy móc; khuyến khích hoạt động tôn giáo hợp pháp theo phương châm “tốt đời, đẹp đạo”, ích nước lợi dân.",
+            "Bốn là, phân biệt rõ hai mặt chính trị (âm mưu lợi dụng tôn giáo chống phá chế độ) và mặt tư tưởng (nhu cầu tín ngưỡng thuần túy của nhân dân)."
           ]
         },
         {
-          "heading": "3. Liên hệ thực tiễn và trách nhiệm bản thân",
+          "heading": "3. Thực tiễn",
           "items": [
-            "Thực tiễn văn kiện, chính sách & địa phương: Nhà nước ban hành Hiến pháp 2013 (Điều 24), Luật Tín ngưỡng, tôn giáo năm 2016; chính quyền các địa phương tạo điều kiện cho các cơ sở tôn giáo sinh hoạt hợp pháp, tu bổ cơ sở thờ tự, tham gia từ thiện xã hội, bảo vệ môi trường, đồng thời xử lý nghiêm các tà đạo, hoạt động lợi dụng tôn giáo gây mất an ninh trật tự.",
-            "Nắm vững quan điểm, đường lối của Đảng và chính sách, pháp luật của Nhà nước về vấn đề dân tộc, tôn giáo.",
-            "Tích cực học tập, nâng cao nhận thức, trang bị kiến thức khoa học và hiểu biết đúng đắn về tín ngưỡng, tôn giáo.",
-            "Sống chan hòa, hòa đồng, tôn trọng mọi dân tộc, tôn giáo; không phân biệt vùng miền, tín ngưỡng với bạn bè cùng trang lứa và mọi người xung quanh, góp phần giữ vững khối đại đoàn kết toàn dân tộc.",
-            "Chủ động tham gia và đóng góp ý kiến xây dựng các hoạt động tuyên truyền, giao lưu văn hóa của trường, lớp về chủ đề đại đoàn kết dân tộc, tôn giáo.",
-            "Đấu tranh phản bác các quan điểm sai trái, mê tín dị đoan và ngăn chặn các hành vi xâm phạm quyền tự do tín ngưỡng, tôn giáo hoặc lợi dụng tôn giáo vi phạm pháp luật."
+            "Nhà nước ta thể chế hóa chính sách qua Điều 24 Hiến pháp 2013 và Luật Tín ngưỡng, tôn giáo năm 2016. Các địa phương luôn tạo điều kiện cho tôn giáo sinh hoạt đúng pháp luật, tham gia từ thiện xã hội, đồng thời xử lý nghiêm tà đạo và hành vi lợi dụng tôn giáo gây rối."
+          ]
+        },
+        {
+          "heading": "4. Liên hệ bản thân",
+          "items": [
+            "Bản thân em nắm vững chủ trương, pháp luật về dân tộc, tôn giáo; sống hòa đồng, tôn trọng tự do tín ngưỡng, không kỳ thị bạn bè các tôn giáo; tích cực giữ gìn đại đoàn kết dân tộc và đấu tranh chống mê tín dị đoan."
           ]
         }
-      ]
+      ],
+      "word_count": 324
     },
     {
       "id": "tl-3",
       "num": 3,
       "lesson_index": 3,
       "tab_title": "Bảo vệ môi trường",
-      "prompt": "Nguyên nhân, điều kiện của vi phạm pháp luật về bảo vệ môi trường, liên hệ trách nhiệm bản thân.",
+      "prompt": "Nguyên nhân, điều kiện của vi phạm pháp luật về bảo vệ môi trường, liên hệ thực tiễn và trách nhiệm bản thân.",
       "sections": [
         {
-          "heading": "1. Khái quát về vi phạm pháp luật về bảo vệ môi trường",
+          "heading": "1. Khái niệm",
           "items": [
-            "Vi phạm pháp luật (VPPL) về bảo vệ môi trường (BVMT) là một loại VPPL nói chung. Dưới góc độ tội phạm học và phòng ngừa tội phạm, VPPL về BVMT được tiếp cận bao gồm cả tội phạm về môi trường và vi phạm hành chính về BVMT."
+            "Môi trường là hệ thống các yếu tố vật chất tự nhiên và nhân tạo tác động đến sự tồn tại, phát triển của con người và sinh vật. Vi phạm pháp luật (VPPL) về bảo vệ môi trường (BVMT) là hành vi có lỗi, trái pháp luật BVMT, gồm tội phạm về môi trường và vi phạm hành chính về BVMT."
           ]
         },
         {
-          "heading": "2. Nguyên nhân, điều kiện của vi phạm pháp luật về bảo vệ môi trường",
+          "heading": "2. Phân tích",
           "items": [
-            "Một là, nguyên nhân, điều kiện khách quan: (i) Một số cơ quan có thẩm quyền ban hành chính sách ưu đãi phát triển kinh tế nhưng chưa quan tâm đúng mức đến BVMT; (ii) Áp lực tăng trưởng kinh tế khiến một số địa phương chỉ tập trung lợi ích kinh tế trước mắt, cùng mâu thuẫn giữa phát triển kinh tế với giải quyết việc làm, an sinh xã hội; (iii) Công tác quản lý nhà nước về môi trường có mặt chưa khoa học, còn chồng chéo giữa các Bộ, ngành gây sơ hở; (iv) Hệ thống văn bản pháp luật về BVMT có thời điểm chưa đồng bộ, còn chồng chéo.",
-            "Hai là, nguyên nhân, điều kiện chủ quan: (i) Nhận thức của một bộ phận cơ quan quản lý nhà nước chưa cao, ý thức BVMT của một số cơ quan, doanh nghiệp và công dân còn kém nên chưa đầu tư đầy đủ; (ii) Một số cơ quan chức năng chưa phát huy hết vai trò, trách nhiệm trong phòng, chống VPPL về BVMT; (iii) Cơ chế phối hợp giữa các lực lượng trong phòng, chống tội phạm và VPPL về môi trường có nơi chưa chặt chẽ, thiếu đồng bộ và chưa thường xuyên.",
-            "Ba là, nguyên nhân thuộc về phía đối tượng vi phạm: Phần lớn đối tượng vi phạm đều vì động cơ, mục đích vụ lợi, thu lợi bất chính (chấp nhận nộp phạt do chế tài còn nhẹ để trốn tránh chi phí cao cho hệ thống xử lý chất thải). Ý thức coi thường pháp luật, sống thiếu kỷ cương, lối sống ích kỷ thỏa mãn nhu cầu cá nhân bất chấp hậu quả đối với môi trường tự nhiên."
+            "Nguyên nhân khách quan: Áp lực tăng trưởng kinh tế, giải quyết việc làm khiến một số địa phương chạy theo lợi ích trước mắt mà xem nhẹ BVMT; quản lý nhà nước có mặt còn chồng chéo giữa các ngành; hệ thống văn bản pháp luật có lúc chưa đồng bộ.",
+            "Nguyên nhân chủ quan: Nhận thức, ý thức BVMT của một bộ phận cơ quan quản lý, doanh nghiệp và người dân còn hạn chế; một số cơ quan chức năng chưa phát huy hết trách nhiệm; cơ chế phối hợp giữa các lực lượng phòng, chống chưa thật chặt chẽ.",
+            "Từ phía đối tượng vi phạm: Chủ yếu do động cơ vụ lợi, thu lợi bất chính (chấp nhận nộp phạt mức thấp để trốn chi phí xử lý chất thải cao), cùng ý thức coi thường pháp luật, sống thiếu kỷ cương."
           ]
         },
         {
-          "heading": "3. Liên hệ trách nhiệm của sinh viên trong phòng, chống VPPL về bảo vệ môi trường",
+          "heading": "3. Thực tiễn",
           "items": [
-            "Nâng cao nhận thức, nắm vững các quy định của pháp luật về phòng, chống vi phạm pháp luật về bảo vệ môi trường.",
-            "Xây dựng ý thức tự giác, trách nhiệm trong các hoạt động BVMT; tuân thủ chính sách, pháp luật về BVMT; giữ gìn cảnh quan thiên nhiên và vệ sinh nhà ở, ký túc xá, giảng đường, nơi công cộng (phân loại rác, tiết kiệm điện nước, hạn chế rác thải nhựa).",
-            "Kịp thời phát hiện, tố giác các hành vi vi phạm pháp luật về bảo vệ môi trường với cơ quan chức năng; đấu tranh với những hành vi lợi dụng sự cố môi trường để kích động gây rối, làm mất trật tự trị an.",
-            "Tích cực tham gia, hưởng ứng và vận động bạn bè, người thân tham gia các phong trào bảo vệ môi trường do Nhà trường, Đoàn Thanh niên - Hội Sinh viên và địa phương phát động.",
-            "Xây dựng văn hóa ứng xử thân thiện với thiên nhiên và kiên quyết lên án các hành vi hủy hoại, gây ô nhiễm môi trường."
+            "Tại Việt Nam, tình trạng xả nước thải công nghiệp, làng nghề chưa xử lý, rác thải nhựa và khai thác tài nguyên trái phép vẫn phức tạp. Nhà nước đã ban hành Luật BVMT năm 2020, xử lý hình sự pháp nhân thương mại và tăng cường thanh tra, chế tài nghiêm cơ sở gây ô nhiễm."
+          ]
+        },
+        {
+          "heading": "4. Liên hệ bản thân",
+          "items": [
+            "Là sinh viên, em tự giác chấp hành pháp luật BVMT; giữ vệ sinh trường lớp, phân loại rác, tiết kiệm điện nước, hạn chế nhựa dùng một lần; hưởng ứng phong trào sống xanh của Đoàn - Hội và kịp thời tố giác hành vi hủy hoại môi trường."
           ]
         }
-      ]
+      ],
+      "word_count": 315
     },
     {
       "id": "tl-4",
       "num": 4,
       "lesson_index": 4,
       "tab_title": "Trật tự ATGT",
-      "prompt": "Vì sao nói pháp luật về bảo đảm trật tự, an toàn giao thông là cơ sở, công cụ pháp lý quan trọng để thực hiện chức năng quản lý nhà nước về bảo đảm trật tự, an toàn giao thông? Liên hệ trách nhiệm bản thân.",
+      "prompt": "Vì sao nói pháp luật về bảo đảm trật tự, an toàn giao thông là cơ sở, công cụ pháp lý quan trọng để thực hiện chức năng quản lý nhà nước về bảo đảm trật tự, an toàn giao thông? Liên hệ bản thân.",
       "sections": [
         {
-          "heading": "1. Khái niệm pháp luật về bảo đảm trật tự, an toàn giao thông",
+          "heading": "1. Khái niệm",
           "items": [
-            "Pháp luật về bảo đảm trật tự, an toàn giao thông (TTATGT) là một bộ phận của hệ thống pháp luật hành chính nhà nước, bao gồm hệ thống các văn bản quy phạm pháp luật do Nhà nước ban hành nhằm điều chỉnh các quan hệ xã hội phát sinh trong quá trình tổ chức, thực hiện hoạt động chấp hành và điều hành của các cơ quan quản lý nhà nước, tổ chức xã hội và công dân trên lĩnh vực bảo đảm trật tự, an toàn giao thông."
+            "Pháp luật về bảo đảm trật tự, an toàn giao thông (TTATGT) là bộ phận của hệ thống pháp luật hành chính nhà nước, gồm các văn bản quy phạm pháp luật do Nhà nước ban hành nhằm điều chỉnh các quan hệ xã hội phát sinh trong tổ chức, quản lý và tham gia giao thông."
           ]
         },
         {
-          "heading": "2. Lý giải vì sao pháp luật về TTATGT là cơ sở, công cụ pháp lý quan trọng để quản lý nhà nước",
+          "heading": "2. Phân tích",
           "items": [
-            "Thể chế hóa ý chí của Nhà nước và tạo hành lang pháp lý thống nhất: Pháp luật quy định rõ quy tắc giao thông, tiêu chuẩn hạ tầng, phương tiện, điều kiện người điều khiển phương tiện và quyền, nghĩa vụ của mọi chủ thể khi tham gia giao thông.",
-            "Xác định rõ trách nhiệm của cả hệ thống chính trị và lực lượng nòng cốt: Bảo đảm TTATGT là một nội dung của công tác bảo đảm an ninh quốc gia, trật tự, an toàn xã hội; là trách nhiệm của cả hệ thống chính trị, các tổ chức và cá nhân, trong đó Công an nhân dân giữ vai trò nòng cốt để chủ động phòng ngừa, phát hiện, ngăn chặn, đấu tranh chống tội phạm và các hành vi VPPL về TTATGT.",
-            "Là căn cứ pháp lý để kiểm tra, tuần tra và xử lý nghiêm minh vi phạm: Giúp các cơ quan có thẩm quyền kịp thời phát hiện, chế tài và xử lý nhanh chóng, hiệu quả các yếu tố làm mất an toàn giao thông, không để giao thông vận tải bị cản trở, đình trệ.",
-            "Góp phần bảo vệ tính mạng, tài sản và phát triển bền vững: Khắc phục, kéo giảm thiệt hại do tai nạn giao thông và ùn tắc giao thông gây ra cho người, phương tiện, hàng hóa; qua đó củng cố hiệu lực, hiệu quả quản lý Nhà nước, thúc đẩy phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh."
+            "Thứ nhất, pháp luật thể chế hóa ý chí của Nhà nước thành hệ thống quy tắc giao thông, tiêu chuẩn hạ tầng, phương tiện và quyền, nghĩa vụ bắt buộc chung đối với mọi tổ chức, cá nhân.",
+            "Thứ hai, xác định rõ trách nhiệm của cả hệ thống chính trị và toàn xã hội, trong đó Công an nhân dân giữ vai trò nòng cốt trong phòng ngừa, ngăn chặn vi phạm và tội phạm giao thông.",
+            "Thứ ba, tạo hành lang và căn cứ pháp lý trực tiếp để lực lượng chức năng tuần tra, kiểm soát, xử lý nghiêm minh, hiệu quả các hành vi vi phạm, bảo đảm giao thông thông suốt, kéo giảm tai nạn và ùn tắc, phục vụ phát triển kinh tế - xã hội, quốc phòng - an ninh."
           ]
         },
         {
-          "heading": "3. Liên hệ trách nhiệm bản thân (Sinh viên)",
+          "heading": "3. Thực tiễn",
           "items": [
-            "Nhận thức đầy đủ và có ý thức tự giác thực hiện nghiêm chỉnh pháp luật về bảo đảm trật tự, an toàn giao thông (đội mũ bảo hiểm đạt chuẩn, đi đúng làn đường, tốc độ, tuyệt đối “đã uống rượu bia – không lái xe”).",
-            "Không ngừng học tập nâng cao kiến thức, ý thức pháp luật giao thông và tích cực tuyên truyền, phổ biến các quy định đó cho gia đình, bạn bè và cộng đồng.",
-            "Chấp hành nghiêm chỉnh nội quy, quy định của nhà trường trong học tập, sinh hoạt tập thể và văn hóa giao thông khu vực cổng trường.",
-            "Trực tiếp tham gia các hoạt động tình nguyện phòng ngừa vi phạm pháp luật về giao thông, đội thanh niên xung kích giữ gìn trật tự an toàn giao thông tại khu vực trường, lớp.",
-            "Đấu tranh, phê phán và kịp thời phát hiện, tố giác các hiện tượng tiêu cực, vi phạm trong lĩnh vực giao thông (như đua xe trái phép, cổ vũ đua xe, lạng lách đánh võng...) nhằm hạn chế vi phạm và tội phạm giao thông trong sinh viên."
+            "Nhà nước ta không ngừng hoàn thiện pháp luật giao thông (Luật Giao thông đường bộ, Luật Phòng, chống tác hại của rượu, bia, Nghị định 100/2019/NĐ-CP...). Đặc biệt, việc xử lý quyết liệt vi phạm nồng độ cồn, quá tốc độ đã nâng cao rõ rệt ý thức người dân và kiềm chế tai nạn giao thông."
+          ]
+        },
+        {
+          "heading": "4. Liên hệ bản thân",
+          "items": [
+            "Bản thân em luôn chấp hành nghiêm luật giao thông (đội mũ bảo hiểm đạt chuẩn, đi đúng làn đường, tốc độ, tuyệt đối “đã uống rượu bia – không lái xe”); ứng xử văn minh khi tham gia giao thông; tích cực tuyên truyền pháp luật và lên án hành vi đua xe, lạng lách trái phép."
           ]
         }
-      ]
+      ],
+      "word_count": 308
     }
   ],
   "stats": {

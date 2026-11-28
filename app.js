@@ -666,6 +666,10 @@
         const secsHtml = es.sections
           .map((sec, sIdx) => {
             const checked = activeExam.rubricChecked[sIdx] ? "checked" : "";
+            const bodyHtml =
+              sec.items.length === 1
+                ? `<p class="essay-sec-para">${escapeHtml(sec.items[0])}</p>`
+                : `<ul>${sec.items.map((it) => `<li>${escapeHtml(it)}</li>`).join("")}</ul>`;
             return `
               <div class="rubric-section">
                 <label class="self-grade-check">
@@ -673,9 +677,7 @@
                   <span>Tôi đã trình bày đủ ý mục này</span>
                 </label>
                 <h5>${escapeHtml(sec.heading)}</h5>
-                <ul>
-                  ${sec.items.map((it) => `<li>${escapeHtml(it)}</li>`).join("")}
-                </ul>
+                ${bodyHtml}
               </div>
             `;
           })
@@ -1050,17 +1052,20 @@
     wrap.innerHTML = DATA.essays
       .map((es) => {
         const savedDraft = appState.essayDrafts[es.id] || "";
+        const wcBadge = es.word_count ? `~${es.word_count} chữ • Bố cục 4 phần` : "Bố cục 4 phần";
         const sectionsHtml = es.sections
-          .map(
-            (sec) => `
-          <div class="rubric-section">
-            <h5>${escapeHtml(sec.heading)}</h5>
-            <ul>
-              ${sec.items.map((it) => `<li>${escapeHtml(it)}</li>`).join("")}
-            </ul>
-          </div>
-        `
-          )
+          .map((sec) => {
+            const bodyHtml =
+              sec.items.length === 1
+                ? `<p class="essay-sec-para">${escapeHtml(sec.items[0])}</p>`
+                : `<ul>${sec.items.map((it) => `<li>${escapeHtml(it)}</li>`).join("")}</ul>`;
+            return `
+              <div class="rubric-section">
+                <h5>${escapeHtml(sec.heading)}</h5>
+                ${bodyHtml}
+              </div>
+            `;
+          })
           .join("");
 
         return `
@@ -1068,7 +1073,7 @@
             <div class="q-badges">
               <span class="q-num-badge">Câu tự luận ${es.num}</span>
               <span class="q-lesson-badge">Bài ${es.lesson_index} • ${escapeHtml(es.tab_title)}</span>
-              <span class="q-src-badge q-src-goc">Giữ nguyên từ Google Docs</span>
+              <span class="q-src-badge q-src-goc">${wcBadge}</span>
             </div>
             <h3>${escapeHtml(es.prompt)}</h3>
 

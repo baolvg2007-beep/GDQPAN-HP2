@@ -1324,11 +1324,19 @@ html[data-theme="dark"] .q-src-morong {
 .rubric-section ul {
   margin: 0;
   padding-left: 18px;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
+  line-height: 1.6;
 }
 
 .rubric-section li + li {
   margin-top: 6px;
+}
+
+.essay-sec-para {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: var(--text);
 }
 
 .self-grade-check {
